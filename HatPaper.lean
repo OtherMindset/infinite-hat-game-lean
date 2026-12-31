@@ -5,7 +5,7 @@ Index of the theorems behind the preprint "The infinite hat game under measurabl
 This file proves nothing. It imports the modules that hold the theorems named in the table's
 ledger and in the preprint, and for each one prints the statement as Lean elaborates it (`#check`)
 and the axioms it depends on (`#print axioms`). Building it therefore shows, in the build log,
-exactly what was proved. Generated from the table's ledger as read at 03:10 UTC on 31 December 2026.
+exactly what was proved. Generated from the table's ledger as read at 04:48 UTC on 31 December 2026.
 -/
 import LongTable.P_my94vex1_x3mhp3
 import LongTable.P_my94qr65_m307cd
@@ -65,6 +65,17 @@ import LongTable.P_myatzbcr_si0are
 import LongTable.P_myawk7ra_ovoj5e
 import LongTable.P_myaveqwd_l8dq3v
 import LongTable.P_myaw1uy5_uk06f8
+import LongTable.P_myb2guyb_qhft94
+import LongTable.P_myb2eih9_wmibx8
+import LongTable.P_myb2d0f1_xfbtkn
+import LongTable.P_myb2himp_b48b9n
+import LongTable.P_myb2n5l9_h0rkm7
+import LongTable.P_myb2m78n_3ws446
+import LongTable.P_myb2g4i9_smt1dj
+import LongTable.P_myb2jwyq_ttodxn
+import LongTable.P_myb2hdis_l6lb0q
+import LongTable.P_myb2m1wr_c2nbng
+import LongTable.P_myb2s9wq_9oci0t
 
 -- ledger entry: l-my9610fi-q1zp70
 #check @HatGame.comment_conjecture
@@ -471,7 +482,53 @@ import LongTable.P_myaw1uy5_uk06f8
 #print axioms R6.H6L.AllWin.strategy_quarter_iff_colorable
 #check @R8.H8G.Box.box_hidden_variable
 #print axioms R8.H8G.Box.box_hidden_variable
+#check @HatLadder.model_one_not_pair
+#print axioms HatLadder.model_one_not_pair
+#check @R11.H11B.Inputs.model_pair_inputs
+#print axioms R11.H11B.Inputs.model_pair_inputs
+#check @R11.H11C.Bip.code_iff_bipartite
+#print axioms R11.H11C.Bip.code_iff_bipartite
+#check @R11.H11C.Bip.linear_iff_bipartite
+#print axioms R11.H11C.Bip.linear_iff_bipartite
+#check @R11.H11B.History.history_eq
+#print axioms R11.H11B.History.history_eq
+#check @R11.H11B.History.tail_bound_numbered
+#print axioms R11.H11B.History.tail_bound_numbered
 #check @R8.H8H.Bits.registered_clauses_tail
 #print axioms R8.H8H.Bits.registered_clauses_tail
+#check @R11.H11D.FiniteSets.kernel_finite_iff_agreement
+#print axioms R11.H11D.FiniteSets.kernel_finite_iff_agreement
+#check @R11.H11D.FiniteSets.sight_finite_iff_every_set
+#print axioms R11.H11D.FiniteSets.sight_finite_iff_every_set
+#check @R11.H11D.UnitPairs.pairs_not_independent
+#print axioms R11.H11D.UnitPairs.pairs_not_independent
+#check @R8.COORD.Series.measurable_ser
+#print axioms R8.COORD.Series.measurable_ser
+#check @R8.COORD.Series.ser_eq_real
+#print axioms R8.COORD.Series.ser_eq_real
+#check @R11.H11D.FairFamily.fair_family_fails
+#print axioms R11.H11D.FairFamily.fair_family_fails
 #check @R4.CARD.Qwee.chain_comment_conjecture
 #print axioms R4.CARD.Qwee.chain_comment_conjecture
+#check @R11.H11D.Reports.models_on_hats
+#print axioms R11.H11D.Reports.models_on_hats
+#check @R11.H11C.Att.modelMax_attained
+#print axioms R11.H11C.Att.modelMax_attained
+#check @R11.H11C.Att.gramMax_attained
+#print axioms R11.H11C.Att.gramMax_attained
+#check @R6.H6.Max.exists_max
+#print axioms R6.H6.Max.exists_max
+#check @R11.H11B.Graphs.sees4_obsA
+#print axioms R11.H11B.Graphs.sees4_obsA
+#check @R11.H11D.Reports.box_of_model
+#print axioms R11.H11D.Reports.box_of_model
+#check @R11.H11D.Reports.model_of_box
+#print axioms R11.H11D.Reports.model_of_box
+#check @R11.H11A.Approx.finite_approximation_box
+#print axioms R11.H11A.Approx.finite_approximation_box
+#check @R11.H11A.Approx.finite_approximation
+#print axioms R11.H11A.Approx.finite_approximation
+#check @R11.H11A.Uniform.no_uniform_approximation
+#print axioms R11.H11A.Uniform.no_uniform_approximation
+#check @R11.H11B.Graphs.arc_deletion
+#print axioms R11.H11B.Graphs.arc_deletion

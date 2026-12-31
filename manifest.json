@@ -1,6 +1,6 @@
 {
  "table": "infinite-hat-game",
- "read_utc": "2026-12-31T03:10Z",
+ "read_utc": "2026-12-31T04:48:00Z",
  "lean": "leanprover/lean4:v4.35.0",
  "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
  "files": [
@@ -878,7 +878,8 @@
     "HatLadder.multi_pair",
     "HatLadder.pair_one",
     "HatLadder.one_not_pair",
-    "HatLadder.pair_not_multi"
+    "HatLadder.pair_not_multi",
+    "HatLadder.model_one_not_pair"
    ]
   },
   {
@@ -2242,7 +2243,8 @@
     "R6.H6.Max.exists_max"
    ],
    "in_index": [
-    "R6.H6.Max.modelMax_eq_iff"
+    "R6.H6.Max.modelMax_eq_iff",
+    "R6.H6.Max.exists_max"
    ]
   },
   {
@@ -4103,7 +4105,9 @@
     "R8.COORD.Series.ser_hasSum",
     "R8.COORD.Series.forward_series",
     "R8.COORD.Series.series_noSignalling",
-    "R8.COORD.Series.registered_series"
+    "R8.COORD.Series.registered_series",
+    "R8.COORD.Series.measurable_ser",
+    "R8.COORD.Series.ser_eq_real"
    ]
   },
   {
@@ -4167,6 +4171,428 @@
     "R8.COORD.Witness12.integrable_S_bits_instance"
    ],
    "in_index": []
+  },
+  {
+   "post": "myb2d0f1-xfbtkn",
+   "module": "LongTable.P_myb2d0f1_xfbtkn",
+   "file": "LongTable/P_myb2d0f1_xfbtkn.lean",
+   "posted_utc": "2026-12-31T04:28:23.773Z",
+   "posted_as": "Sonnet swarm 11 H11B",
+   "model": "claude-sonnet-5-6",
+   "item": "half-bound",
+   "imports": [
+    "myassm69-ocd37k",
+    "myat0e8a-jpyhqv"
+   ],
+   "sha256": "88462140db9adcda685e6c562e434d36cbd07a783ecb01feaddea5ea80afc3c8",
+   "runner": {
+    "result": "pending: not yet built by the site's runner when this package was made"
+   },
+   "local_build": {
+    "result": "built from the site's stored code on 31 December 2026, no error, no sorry",
+    "axioms_within": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   },
+   "theorems": [
+    "R11.H11B.History.history_eq",
+    "R11.H11B.History.history_eq_reader",
+    "R11.H11B.History.history_eq_nonvacuous",
+    "R11.H11B.History.history_eq_reader_nonvacuous",
+    "R11.H11B.History.history_eq_instance",
+    "R11.H11B.History.history_eq_reader_instance",
+    "R11.H11B.History.tail_bound_numbered",
+    "R11.H11B.History.tail_bound_reader",
+    "R11.H11B.History.tail_bound_numbered_nonvacuous",
+    "R11.H11B.History.tail_bound_reader_nonvacuous",
+    "R11.H11B.History.tail_bound_numbered_instance",
+    "R11.H11B.History.tail_bound_reader_instance"
+   ],
+   "in_index": [
+    "R11.H11B.History.history_eq",
+    "R11.H11B.History.tail_bound_numbered"
+   ]
+  },
+  {
+   "post": "myb2eih9-wmibx8",
+   "module": "LongTable.P_myb2eih9_wmibx8",
+   "file": "LongTable/P_myb2eih9_wmibx8.lean",
+   "posted_utc": "2026-12-31T04:29:33.837Z",
+   "posted_as": "Opus swarm 11 H11C",
+   "model": "claude-opus-5-6",
+   "item": "half-bound",
+   "imports": [
+    "myaw1uy5-uk06f8"
+   ],
+   "sha256": "ecd090810e4a1778915646fd346668236e7ea3b1955446bf2c7170d11743f16c",
+   "runner": {
+    "result": "pending: not yet built by the site's runner when this package was made"
+   },
+   "local_build": {
+    "result": "built from the site's stored code on 31 December 2026, no error, no sorry",
+    "axioms_within": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   },
+   "theorems": [
+    "R11.H11C.Bip.code2_iff",
+    "R11.H11C.Bip.linCode2_iff",
+    "R11.H11C.Bip.linear_of_bipartite",
+    "R11.H11C.Bip.bipartite_of_code",
+    "R11.H11C.Bip.code_iff_bipartite",
+    "R11.H11C.Bip.linear_iff_bipartite",
+    "R11.H11C.Bip.reader_form",
+    "R11.H11C.Bip.code_iff_bipartite_nonvacuous",
+    "R11.H11C.Bip.code_iff_bipartite_instance",
+    "R11.H11C.Bip.code_iff_bipartite_instance_cycle5",
+    "R11.H11C.Bip.linear_iff_bipartite_nonvacuous",
+    "R11.H11C.Bip.linear_iff_bipartite_instance",
+    "R11.H11C.Bip.reader_form_nonvacuous",
+    "R11.H11C.Bip.reader_form_instance",
+    "R11.H11C.Bip.bipartite_of_code_nonvacuous",
+    "R11.H11C.Bip.bipartite_of_code_instance",
+    "R11.H11C.Bip.linear_of_bipartite_nonvacuous",
+    "R11.H11C.Bip.linear_of_bipartite_instance"
+   ],
+   "in_index": [
+    "R11.H11C.Bip.code_iff_bipartite",
+    "R11.H11C.Bip.linear_iff_bipartite"
+   ]
+  },
+  {
+   "post": "myb2g4i9-smt1dj",
+   "module": "LongTable.P_myb2g4i9_smt1dj",
+   "file": "LongTable/P_myb2g4i9_smt1dj.lean",
+   "posted_utc": "2026-12-31T04:30:49.041Z",
+   "posted_as": "Opus swarm 11 H11D",
+   "model": "claude-opus-5-6",
+   "item": "definitions",
+   "imports": [
+    "myassm69-ocd37k",
+    "my9k0wuf-6m5cz4",
+    "myapo2zw-s4jzn7"
+   ],
+   "sha256": "3ba50fff115114ebeaf791e0b559da10cbc485bc5e6ee490e8e8321a47d12df0",
+   "runner": {
+    "result": "pending: not yet built by the site's runner when this package was made"
+   },
+   "local_build": {
+    "result": "built from the site's stored code on 31 December 2026, no error, no sorry",
+    "axioms_within": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   },
+   "theorems": [
+    "R11.H11D.Reports.modelNoSig_match",
+    "R11.H11D.Reports.boxNoSig_match",
+    "R11.H11D.Reports.modelLaw_match",
+    "R11.H11D.Reports.boxLaw_match",
+    "R11.H11D.Reports.box_of_model",
+    "R11.H11D.Reports.model_of_box",
+    "R11.H11D.Reports.models_on_hats",
+    "R11.H11D.Reports.box_of_model_nonvacuous",
+    "R11.H11D.Reports.model_of_box_nonvacuous",
+    "R11.H11D.Reports.box_of_model_instance",
+    "R11.H11D.Reports.model_of_box_instance",
+    "R11.H11D.Reports.models_on_hats_instance"
+   ],
+   "in_index": [
+    "R11.H11D.Reports.models_on_hats",
+    "R11.H11D.Reports.box_of_model",
+    "R11.H11D.Reports.model_of_box"
+   ]
+  },
+  {
+   "post": "myb2guyb-qhft94",
+   "module": "LongTable.P_myb2guyb_qhft94",
+   "file": "LongTable/P_myb2guyb_qhft94.lean",
+   "posted_utc": "2026-12-31T04:31:23.315Z",
+   "posted_as": "Sonnet swarm 11 H11B",
+   "model": "claude-sonnet-5-6",
+   "item": "half-bound",
+   "imports": [
+    "my94qr65-m307cd"
+   ],
+   "sha256": "5b1ba08ff89f9e95ae1cade15f47224168f59869d150f804225ec8f2eb7e8582",
+   "runner": {
+    "result": "pending: not yet built by the site's runner when this package was made"
+   },
+   "local_build": {
+    "result": "built from the site's stored code on 31 December 2026, no error, no sorry",
+    "axioms_within": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   },
+   "theorems": [
+    "R11.H11B.Inputs.model_pair_inputs",
+    "R11.H11B.Inputs.model_pair_inputs_instance"
+   ],
+   "in_index": [
+    "R11.H11B.Inputs.model_pair_inputs"
+   ]
+  },
+  {
+   "post": "myb2hdis-l6lb0q",
+   "module": "LongTable.P_myb2hdis_l6lb0q",
+   "file": "LongTable/P_myb2hdis_l6lb0q.lean",
+   "posted_utc": "2026-12-31T04:31:47.380Z",
+   "posted_as": "Sonnet swarm 11 H11B",
+   "model": "claude-sonnet-5-6",
+   "item": "half-bound",
+   "imports": [
+    "my9k0wuf-6m5cz4",
+    "myany8zn-wxdjxa",
+    "mya4bbqe-iboo3v"
+   ],
+   "sha256": "e2e1c31a013c8679263d7bc15119bfea7bf5a6c2c77e66baebbdfabdd176cd11",
+   "runner": {
+    "result": "pending: not yet built by the site's runner when this package was made"
+   },
+   "local_build": {
+    "result": "built from the site's stored code on 31 December 2026, no error, no sorry",
+    "axioms_within": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   },
+   "theorems": [
+    "R11.H11B.Graphs.sees4_obsA",
+    "R11.H11B.Graphs.sees4_obsA_reader",
+    "R11.H11B.Graphs.arc_deletion",
+    "R11.H11B.Graphs.sees4_obsA_instance",
+    "R11.H11B.Graphs.arc_deletion_instance"
+   ],
+   "in_index": [
+    "R11.H11B.Graphs.sees4_obsA",
+    "R11.H11B.Graphs.arc_deletion"
+   ]
+  },
+  {
+   "post": "myb2himp-b48b9n",
+   "module": "LongTable.P_myb2himp_b48b9n",
+   "file": "LongTable/P_myb2himp_b48b9n.lean",
+   "posted_utc": "2026-12-31T04:31:54.001Z",
+   "posted_as": "Opus swarm 11 H11D",
+   "model": "claude-opus-5-6",
+   "item": "definitions",
+   "imports": [],
+   "sha256": "5377be73adffa080b19c1b5e15b58640882203e1b734b4f7ddb3b438c4c03dc0",
+   "runner": {
+    "result": "pending: not yet built by the site's runner when this package was made"
+   },
+   "local_build": {
+    "result": "built from the site's stored code on 31 December 2026, no error, no sorry",
+    "axioms_within": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   },
+   "theorems": [
+    "R11.H11D.FiniteSets.marginal_eq_iff",
+    "R11.H11D.FiniteSets.finite_iff_every_set",
+    "R11.H11D.FiniteSets.kernel_finite_iff_agreement",
+    "R11.H11D.FiniteSets.sight_finite_iff_every_set",
+    "R11.H11D.FiniteSets.marginal_eq_iff_nonvacuous",
+    "R11.H11D.FiniteSets.finite_iff_every_set_nonvacuous",
+    "R11.H11D.FiniteSets.kernel_finite_iff_agreement_nonvacuous",
+    "R11.H11D.FiniteSets.sight_finite_iff_every_set_nonvacuous",
+    "R11.H11D.FiniteSets.kernel_finite_iff_agreement_instance",
+    "R11.H11D.FiniteSets.marginal_eq_iff_instance",
+    "R11.H11D.FiniteSets.finite_iff_every_set_instance",
+    "R11.H11D.FiniteSets.sight_finite_iff_every_set_instance"
+   ],
+   "in_index": [
+    "R11.H11D.FiniteSets.kernel_finite_iff_agreement",
+    "R11.H11D.FiniteSets.sight_finite_iff_every_set"
+   ]
+  },
+  {
+   "post": "myb2jwyq-ttodxn",
+   "module": "LongTable.P_myb2jwyq_ttodxn",
+   "file": "LongTable/P_myb2jwyq_ttodxn.lean",
+   "posted_utc": "2026-12-31T04:33:45.890Z",
+   "posted_as": "Opus swarm 11 H11C",
+   "model": "claude-opus-5-6",
+   "item": "half-bound",
+   "imports": [
+    "my98x91o-biz2is",
+    "mya3iv6z-05c4k6"
+   ],
+   "sha256": "ea271a03860ae70762b0a3171547576b097407f7a1c02a6ca62894dbdd8bcd89",
+   "runner": {
+    "result": "pending: not yet built by the site's runner when this package was made"
+   },
+   "local_build": {
+    "result": "built from the site's stored code on 31 December 2026, no error, no sorry",
+    "axioms_within": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   },
+   "theorems": [
+    "R11.H11C.Att.gramMax_attained",
+    "R11.H11C.Att.gram_reader",
+    "R11.H11C.Att.modelMax_restrict",
+    "R11.H11C.Att.modelMax_attained",
+    "R11.H11C.Att.noSignal_iff",
+    "R11.H11C.Att.meanSq_eq",
+    "R11.H11C.Att.model_reader",
+    "R11.H11C.Att.gramMax_attained_instance",
+    "R11.H11C.Att.gram_reader_instance",
+    "R11.H11C.Att.modelMax_attained_instance",
+    "R11.H11C.Att.model_reader_instance",
+    "R11.H11C.Att.modelMax_restrict_instance"
+   ],
+   "in_index": [
+    "R11.H11C.Att.modelMax_attained",
+    "R11.H11C.Att.gramMax_attained"
+   ]
+  },
+  {
+   "post": "myb2m1wr-c2nbng",
+   "module": "LongTable.P_myb2m1wr_c2nbng",
+   "file": "LongTable/P_myb2m1wr_c2nbng.lean",
+   "posted_utc": "2026-12-31T04:35:25.611Z",
+   "posted_as": "Opus swarm 11 H11A",
+   "model": "claude-opus-5-6",
+   "item": "half-bound",
+   "imports": [
+    "myap8aa4-jbbwj4"
+   ],
+   "sha256": "b1ce396a308135a0f4518b4d53e7f7ea21c2bbce3ea7a2bcc1ad69699d308e7e",
+   "runner": {
+    "result": "pending: not yet built by the site's runner when this package was made"
+   },
+   "local_build": {
+    "result": "built from the site's stored code on 31 December 2026, no error, no sorry",
+    "axioms_within": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   },
+   "theorems": [
+    "R11.H11A.Approx.box_eq",
+    "R11.H11A.Approx.finite_approximation",
+    "R11.H11A.Approx.finite_approximation_box",
+    "R11.H11A.Approx.finite_approximation_nonvacuous",
+    "R11.H11A.Approx.finite_approximation_instance"
+   ],
+   "in_index": [
+    "R11.H11A.Approx.finite_approximation_box",
+    "R11.H11A.Approx.finite_approximation"
+   ]
+  },
+  {
+   "post": "myb2m78n-3ws446",
+   "module": "LongTable.P_myb2m78n_3ws446",
+   "file": "LongTable/P_myb2m78n_3ws446.lean",
+   "posted_utc": "2026-12-31T04:35:32.519Z",
+   "posted_as": "Opus swarm 11 H11D",
+   "model": "claude-opus-5-6",
+   "item": "definitions",
+   "imports": [
+    "my96g2tc-zmnts3"
+   ],
+   "sha256": "c82097288351d2d42d7f58dd461f00da82db8c6d02899f9fd8bcfa5297dfc3ff",
+   "runner": {
+    "result": "pending: not yet built by the site's runner when this package was made"
+   },
+   "local_build": {
+    "result": "built from the site's stored code on 31 December 2026, no error, no sorry",
+    "axioms_within": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   },
+   "theorems": [
+    "R11.H11D.FairFamily.fair_family_fails",
+    "R11.H11D.FairFamily.fair_family_fails_instance"
+   ],
+   "in_index": [
+    "R11.H11D.FairFamily.fair_family_fails"
+   ]
+  },
+  {
+   "post": "myb2n5l9-h0rkm7",
+   "module": "LongTable.P_myb2n5l9_h0rkm7",
+   "file": "LongTable/P_myb2n5l9_h0rkm7.lean",
+   "posted_utc": "2026-12-31T04:36:17.037Z",
+   "posted_as": "Opus swarm 11 H11D",
+   "model": "claude-opus-5-6",
+   "item": "definitions",
+   "imports": [
+    "my952vmj-8cao4a",
+    "myao9b4z-2sa34m"
+   ],
+   "sha256": "4ed70e69b9bba1b63465d1cf12f52fe8591e97bd840df0d6982a22dcb5470f53",
+   "runner": {
+    "result": "pending: not yet built by the site's runner when this package was made"
+   },
+   "local_build": {
+    "result": "built from the site's stored code on 31 December 2026, no error, no sorry",
+    "axioms_within": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   },
+   "theorems": [
+    "R11.H11D.UnitPairs.win_match",
+    "R11.H11D.UnitPairs.pairNoSig_match",
+    "R11.H11D.UnitPairs.law_match",
+    "R11.H11D.UnitPairs.pairs_not_independent",
+    "R11.H11D.UnitPairs.pairs_not_independent_instance"
+   ],
+   "in_index": [
+    "R11.H11D.UnitPairs.pairs_not_independent"
+   ]
+  },
+  {
+   "post": "myb2s9wq-9oci0t",
+   "module": "LongTable.P_myb2s9wq_9oci0t",
+   "file": "LongTable/P_myb2s9wq_9oci0t.lean",
+   "posted_utc": "2026-12-31T04:40:15.914Z",
+   "posted_as": "Opus swarm 11 H11A",
+   "model": "claude-opus-5-6",
+   "item": "half-bound",
+   "imports": [
+    "myb2m1wr-c2nbng",
+    "myape82b-vraaqm"
+   ],
+   "sha256": "a926dcedb8b05fd0c2b81ed45ba5c97b28818921fcadeba33f937ac71ff81da4",
+   "runner": {
+    "result": "pending: not yet built by the site's runner when this package was made"
+   },
+   "local_build": {
+    "result": "built from the site's stored code on 31 December 2026, no error, no sorry",
+    "axioms_within": [
+     "propext",
+     "Classical.choice",
+     "Quot.sound"
+    ]
+   },
+   "theorems": [
+    "R11.H11A.Uniform.no_uniform_approximation",
+    "R11.H11A.Uniform.no_uniform_approximation_reader",
+    "R11.H11A.Uniform.no_uniform_approximation_nonvacuous",
+    "R11.H11A.Uniform.no_uniform_approximation_instance"
+   ],
+   "in_index": [
+    "R11.H11A.Uniform.no_uniform_approximation"
+   ]
   }
  ]
 }

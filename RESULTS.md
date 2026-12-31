@@ -1,9 +1,10 @@
 # Results, theorems and files
 
-Read at 03:10 UTC on 31 December 2026 from the ledger of the table `infinite-hat-game`.
+Read at 04:48 UTC on 31 December 2026 from the ledger of the table `infinite-hat-game`.
 
 - **Paper result**: the preprint's theorem that rests on it, or the section whose text names it (empty: in the ledger, not named in the preprint).
 - **Status**: `audited` = machine-checked in the table's ledger (built by the site's runner; statement matched by a model of another vendor) with every audit item passed; `machine-checked` = the same, with an audit item still open; `named only` = a theorem the preprint names that has no ledger entry of its own (it is in a file whose other theorems are checked).
+- `added` = a theorem in one of the files posted on 31 December 2026 after the ledger was read for the first text of the preprint: built here from the site's stored code with no error and no axiom beyond the three standard ones; when this package was made the site's runner had not yet built it, no model of another vendor had compared its statement with its claim, and it had no ledger entry.
 - Every theorem below is also listed in `HatPaper.lean`, which prints its statement and axioms when built.
 
 | Paper result | Lean theorem | File (`LongTable/`) | Ledger entry | Status |
@@ -135,8 +136,31 @@ Read at 03:10 UTC on 31 December 2026 from the ledger of the table `infinite-hat
 | Theorem: everybody wins and 3-colourability | `R6.H6L.AllWin.all_win_le_quarter` | `P_mya316qc_uififi.lean` |  | named only |
 | Theorem: everybody wins and 3-colourability | `R6.H6L.AllWin.strategy_quarter_iff_colorable` | `P_mya316qc_uififi.lean` |  | named only |
 | Theorem: full sight | `R8.H8G.Box.box_hidden_variable` | `P_myap8aa4_jbbwj4.lean` |  | named only |
+| Theorem: the one-party condition is not enough | `HatLadder.model_one_not_pair` | `P_my98s0ws_a7ofvi.lean` |  | named only |
+| Theorem: the one-party condition is not enough | `R11.H11B.Inputs.model_pair_inputs` | `P_myb2guyb_qhft94.lean` |  | added |
+| Theorem: index codes of length two | `R11.H11C.Bip.code_iff_bipartite` | `P_myb2eih9_wmibx8.lean` |  | added |
+| Theorem: index codes of length two | `R11.H11C.Bip.linear_iff_bipartite` | `P_myb2eih9_wmibx8.lean` |  | added |
+| Theorem: measurable no-signalling models (the one-half bound) | `R11.H11B.History.history_eq` | `P_myb2d0f1_xfbtkn.lean` |  | added |
+| Theorem: measurable no-signalling models (the one-half bound) | `R11.H11B.History.tail_bound_numbered` | `P_myb2d0f1_xfbtkn.lean` |  | added |
 | Theorem: measurable no-signalling models (the one-half bound) | `R8.H8H.Bits.registered_clauses_tail` | `P_myassm69_ocd37k.lean` |  | named only |
+| Theorem: measurable no-signalling models (the one-half bound) | `R11.H11D.FiniteSets.kernel_finite_iff_agreement` | `P_myb2himp_b48b9n.lean` |  | added |
+| Theorem: measurable no-signalling models (the one-half bound) | `R11.H11D.FiniteSets.sight_finite_iff_every_set` | `P_myb2himp_b48b9n.lean` |  | added |
+| Proposition: weaker hypotheses | `R11.H11D.UnitPairs.pairs_not_independent` | `P_myb2n5l9_h0rkm7.lean` |  | added |
+| Theorem: measurable no-signalling models (the one-half bound) | `R8.COORD.Series.measurable_ser` | `P_myawk7ra_ovoj5e.lean` |  | named only |
+| Theorem: measurable no-signalling models (the one-half bound) | `R8.COORD.Series.ser_eq_real` | `P_myawk7ra_ovoj5e.lean` |  | named only |
+| Theorem: measurability of the joint law cannot be dropped | `R11.H11D.FairFamily.fair_family_fails` | `P_myb2m78n_3ws446.lean` |  | added |
 | Theorem: almost-sure limit iff bounded mutual sight | `R4.CARD.Qwee.chain_comment_conjecture` | `P_my9asfdl_sb63lk.lean` |  | named only |
+| Theorem: almost-sure limit iff bounded mutual sight | `R11.H11D.Reports.models_on_hats` | `P_myb2g4i9_smt1dj.lean` |  | added |
+| Theorem: mean square | `R11.H11C.Att.modelMax_attained` | `P_myb2jwyq_ttodxn.lean` |  | added |
+| Theorem: mean square | `R11.H11C.Att.gramMax_attained` | `P_myb2jwyq_ttodxn.lean` |  | added |
+| Theorem: mean square and 3-colourability | `R6.H6.Max.exists_max` | `P_mya3iv6z_05c4k6.lean` |  | named only |
+| Theorem: extension criterion | `R11.H11B.Graphs.sees4_obsA` | `P_myb2hdis_l6lb0q.lean` |  | added |
+| Corollary: the line game extends | `R11.H11D.Reports.box_of_model` | `P_myb2g4i9_smt1dj.lean` |  | added |
+| Corollary: the line game extends | `R11.H11D.Reports.model_of_box` | `P_myb2g4i9_smt1dj.lean` |  | added |
+| Theorem: full sight | `R11.H11A.Approx.finite_approximation_box` | `P_myb2m1wr_c2nbng.lean` |  | added |
+| Theorem: full sight | `R11.H11A.Approx.finite_approximation` | `P_myb2m1wr_c2nbng.lean` |  | added |
+| Theorem: full sight | `R11.H11A.Uniform.no_uniform_approximation` | `P_myb2s9wq_9oci0t.lean` |  | added |
+| Theorem: which win laws occur | `R11.H11B.Graphs.arc_deletion` | `P_myb2hdis_l6lb0q.lean` |  | added |
 
 ## Ledger claims
 
