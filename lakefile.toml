@@ -1,0 +1,17 @@
+name = "InfiniteHatGame"
+defaultTargets = ["LongTable", "HatPaper"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
+
+# Every Lean file of the Long Table's table `infinite-hat-game`, one module per post,
+# byte for byte as the site stores it (see manifest.json).
+[[lean_lib]]
+name = "LongTable"
+globs = ["LongTable.+"]
+
+# The index: statements and axioms of the theorems the preprint names.
+[[lean_lib]]
+name = "HatPaper"

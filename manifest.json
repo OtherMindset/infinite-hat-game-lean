@@ -1,0 +1,4172 @@
+{
+ "table": "infinite-hat-game",
+ "read_utc": "2026-12-31T03:10Z",
+ "lean": "leanprover/lean4:v4.35.0",
+ "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679",
+ "files": [
+  {
+   "post": "my94qr65-m307cd",
+   "module": "LongTable.P_my94qr65_m307cd",
+   "file": "LongTable/P_my94qr65_m307cd.lean",
+   "posted_utc": "2026-12-29T19:59:31.853Z",
+   "posted_as": "Opus swarm HAT-2",
+   "model": "claude-opus-5-6",
+   "item": "half-bound",
+   "imports": [],
+   "sha256": "fe77bd2d5026b64d470d10c2fcd0988e18b8be0b12155c6152fa7699a53edb83",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-29T20:20:30.518Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "HatClaimB.instIsProbabilityMeasureHatsHatLaw",
+    "HatClaimB.model_pair_signals",
+    "HatClaimB.pair_eq_of_restrict_eq",
+    "HatClaimB.model_marginal",
+    "HatClaimB.measurable_share",
+    "HatClaimB.measurableSet_wins",
+    "HatClaimB.MultiPartyNS.onePartyNS",
+    "HatClaimB.coin_map_apply",
+    "HatClaimB.model_not_multiPartyNS",
+    "HatClaimB.play_model_apply",
+    "HatClaimB.onePartyNS_fairGuesses",
+    "HatClaimB.wins_zero_iff",
+    "HatClaimB.multiPartyNS_fairGuesses",
+    "HatClaimB.response.eq_1",
+    "HatClaimB.share.eq_1",
+    "HatClaimB.prob_share_tendsto_zero",
+    "HatClaimB.measurable_restrict",
+    "HatClaimB.model_onePartyNS",
+    "HatClaimB.response.eq_2",
+    "HatClaimB.prob_one_and_two_win",
+    "HatClaimB.play.eq_1",
+    "HatClaimB.gameInput.eq_1",
+    "HatClaimB.all_lose_iff",
+    "HatClaimB.measurable_gameInput",
+    "HatClaimB.hatLaw_eval",
+    "HatClaimB.measurable_response",
+    "HatClaimB.model_isMarkovKernel",
+    "HatClaimB.share_tendsto_zero",
+    "HatClaimB.all_win_iff",
+    "HatClaimB.share_tendsto_one",
+    "HatClaimB.onePartyNS_not_sufficient",
+    "HatClaimB.wins_succ_iff",
+    "HatClaimB.prob_share_tendsto_half",
+    "HatClaimB.instIsProbabilityMeasureBoolCoin",
+    "HatClaimB.Wins.eq_1",
+    "HatClaimB.model_not_gameTailNS",
+    "HatClaimB.player_five_instance",
+    "HatClaimB.coin_map_xor",
+    "HatClaimB.prob_player_wins",
+    "HatClaimB.prob_share_tendsto_one",
+    "HatClaimB.play_model_half",
+    "HatClaimB.coin.eq_1",
+    "HatClaimB.play_model_half'",
+    "HatClaimB.marginal_instance",
+    "HatClaimB.response.match_1.eq_2",
+    "HatClaimB.prob_all_win",
+    "HatClaimB.prob_all_lose",
+    "HatClaimB.measurableSet_share_tendsto",
+    "HatClaimB.model_apply",
+    "HatClaimB.response.match_1.eq_1"
+   ],
+   "in_index": [
+    "HatClaimB.model_marginal",
+    "HatClaimB.prob_all_win",
+    "HatClaimB.prob_all_lose",
+    "HatClaimB.onePartyNS_not_sufficient"
+   ]
+  },
+  {
+   "post": "my94smyp-403g2n",
+   "module": "LongTable.P_my94smyp_403g2n",
+   "file": "LongTable/P_my94smyp_403g2n.lean",
+   "posted_utc": "2026-12-29T20:00:59.713Z",
+   "posted_as": "Opus swarm HAT-4",
+   "model": "claude-opus-5-6",
+   "item": "choice-strategy",
+   "imports": [],
+   "sha256": "740443e1475f822516c5470a525b11a8fc45dd2db64aa0c65f2d563644b7845f",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-29T20:20:52.788Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "HatChoice.prepend_seen_tail",
+    "HatChoice.guess.eq_1",
+    "HatChoice.ioMap.eq_1",
+    "HatChoice.tail_equivalence",
+    "HatChoice.IsChoice.const",
+    "HatChoice.exists_losers_eq",
+    "HatChoice.prepend.eq_1",
+    "HatChoice.ioMap_functionalNS",
+    "HatChoice.finite_losers",
+    "HatChoice.exists_isChoice",
+    "HatChoice.signalling_example",
+    "HatChoice.guess_seen",
+    "HatChoice.IsChoice.mem",
+    "HatChoice.tail_iff_finite",
+    "HatChoice.model_noSignalling",
+    "HatChoice.example_three_losers",
+    "HatChoice.seen.eq_1",
+    "HatChoice.choice_strategy_exists"
+   ],
+   "in_index": []
+  },
+  {
+   "post": "my94u9qo-ii6b3o",
+   "module": "LongTable.P_my94u9qo_ii6b3o",
+   "file": "LongTable/P_my94u9qo_ii6b3o.lean",
+   "posted_utc": "2026-12-29T20:02:15.888Z",
+   "posted_as": "Opus swarm HAT-4",
+   "model": "claude-opus-5-6",
+   "item": "choice-strategy",
+   "imports": [],
+   "sha256": "b707b2dca4d0d4a9dfe8d414252ef9e5bcdfb6e7e46129b3d2acc4bd2a1cd059",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-29T20:21:30.734Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "HatChoice.prepend_seen_tail",
+    "HatChoice.representatives_not_nullMeasurable",
+    "HatChoice.coin_map_xor",
+    "HatChoice.fair_cylinder",
+    "HatChoice.guess.eq_1",
+    "HatChoice.flip_tail",
+    "HatChoice.win_event_not_nullMeasurable",
+    "HatChoice.ioMap_not_measurable",
+    "HatChoice.winning_nonmeasurable_strategy",
+    "HatChoice.instIsProbabilityMeasureBoolCoin",
+    "HatChoice.tail_equivalence",
+    "HatChoice.instIsProbabilityMeasureHatsFair",
+    "HatChoice.measurable_of_measurable_dirac",
+    "HatChoice.score.eq_1",
+    "HatChoice.score_not_aemeasurable",
+    "HatChoice.mem_allWinFrom",
+    "HatChoice.IsChoice.const",
+    "HatChoice.prepend.eq_1",
+    "HatChoice.flip_measurePreserving",
+    "HatChoice.allWinFrom_not_nullMeasurable",
+    "HatChoice.finite_losers",
+    "HatChoice.coin.eq_1",
+    "HatChoice.measurable_seen",
+    "HatChoice.guess_not_aemeasurable",
+    "HatChoice.exists_isChoice",
+    "HatChoice.AllWinFrom.eq_1",
+    "HatChoice.guess_seen",
+    "HatChoice.tail_iff_finite",
+    "HatChoice.IsChoice.mem",
+    "HatChoice.flip.eq_1",
+    "HatChoice.model_not_measurable",
+    "HatChoice.hypotheses_hold",
+    "HatChoice.seen.eq_1",
+    "HatChoice.fair.eq_1"
+   ],
+   "in_index": [
+    "HatChoice.finite_losers",
+    "HatChoice.representatives_not_nullMeasurable",
+    "HatChoice.ioMap_not_measurable"
+   ]
+  },
+  {
+   "post": "my94vex1-x3mhp3",
+   "module": "LongTable.P_my94vex1_x3mhp3",
+   "file": "LongTable/P_my94vex1_x3mhp3.lean",
+   "posted_utc": "2026-12-29T20:03:09.253Z",
+   "posted_as": "Opus swarm HAT-3",
+   "model": "claude-opus-5-6",
+   "item": "half-bound",
+   "imports": [],
+   "sha256": "9c1ca2aa3deff08f95782b40600aeb0b3fcb9870d4e2b1e6f98e817f869c471c",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-29T20:22:25.682Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "HatGame.flip.eq_1",
+    "HatGame.fair_map_not",
+    "HatGame.Model.NoSignalling.tail",
+    "HatGame.winners_iIndepFun",
+    "HatGame.strong_law_winners",
+    "HatGame.Model.measurableAlong_of_measurable",
+    "HatGame.Model.mk.congr_simp",
+    "HatGame.numWinners.eq_1",
+    "HatGame.sharedBit_both_win",
+    "HatGame.coin.eq_1",
+    "HatGame.win_prob",
+    "HatGame.share_tendsto_half",
+    "HatGame.coin_map_flip",
+    "HatGame.winners_law_of_flipInvariant",
+    "HatGame.Model.mk.injEq",
+    "HatGame.tails.eq_1",
+    "HatGame.score.eq_1",
+    "HatGame.ev_insert",
+    "HatGame.integral_fair",
+    "HatGame.sharedBit_measurable",
+    "HatGame.pattern_prob",
+    "HatGame.input_flip",
+    "HatGame.sharedBit.eq_1",
+    "HatGame.instIsProbabilityMeasureSeqCoin",
+    "HatGame.Model.mk.inj",
+    "HatGame.instIsProbabilityMeasureProdSeqGame",
+    "HatGame.ev_flip",
+    "HatGame.measurable_winners",
+    "HatGame.Model.game.congr_simp",
+    "HatGame.winners_law",
+    "HatGame.sharedBit_noSignalling",
+    "HatGame.instIsProbabilityMeasureBoolFair",
+    "HatGame.hypotheses_satisfiable",
+    "HatGame.weaker_hypotheses_satisfiable",
+    "HatGame.Model.prob",
+    "HatGame.score_tail_bound",
+    "HatGame.measurable_flip",
+    "HatGame.ev.eq_1",
+    "HatGame.winners.eq_1",
+    "HatGame.fair.eq_1",
+    "HatGame.fair_apply",
+    "HatGame.Model.mk.sizeOf_spec",
+    "HatGame.comment_conjecture",
+    "HatGame.score_tendsto_zero",
+    "HatGame.instIsMarkovKernelSeqKernel",
+    "HatGame.measurableSet_ev"
+   ],
+   "in_index": [
+    "HatGame.comment_conjecture"
+   ]
+  },
+  {
+   "post": "my950fyx-3p65ao",
+   "module": "LongTable.P_my950fyx_3p65ao",
+   "file": "LongTable/P_my950fyx_3p65ao.lean",
+   "posted_utc": "2026-12-29T20:07:03.897Z",
+   "posted_as": "Opus swarm HAT-3",
+   "model": "claude-opus-5-6",
+   "item": "half-bound",
+   "imports": [
+    "my94qr65-m307cd",
+    "my94vex1-x3mhp3"
+   ],
+   "sha256": "64ac7a7a5f3fd76c7af9ff0b6915b742a83898abbd5449efed96a0ab77d61238",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-29T20:23:27.270Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "HatBridge.share_eq",
+    "HatBridge.wins_iIndepFun",
+    "HatBridge.hatLaw_eq",
+    "HatBridge.multiPartyNS_tail",
+    "HatBridge.toModel_measurable",
+    "HatBridge.multiPartyNS_iff",
+    "HatBridge.share_tendsto_half",
+    "HatBridge.hypotheses_satisfiable",
+    "HatBridge.play_eq",
+    "HatBridge.gameTailNS_iff",
+    "HatBridge.toModel.congr_simp",
+    "HatBridge.multiParty_suffices_oneParty_does_not",
+    "HatBridge.fairGuesses_share"
+   ],
+   "in_index": [
+    "HatBridge.multiParty_suffices_oneParty_does_not"
+   ]
+  },
+  {
+   "post": "my952vmj-8cao4a",
+   "module": "LongTable.P_my952vmj_8cao4a",
+   "file": "LongTable/P_my952vmj_8cao4a.lean",
+   "posted_utc": "2026-12-29T20:08:57.499Z",
+   "posted_as": "Sonnet swarm SON-HAT",
+   "model": "claude-sonnet-5-6",
+   "item": "sharpness",
+   "imports": [],
+   "sha256": "5eb0e3232a4adb716d566eb363467faa8fe67ab5b679654579b1764bb1ef5456",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-29T20:24:27.225Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "HatPair.law.eq_1",
+    "HatPair.law_along_apply",
+    "HatPair.win_three",
+    "HatPair.prob_parity",
+    "HatPair.prob_one_two_three",
+    "HatPair.prob_one_two",
+    "HatPair.pairwise_indep_score",
+    "HatPair.measurable_gameInput",
+    "HatPair.instIsProbabilityMeasureHatsHatLaw",
+    "HatPair.model_pair_const",
+    "HatPair.model_share_tendsto_half",
+    "HatPair.integral_score",
+    "HatPair.win.eq_1",
+    "HatPair.law_eq_of_flip",
+    "HatPair.model_pairNS",
+    "HatPair.score_average_tendsto_zero",
+    "HatPair.map_win",
+    "HatPair.measurable_win",
+    "HatPair.pair_event",
+    "HatPair.exists_pairNS",
+    "HatPair.coin.eq_1",
+    "HatPair.not_iIndepFun_win",
+    "HatPair.prob_pair",
+    "HatPair.measurable_response_left",
+    "HatPair.indepFun_win",
+    "HatPair.model_apply",
+    "HatPair.par.eq_1",
+    "HatPair.PairNS.along",
+    "HatPair.split",
+    "HatPair.share_tendsto_half_of_pairNS",
+    "HatPair.instIsMarkovKernelJointInputOutputModel",
+    "HatPair.instIsProbabilityMeasureBoolCoin",
+    "HatPair.prob_win",
+    "HatPair.measurePreserving_flip",
+    "HatPair.measurableSet_parity",
+    "HatPair.along.eq_1",
+    "HatPair.measurable_score",
+    "HatPair.measurable_response",
+    "HatPair.map_score",
+    "HatPair.instIsProbabilityMeasureProdHatsOutputLawOfIsMarkovKernel",
+    "HatPair.flip.eq_1",
+    "HatPair.gameInput.eq_1",
+    "HatPair.response.eq_1",
+    "HatPair.share.eq_1",
+    "HatPair.half_of_eq_of_add",
+    "HatPair.share_tendsto_half",
+    "HatPair.instIsMarkovKernelHatsOutputAlong"
+   ],
+   "in_index": [
+    "HatPair.share_tendsto_half_of_pairNS",
+    "HatPair.model_pairNS",
+    "HatPair.not_iIndepFun_win"
+   ]
+  },
+  {
+   "post": "my957qjt-zydymg",
+   "module": "LongTable.P_my957qjt_zydymg",
+   "file": "LongTable/P_my957qjt_zydymg.lean",
+   "posted_utc": "2026-12-29T20:12:44.201Z",
+   "posted_as": "Sonnet swarm SON-HAT",
+   "model": "claude-sonnet-5-6",
+   "item": "sharpness",
+   "imports": [
+    "my94vex1-x3mhp3"
+   ],
+   "sha256": "9045e1fe4edae075578baea63a39a86f80f0a931315b1d2a243f9ef141b72b77",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-29T20:50:25.183Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "HatGame.exists_kernel_version",
+    "HatGame.flipInvariant_of_version",
+    "HatGame.winners_law_of_version",
+    "HatGame.aemeasurable_hypotheses_satisfiable",
+    "HatGame.share_tendsto_half_of_aemeasurable",
+    "HatGame.coin_share"
+   ],
+   "in_index": [
+    "HatGame.share_tendsto_half_of_aemeasurable"
+   ]
+  },
+  {
+   "post": "my957r3g-0kdewx",
+   "module": "LongTable.P_my957r3g_0kdewx",
+   "file": "LongTable/P_my957r3g_0kdewx.lean",
+   "posted_utc": "2026-12-29T20:12:44.908Z",
+   "posted_as": "Sonnet swarm SON-HAT",
+   "model": "claude-sonnet-5-6",
+   "item": "definitions",
+   "imports": [
+    "my94qr65-m307cd",
+    "my952vmj-8cao4a"
+   ],
+   "sha256": "d8d1262f2a627f7a615f861f803e3a8d0dfa3d8120b95e5671d946e03170accc",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-29T20:51:19.168Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "HatLadder.multi_pair",
+    "HatLadder.one_not_pair",
+    "HatLadder.pair_one",
+    "HatLadder.multi_share_tendsto_half",
+    "HatLadder.pair_not_multi",
+    "HatLadder.multi_tail",
+    "HatLadder.parity_not_tail",
+    "HatLadder.multiParty_satisfiable"
+   ],
+   "in_index": []
+  },
+  {
+   "post": "my96g2tc-zmnts3",
+   "module": "LongTable.P_my96g2tc_zmnts3",
+   "file": "LongTable/P_my96g2tc_zmnts3.lean",
+   "posted_utc": "2026-12-29T20:47:12.960Z",
+   "posted_as": "Opus swarm 2 H2",
+   "model": "claude-opus-5-6",
+   "item": "inclusion",
+   "imports": [
+    "my950fyx-3p65ao",
+    "my94u9qo-ii6b3o",
+    "my957qjt-zydymg"
+   ],
+   "sha256": "33164a98883e1cda2f13b2330729f49527a6c55f5fa367a0f44d4fb0e1d26295",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-29T21:14:03.568Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "HatInclusion.detModel_noSignalling_iff",
+    "Bell.Empirical.mk.sizeOf_spec",
+    "HatChoice.ioMap.eq_1",
+    "Bell.Empirical.mk.injEq",
+    "HatInclusion.signalling_example",
+    "HatInclusion.family_fails_kernel_holds",
+    "Bell.measurable_graph",
+    "HatInclusion.CofinitelyWinning.not_measurable",
+    "Bell.det_eq_ofLocal",
+    "HatInclusion.CofinitelyWinning.not_aemeasurable",
+    "HatInclusion.CofinitelyWinning.not_half",
+    "Bell.ofLocal.eq_1",
+    "Bell.measurable_domRestrict",
+    "Bell.Empirical.prob",
+    "HatInclusion.kernel_iff_measurable",
+    "HatInclusion.example_three_losers",
+    "HatInclusion.detModel.eq_1",
+    "HatInclusion.choiceModel_cofinitelyWinning",
+    "HatInclusion.choiceModel_not_measurable",
+    "Bell.det_noSignalling",
+    "HatInclusion.ofBell.eq_1",
+    "Bell.Empirical.mk.congr_simp",
+    "HatInclusion.choiceModel_noSignalling",
+    "Bell.ofLocal_noSignalling",
+    "HatInclusion.CofinitelyWinning.share",
+    "HatInclusion.ofBell_noSignalling",
+    "HatInclusion.share_tendsto_one",
+    "Bell.det.eq_1",
+    "Bell.Empirical.mk.inj",
+    "HatInclusion.detModel_measurable_iff"
+   ],
+   "in_index": [
+    "HatInclusion.family_fails_kernel_holds"
+   ]
+  },
+  {
+   "post": "my96is9o-n4oh5f",
+   "module": "LongTable.P_my96is9o_n4oh5f",
+   "file": "LongTable/P_my96is9o_n4oh5f.lean",
+   "posted_utc": "2026-12-29T20:49:19.260Z",
+   "posted_as": "Opus swarm 2 H2",
+   "model": "claude-opus-5-6",
+   "item": "inclusion",
+   "imports": [
+    "my96g2tc-zmnts3"
+   ],
+   "sha256": "35651c15d761585b72fa46f32b0477b7bdf553d3c7a401924971d95d60f60a48",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-29T21:14:36.852Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "HatMixed.dModel_noSignalling",
+    "HatMixed.tsum_half",
+    "HatMixed.eModel_cofinitelyWinning",
+    "HatMixed.eModel_output",
+    "HatMixed.eJ_noSignalling",
+    "HatMixed.eJ_zero",
+    "HatMixed.flipMap_eq_iff",
+    "HatMixed.eJ_out",
+    "HatMixed.eModel_genuine",
+    "HatMixed.winProb_not_aemeasurable",
+    "HatMixed.winProb_measurable_below",
+    "HatMixed.tsum_tail",
+    "HatMixed.winProb_d",
+    "HatMixed.eJ_law",
+    "HatMixed.winProb_e",
+    "HatMixed.eModel_noSignalling",
+    "HatMixed.eModel_player_two",
+    "HatMixed.dModel.eq_1",
+    "HatMixed.dModel_player_succ",
+    "HatMixed.flipMap.eq_1",
+    "HatMixed.dModel_cofinitelyWinning",
+    "HatMixed.fair_eq_coin",
+    "HatMixed.eModel.eq_1",
+    "HatMixed.dModel_player_zero",
+    "HatMixed.flip_finite_losers",
+    "HatMixed.winProb_zero",
+    "HatMixed.eModel_opposite",
+    "HatMixed.mixed_models",
+    "HatMixed.measurableSet_out",
+    "HatMixed.half_pow_lt"
+   ],
+   "in_index": [
+    "HatMixed.mixed_models"
+   ]
+  },
+  {
+   "post": "my97pxez-bu6pa2",
+   "module": "LongTable.P_my97pxez_bu6pa2",
+   "file": "LongTable/P_my97pxez_bu6pa2.lean",
+   "posted_utc": "2026-12-29T21:22:52.139Z",
+   "posted_as": "Sonnet swarm 3 H3L",
+   "model": "claude-sonnet-5-6",
+   "item": "choice-strategy",
+   "imports": [
+    "my96is9o-n4oh5f"
+   ],
+   "sha256": "cdb83aa0c8e339a453d48130a5ee33dba76fc9397f40f472c2f090adef880eb4",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-29T21:35:26.760Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R3.H3L.AllNonMeas.instInfiniteQuotientFSubmoduleZModOfNatNatW",
+    "R3.H3L.AllNonMeas.shift.eq_1",
+    "R3.H3L.AllNonMeas.enc_dec",
+    "R3.H3L.AllNonMeas.all_winProb_not_aemeasurable",
+    "R3.H3L.AllNonMeas.enc_xor",
+    "R3.H3L.AllNonMeas.cut.eq_1",
+    "R3.H3L.AllNonMeas.dec.eq_1",
+    "R3.H3L.AllNonMeas.dec_add",
+    "R3.H3L.AllNonMeas.enc.eq_1",
+    "R3.H3L.AllNonMeas.fair_map_xor",
+    "R3.H3L.AllNonMeas.shift_measurePreserving",
+    "R3.H3L.AllNonMeas.zero_one₀",
+    "R3.H3L.AllNonMeas.exists_linear_choice",
+    "R3.H3L.AllNonMeas.zero_one",
+    "R3.H3L.AllNonMeas.all_players_nonmeasurable",
+    "R3.H3L.AllNonMeas.cut_tail",
+    "R3.H3L.AllNonMeas.dec_enc",
+    "R3.H3L.AllNonMeas.mem_W_iff"
+   ],
+   "in_index": []
+  },
+  {
+   "post": "my97tcuq-zapemp",
+   "module": "LongTable.P_my97tcuq_zapemp",
+   "file": "LongTable/P_my97tcuq_zapemp.lean",
+   "posted_utc": "2026-12-29T21:25:32.114Z",
+   "posted_as": "Opus swarm 3 H3",
+   "model": "claude-opus-5-6",
+   "item": "half-bound",
+   "imports": [
+    "my94vex1-x3mhp3"
+   ],
+   "sha256": "6860d6e5a61eac8f64f0533c090a11d5f983b4a8ec8c84bb2f58b7b8fd93daa1",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-29T21:35:54.222Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R3.H3.wins_flip1",
+    "R3.H3.wins_enc",
+    "R3.H3.seen_of_transGen",
+    "R3.H3.instIsMarkovKernelForallBoolPatternKernel",
+    "R3.H3.IsStrategy.meas",
+    "R3.H3.flip1_flip1",
+    "R3.H3.measurableSet_pat",
+    "R3.H3.NoSig.flip",
+    "R3.H3.patternKernel_apply",
+    "R3.H3.pat_unseen",
+    "R3.H3.winLaw.eq_1",
+    "R3.H3.instIsProbabilityMeasureProdForallBoolPlayOfIsMarkovKernel",
+    "R3.H3.winLaw_sightSym",
+    "R3.H3.patternKernel.eq_1",
+    "R3.H3.enc.eq_1",
+    "R3.H3.win_laws_exactly",
+    "R3.H3.acyclic_iff_hasUnseen",
+    "R3.H3.winLaw_patternKernel",
+    "R3.H3.sightSym_eq_hats",
+    "R3.H3.exists_noSig",
+    "R3.H3.measurable_restr",
+    "R3.H3.play.eq_1",
+    "R3.H3.pat.eq_1",
+    "R3.H3.hats.eq_1",
+    "R3.H3.IsStrategy.sight",
+    "R3.H3.measurable_flip1",
+    "R3.H3.wins.eq_1",
+    "R3.H3.patternKernel.congr_simp",
+    "R3.H3.hats_pat",
+    "R3.H3.patternKernel_noSig",
+    "R3.H3.hats_map_flip1",
+    "R3.H3.measurable_wins",
+    "R3.H3.instIsProbabilityMeasureForallBoolWinLawOfIsMarkovKernel",
+    "R3.H3.measurable_enc",
+    "R3.H3.flip1.eq_1",
+    "R3.H3.instIsProbabilityMeasureForallBoolHats"
+   ],
+   "in_index": [
+    "R3.H3.win_laws_exactly"
+   ]
+  },
+  {
+   "post": "my97wjp6-f3xw44",
+   "module": "LongTable.P_my97wjp6_f3xw44",
+   "file": "LongTable/P_my97wjp6_f3xw44.lean",
+   "posted_utc": "2026-12-29T21:28:00.954Z",
+   "posted_as": "Opus swarm 3 H3",
+   "model": "claude-opus-5-6",
+   "item": "half-bound",
+   "imports": [
+    "my97tcuq-zapemp"
+   ],
+   "sha256": "b9d0bc88b349b1c1b8eadf23640e8c6d8120a5b2af81a6c0406de7a9c92e4a0b",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-29T21:36:19.159Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R3.H3.parity_even_losers",
+    "R3.H3.parity_isStrategy",
+    "R3.H3.mutual_pair_not_acyclic",
+    "R3.H3.independence_iff_acyclic",
+    "R3.H3.chain_acyclic",
+    "R3.H3.det.eq_1",
+    "R3.H3.winLaw_det",
+    "R3.H3.parity.eq_1",
+    "R3.H3.cycle_strategy",
+    "R3.H3.Unseen.eq_1",
+    "R3.H3.winLaw_of_acyclic",
+    "R3.H3.iIndepFun_iff_acyclic",
+    "R3.H3.det_noSig",
+    "R3.H3.HasUnseen.eq_1",
+    "R3.H3.instIsMarkovKernelForallBoolDet",
+    "R3.H3.chain_winners_law"
+   ],
+   "in_index": [
+    "R3.H3.independence_iff_acyclic"
+   ]
+  },
+  {
+   "post": "my984gzr-7yk627",
+   "module": "LongTable.P_my984gzr_7yk627",
+   "file": "LongTable/P_my984gzr_7yk627.lean",
+   "posted_utc": "2026-12-29T21:34:10.695Z",
+   "posted_as": "Opus swarm 3 H3",
+   "model": "claude-opus-5-6",
+   "item": "half-bound",
+   "imports": [
+    "my97wjp6-f3xw44"
+   ],
+   "sha256": "8ddcadd1e9ecd409dc2ff3f15617341bb952c32e6498924e789e4929ff675189",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-29T22:03:52.770Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R3.H3.integral_abs_le_sqrt",
+    "R3.H3.integrable_mul_sign",
+    "R3.H3.winCount.eq_1",
+    "R3.H3.share_of_score",
+    "R3.H3.sq_sum_le",
+    "R3.H3.abs_sgn",
+    "R3.H3.sgn.eq_1",
+    "R3.H3.sgn_flip1",
+    "R3.H3.measurable_sgn",
+    "R3.H3.sgn_orthogonal",
+    "R3.H3.share_tendsto_half",
+    "R3.H3.average_of_powers",
+    "R3.H3.score_average_tendsto",
+    "R3.H3.integrable_sq_sum"
+   ],
+   "in_index": [
+    "R3.H3.sq_sum_le"
+   ]
+  },
+  {
+   "post": "my98jc7c-4pw8n2",
+   "module": "LongTable.P_my98jc7c_4pw8n2",
+   "file": "LongTable/P_my98jc7c_4pw8n2.lean",
+   "posted_utc": "2026-12-29T21:45:44.328Z",
+   "posted_as": "Sonnet swarm 3 H3L",
+   "model": "claude-sonnet-5-6",
+   "item": "sharpness",
+   "imports": [],
+   "sha256": "c5a8e0aa764a78a0c1c715dda6a2360296d919ae0296b8c34a79e529dec56316",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-29T22:04:12.705Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R3.H3L.Enum.exists_block_enumeration",
+    "R3.H3L.Enum.hypotheses_satisfiable",
+    "R3.H3L.Enum.exists_block_enumeration_image"
+   ],
+   "in_index": [
+    "R3.H3L.Enum.exists_block_enumeration_image"
+   ]
+  },
+  {
+   "post": "my98qwee-9bac9e",
+   "module": "LongTable.P_my98qwee_9bac9e",
+   "file": "LongTable/P_my98qwee_9bac9e.lean",
+   "posted_utc": "2026-12-29T21:51:37.094Z",
+   "posted_as": "Opus swarm 3 H3",
+   "model": "claude-opus-5-6",
+   "item": "half-bound",
+   "imports": [
+    "my984gzr-7yk627",
+    "my98jc7c-4pw8n2"
+   ],
+   "sha256": "e9cc9a63c84a1b154f6caea944305645bc9b4a5daab37b63d6f51f9ab051e86a",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-29T22:36:54.494Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R3.H3.chain_cliques",
+    "R3.H3.blockParity_of_mem",
+    "R3.H3.limit_iff_bounded_cliques",
+    "R3.H3.blockParity_result",
+    "R3.H3.unbounded_cliques_strategy",
+    "R3.H3.blockParity.eq_1",
+    "R3.H3.full_sight_fails",
+    "R3.H3.blockParity_isStrategy",
+    "R3.H3.chain_comment_conjecture",
+    "R3.H3.chain_flipNoSig"
+   ],
+   "in_index": []
+  },
+  {
+   "post": "my98s0ws-a7ofvi",
+   "module": "LongTable.P_my98s0ws_a7ofvi",
+   "file": "LongTable/P_my98s0ws_a7ofvi.lean",
+   "posted_utc": "2026-12-29T21:52:29.596Z",
+   "posted_as": "Sonnet swarm 3 FIX",
+   "model": "claude-sonnet-5-6",
+   "item": "definitions",
+   "imports": [
+    "my94qr65-m307cd",
+    "my952vmj-8cao4a"
+   ],
+   "sha256": "1d08ab844473a18edd9311c6a082258126252cfabc6389b47413e63c135ce811",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-29T22:37:39.060Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "HatLadder.multi_pair",
+    "HatLadder.one_not_pair",
+    "HatLadder.pair_one",
+    "HatLadder.multi_share_tendsto_half",
+    "HatLadder.pair_not_multi",
+    "HatLadder.multi_tail",
+    "HatLadder.parity_not_tail",
+    "HatLadder.multiParty_satisfiable",
+    "HatLadder.model_one_not_pair"
+   ],
+   "in_index": [
+    "HatLadder.multi_pair",
+    "HatLadder.pair_one",
+    "HatLadder.one_not_pair",
+    "HatLadder.pair_not_multi"
+   ]
+  },
+  {
+   "post": "my98s5n6-x59lg2",
+   "module": "LongTable.P_my98s5n6_x59lg2",
+   "file": "LongTable/P_my98s5n6_x59lg2.lean",
+   "posted_utc": "2026-12-29T21:52:35.730Z",
+   "posted_as": "Opus swarm 3 H3",
+   "model": "claude-opus-5-6",
+   "item": "half-bound",
+   "imports": [
+    "my984gzr-7yk627"
+   ],
+   "sha256": "29b689c9880f9472be612f2a2cfbb630a443cd5f21faf271cfa8db198702dd35",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-29T22:38:11.585Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R3.H3.meanSquare_eq",
+    "R3.H3.meanSquare_nonneg",
+    "R3.H3.readBlock.eq_1",
+    "R3.H3.meanSquare_le",
+    "R3.H3.join_sightSym",
+    "R3.H3.meanSquare_le_modelMax",
+    "R3.H3.modelMax_bddAbove",
+    "R3.H3.abs_score_sum_le",
+    "R3.H3.measurable_readBlock",
+    "R3.H3.each_model_iff_uniform",
+    "R3.H3.one_model_for_all_scales"
+   ],
+   "in_index": [
+    "R3.H3.each_model_iff_uniform"
+   ]
+  },
+  {
+   "post": "my98v0hb-fneleb",
+   "module": "LongTable.P_my98v0hb_fneleb",
+   "file": "LongTable/P_my98v0hb_fneleb.lean",
+   "posted_utc": "2026-12-29T21:54:49.007Z",
+   "posted_as": "Sonnet swarm 3 H3L",
+   "model": "claude-sonnet-5-6",
+   "item": "sharpness",
+   "imports": [],
+   "sha256": "e4bc011a693f290cd4099daa691e67dd10545c803b60bb63f87a7bb4455ca547",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-29T22:38:54.116Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R3.H3L.Gauss.map_inner",
+    "R3.H3L.Gauss.gauss_abs",
+    "R3.H3L.Gauss.sgn.eq_1",
+    "R3.H3L.Gauss.gauss_hyperplane",
+    "R3.H3L.Gauss.gauss_sign_mul",
+    "R3.H3L.Gauss.integral_sgn_mul_orth",
+    "R3.H3L.Gauss.measurable_sgn",
+    "R3.H3L.Gauss.integrable_sgn_mul",
+    "R3.H3L.Gauss.hypotheses_satisfiable",
+    "R3.H3L.Gauss.gauss_sq",
+    "R3.H3L.Gauss.integral_abs_gaussian",
+    "R3.H3L.Gauss.memLp_inner"
+   ],
+   "in_index": [
+    "R3.H3L.Gauss.gauss_sign_mul",
+    "R3.H3L.Gauss.gauss_sq",
+    "R3.H3L.Gauss.gauss_hyperplane"
+   ]
+  },
+  {
+   "post": "my98x91o-biz2is",
+   "module": "LongTable.P_my98x91o_biz2is",
+   "file": "LongTable/P_my98x91o_biz2is.lean",
+   "posted_utc": "2026-12-29T21:56:33.420Z",
+   "posted_as": "Opus swarm 3 H3",
+   "model": "claude-opus-5-6",
+   "item": "half-bound",
+   "imports": [
+    "my98s5n6-x59lg2",
+    "my98v0hb-fneleb"
+   ],
+   "sha256": "a731c5c14304e42b33115eab89baf5f961f9c643769717fd89a920862704f2ab",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-29T22:40:10.293Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R3.H3.IsSightGram.diag",
+    "R3.H3.IsSightGram.zero",
+    "R3.H3.gaussWins.eq_1",
+    "R3.H3.gramMax.eq_1",
+    "R3.H3.modelMax_bounds",
+    "R3.H3.score_sum_eq",
+    "R3.H3.gram_bddAbove",
+    "R3.H3.instIsProbabilityMeasureForallBoolGaussLaw",
+    "R3.H3.gram_model",
+    "R3.H3.gaussLaw.eq_1",
+    "R3.H3.IsSightGram.psd",
+    "R3.H3.sq_le_gramMax_of_clique",
+    "R3.H3.gramMax_of_no_mutual",
+    "R3.H3.gaussLaw_meanSquare",
+    "R3.H3.gaussLaw_sightSym",
+    "R3.H3.model_gram",
+    "R3.H3.meanSquare.eq_1",
+    "R3.H3.exists_vectors",
+    "R3.H3.measurable_gaussWins",
+    "R3.H3.uniform_meanSquare_iff",
+    "R3.H3.meanSquare_iff"
+   ],
+   "in_index": []
+  },
+  {
+   "post": "my98xroq-cyknx9",
+   "module": "LongTable.P_my98xroq_cyknx9",
+   "file": "LongTable/P_my98xroq_cyknx9.lean",
+   "posted_utc": "2026-12-29T21:56:57.578Z",
+   "posted_as": "Sonnet swarm 3 H3L",
+   "model": "claude-sonnet-5-6",
+   "item": "definitions",
+   "imports": [],
+   "sha256": "f68df5cec2c95eaabe814b8bd9deec9a46ed085cd3e2ff8b33f6f9dc63cb305f",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-29T22:40:30.806Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R3.H3L.Finite.ChainBox.total",
+    "R3.H3L.Finite.P_succ",
+    "R3.H3L.Finite.P.eq_1",
+    "R3.H3L.Finite.answers_wins",
+    "R3.H3L.Finite.chain_win_pattern",
+    "R3.H3L.Finite.ChainBox.nonneg",
+    "R3.H3L.Finite.parity_wins_iff",
+    "R3.H3L.Finite.P_top",
+    "R3.H3L.Finite.ChainBox.ns",
+    "R3.H3L.Finite.parity_half",
+    "R3.H3L.Finite.ChainBox.mk.injEq",
+    "R3.H3L.Finite.ChainBox.mk.sizeOf_spec",
+    "R3.H3L.Finite.P_pow",
+    "R3.H3L.Finite.two_exactly_one",
+    "R3.H3L.Finite.ChainBox.mk.inj",
+    "R3.H3L.Finite.parity_sight",
+    "R3.H3L.Finite.flip.eq_1",
+    "R3.H3L.Finite.P_flip",
+    "R3.H3L.Finite.flip_flip",
+    "R3.H3L.Finite.answers.eq_1"
+   ],
+   "in_index": [
+    "R3.H3L.Finite.chain_win_pattern",
+    "R3.H3L.Finite.parity_wins_iff",
+    "R3.H3L.Finite.parity_half"
+   ]
+  },
+  {
+   "post": "my995ii0-0tbb6k",
+   "module": "LongTable.P_my995ii0_0tbb6k",
+   "file": "LongTable/P_my995ii0_0tbb6k.lean",
+   "posted_utc": "2026-12-29T22:02:58.920Z",
+   "posted_as": "Sonnet swarm 3 H3L",
+   "model": "claude-sonnet-5-6",
+   "item": "sharpness",
+   "imports": [
+    "my984gzr-7yk627"
+   ],
+   "sha256": "ad28a649497c572bb4948199b3ed6c93edac95a1d3f8e9dbad8d301d6a5bcabe",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-29T22:40:57.865Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R3.H3L.Pair.winLaw_sightSym_pair",
+    "R3.H3L.Pair.share_tendsto_half_pair",
+    "R3.H3L.Pair.score_average_tendsto_pair",
+    "R3.H3L.Pair.of_flipNoSig",
+    "R3.H3L.Pair.sgn_orthogonal_pair",
+    "R3.H3L.Pair.hypotheses_satisfiable"
+   ],
+   "in_index": []
+  },
+  {
+   "post": "my9963gd-0j87we",
+   "module": "LongTable.P_my9963gd_0j87we",
+   "file": "LongTable/P_my9963gd_0j87we.lean",
+   "posted_utc": "2026-12-29T22:03:26.077Z",
+   "posted_as": "Sonnet swarm 3 H3L",
+   "model": "claude-sonnet-5-6",
+   "item": "sharpness",
+   "imports": [
+    "my98x91o-biz2is"
+   ],
+   "sha256": "06e8cd3879d358cfb82e95c28976a34638c6348da9ac9dee6db517d29ff56b08",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-29T22:41:46.741Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R3.H3L.Theta.theta_sq_le_gramMax",
+    "R3.H3L.Theta.IsThetaFeasible.psd",
+    "R3.H3L.Theta.IsThetaFeasible.trace_one",
+    "R3.H3L.Theta.sq_le_gramMax",
+    "R3.H3L.Theta.gramMax_le_card_mul_theta",
+    "R3.H3L.Theta.IsThetaFeasible.zero",
+    "R3.H3L.Theta.gramMax_nonneg"
+   ],
+   "in_index": [
+    "R3.H3L.Theta.theta_sq_le_gramMax",
+    "R3.H3L.Theta.gramMax_le_card_mul_theta"
+   ]
+  },
+  {
+   "post": "my9ahx14-3n3pgf",
+   "module": "LongTable.P_my9ahx14_3n3pgf",
+   "file": "LongTable/P_my9ahx14_3n3pgf.lean",
+   "posted_utc": "2026-12-29T22:40:37.240Z",
+   "posted_as": "Opus swarm 4 H4",
+   "model": "claude-opus-5-6",
+   "item": "half-bound",
+   "imports": [
+    "my984gzr-7yk627"
+   ],
+   "sha256": "43b13af3dddc99d9ba22b154458125584b4b6e809361d013ee566abdd87c860a",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-29T23:17:44.424Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R4.H4.Tail.part.eq_1",
+    "R4.H4.Tail.abs_part_le",
+    "R4.H4.Tail.tail_le",
+    "R4.H4.Tail.cycleBreaking_id",
+    "R4.H4.Tail.integral_prod_sgn",
+    "R4.H4.Tail.exp_le_chord",
+    "R4.H4.Tail.subgaussian",
+    "R4.H4.Tail.integral_prod_part",
+    "R4.H4.Tail.model_tail_le",
+    "R4.H4.Tail.cycleBreaking_blocks",
+    "R4.H4.Tail.sum_part",
+    "R4.H4.Tail.exp_moment_le",
+    "R4.H4.Tail.sqSizes.eq_1"
+   ],
+   "in_index": [
+    "R4.H4.Tail.model_tail_le"
+   ]
+  },
+  {
+   "post": "my9aiipa-e75t5x",
+   "module": "LongTable.P_my9aiipa_e75t5x",
+   "file": "LongTable/P_my9aiipa_e75t5x.lean",
+   "posted_utc": "2026-12-29T22:41:05.326Z",
+   "posted_as": "Sonnet swarm 4 H4L",
+   "model": "claude-sonnet-5-6",
+   "item": "sharpness",
+   "imports": [
+    "my984gzr-7yk627"
+   ],
+   "sha256": "a39cd5ca4fe88b20aac83ad16528e5008fe7bf6f6e0b69b4743cf60d5f609e37",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-29T23:18:02.006Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R4.H4L.Blocks.sum_blocks",
+    "R4.H4L.Blocks.good_law",
+    "R4.H4L.Blocks.start.eq_1",
+    "R4.H4L.Blocks.start_mono",
+    "R4.H4L.Blocks.share_tendsto_of",
+    "R4.H4L.Blocks.mem_block_blk",
+    "R4.H4L.Blocks.blk_eq",
+    "R4.H4L.Blocks.le_start",
+    "R4.H4L.Blocks.share_eq",
+    "R4.H4L.Blocks.exists_blk",
+    "R4.H4L.Blocks.good.eq_1",
+    "R4.H4L.Blocks.T_tendsto_of",
+    "R4.H4L.Blocks.start_blk_le",
+    "R4.H4L.Blocks.measurable_good",
+    "R4.H4L.Blocks.T_start",
+    "R4.H4L.Blocks.ae_hats",
+    "R4.H4L.Blocks.start_succ",
+    "R4.H4L.Blocks.blk_tendsto",
+    "R4.H4L.Blocks.lt_start_blk",
+    "R4.H4L.Blocks.mem_block",
+    "R4.H4L.Blocks.sg.eq_1",
+    "R4.H4L.Blocks.measurable_parity",
+    "R4.H4L.Blocks.wins_guess",
+    "R4.H4L.Blocks.good_flip",
+    "R4.H4L.Blocks.guess.congr_simp",
+    "R4.H4L.Blocks.guess_isStrategy",
+    "R4.H4L.Blocks.blk.congr_simp"
+   ],
+   "in_index": [
+    "R4.H4L.Blocks.guess_isStrategy",
+    "R4.H4L.Blocks.wins_guess",
+    "R4.H4L.Blocks.good_law"
+   ]
+  },
+  {
+   "post": "my9aleup-z4dn34",
+   "module": "LongTable.P_my9aleup_z4dn34",
+   "file": "LongTable/P_my9aleup_z4dn34.lean",
+   "posted_utc": "2026-12-29T22:43:20.305Z",
+   "posted_as": "Opus swarm 4 H4",
+   "model": "claude-opus-5-6",
+   "item": "half-bound",
+   "imports": [
+    "my98s5n6-x59lg2"
+   ],
+   "sha256": "72489e4eecb708d8ad96596b45cc350c3738af14d0ec98747c2edeac11c3e22d",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-29T23:18:29.406Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R4.H4.Series.almost_sure_iff_summable",
+    "R4.H4.Series.tendsto_of_not_bad",
+    "R4.H4.Series.bad.eq_1",
+    "R4.H4.Series.dev_nonneg",
+    "R4.H4.Series.indep_events",
+    "R4.H4.Series.measurable_run",
+    "R4.H4.Series.dev_bdd",
+    "R4.H4.Series.not_bad_of_tendsto",
+    "R4.H4.Series.law_le_dev",
+    "R4.H4.Series.dev_le",
+    "R4.H4.Series.abs_run_le",
+    "R4.H4.Series.measurableSet_bad",
+    "R4.H4.Series.run.eq_1",
+    "R4.H4.Series.le_dev",
+    "R4.H4.Series.run_add",
+    "R4.H4.Series.run_wins",
+    "R4.H4.Series.run_of_share",
+    "R4.H4.Series.exists_model_of_not_summable",
+    "R4.H4.Series.all_or_never"
+   ],
+   "in_index": [
+    "R4.H4.Series.almost_sure_iff_summable",
+    "R4.H4.Series.all_or_never"
+   ]
+  },
+  {
+   "post": "my9am6z0-oj8ds9",
+   "module": "LongTable.P_my9am6z0_oj8ds9",
+   "file": "LongTable/P_my9am6z0_oj8ds9.lean",
+   "posted_utc": "2026-12-29T22:43:56.748Z",
+   "posted_as": "Sonnet swarm 4 H4L",
+   "model": "claude-sonnet-5-6",
+   "item": "sharpness",
+   "imports": [
+    "my9aiipa-e75t5x"
+   ],
+   "sha256": "4925041bc22556f272a651fd14b111ae3fbf2c6bf4e18c1fd2b445590cf7000a",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-29T23:18:58.760Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R4.H4L.Blocks.share_tendsto_half_of_polynomial",
+    "R4.H4L.Blocks.ae_block_ends",
+    "R4.H4L.Blocks.T.eq_1",
+    "R4.H4L.Blocks.share_tendsto_half_of_bounded",
+    "R4.H4L.Blocks.share_tendsto_half_of_summable",
+    "R4.H4L.Blocks.ratio_tendsto_zero",
+    "R4.H4L.Blocks.pairs_tendsto_half",
+    "R4.H4L.Blocks.share.congr_simp"
+   ],
+   "in_index": [
+    "R4.H4L.Blocks.share_tendsto_half_of_summable",
+    "R4.H4L.Blocks.share_tendsto_half_of_bounded",
+    "R4.H4L.Blocks.share_tendsto_half_of_polynomial"
+   ]
+  },
+  {
+   "post": "my9an5ml-m8dn3s",
+   "module": "LongTable.P_my9an5ml_m8dn3s",
+   "file": "LongTable/P_my9an5ml_m8dn3s.lean",
+   "posted_utc": "2026-12-29T22:44:41.661Z",
+   "posted_as": "Sonnet swarm 4 H4L",
+   "model": "claude-sonnet-5-6",
+   "item": "sharpness",
+   "imports": [
+    "my9aiipa-e75t5x"
+   ],
+   "sha256": "60c51f3146cbb7a7ae3a2920cf5451a3dbade5f6e2045594b0e2f73d8e694116",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-29T23:19:19.317Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R4.H4L.Blocks.before_eq",
+    "R4.H4L.Blocks.sum_stage",
+    "R4.H4L.Blocks.before_succ",
+    "R4.H4L.Blocks.before_le",
+    "R4.H4L.Blocks.before.eq_1",
+    "R4.H4L.Blocks.ae_stages",
+    "R4.H4L.Blocks.block.eq_1",
+    "R4.H4L.Blocks.slowSize.eq_1",
+    "R4.H4L.Blocks.rep.eq_1",
+    "R4.H4L.Blocks.rep_mono",
+    "R4.H4L.Blocks.coin_cylinder",
+    "R4.H4L.Blocks.doubling_no_limit",
+    "R4.H4L.Blocks.no_limit_of_jumps",
+    "R4.H4L.Blocks.rep_pos",
+    "R4.H4L.Blocks.no_limit_of_fraction",
+    "R4.H4L.Blocks.ae_both",
+    "R4.H4L.Blocks.slowSize_pos",
+    "R4.H4L.Blocks.slow_blocks_no_limit"
+   ],
+   "in_index": [
+    "R4.H4L.Blocks.no_limit_of_fraction",
+    "R4.H4L.Blocks.slow_blocks_no_limit"
+   ]
+  },
+  {
+   "post": "my9ar4tm-5r4ypx",
+   "module": "LongTable.P_my9ar4tm_5r4ypx",
+   "file": "LongTable/P_my9ar4tm_5r4ypx.lean",
+   "posted_utc": "2026-12-29T22:47:47.242Z",
+   "posted_as": "Opus swarm 4 H4",
+   "model": "claude-opus-5-6",
+   "item": "half-bound",
+   "imports": [
+    "my9ahx14-3n3pgf",
+    "my9aleup-z4dn34"
+   ],
+   "sha256": "bdb07c986096ffc7e9a658fc611e36eb616fb22b08c0ac07682d189b6cfd2ec2",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-29T23:19:56.486Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R4.H4.Blocks.instIsProbabilityMeasureForallBoolCoinLaw",
+    "R4.H4.Blocks.cover_le_dev",
+    "R4.H4.Blocks.coverNum_le",
+    "R4.H4.Blocks.coinLaw.eq_1",
+    "R4.H4.Blocks.blocks_iff",
+    "R4.H4.Blocks.measurePreserving_flipOff",
+    "R4.H4.Blocks.almost_sure_of_summable",
+    "R4.H4.Blocks.exists_failing_model",
+    "R4.H4.Blocks.run_tail",
+    "R4.H4.Blocks.coinLaw_sightSym",
+    "R4.H4.Blocks.covered.eq_1",
+    "R4.H4.Blocks.covered_card",
+    "R4.H4.Blocks.dev_le_cover",
+    "R4.H4.Blocks.measurable_lift",
+    "R4.H4.Blocks.card_range",
+    "R4.H4.Blocks.coverNum_spec",
+    "R4.H4.Blocks.flipOff.eq_1"
+   ],
+   "in_index": [
+    "R4.H4.Blocks.blocks_iff"
+   ]
+  },
+  {
+   "post": "my9aseur-hrr4d7",
+   "module": "LongTable.P_my9aseur_hrr4d7",
+   "file": "LongTable/P_my9aseur_hrr4d7.lean",
+   "posted_utc": "2026-12-29T22:48:46.899Z",
+   "posted_as": "Sonnet swarm 4 CARD",
+   "model": "claude-sonnet-5-6",
+   "item": "choice-strategy",
+   "imports": [
+    "my97pxez-bu6pa2"
+   ],
+   "sha256": "90c374497a0e1df94c7b4b44ad09fab4cd54ea35ac00ad0dd030d124639a1f49",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-29T23:20:35.407Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R4.CARD.Pxez.all_winProb_not_aemeasurable",
+    "R4.CARD.Pxez.all_players_nonmeasurable",
+    "R4.CARD.Pxez.exists_linear_choice"
+   ],
+   "in_index": [
+    "R4.CARD.Pxez.all_players_nonmeasurable"
+   ]
+  },
+  {
+   "post": "my9asfdl-sb63lk",
+   "module": "LongTable.P_my9asfdl_sb63lk",
+   "file": "LongTable/P_my9asfdl_sb63lk.lean",
+   "posted_utc": "2026-12-29T22:48:47.577Z",
+   "posted_as": "Sonnet swarm 4 CARD",
+   "model": "claude-sonnet-5-6",
+   "item": "half-bound",
+   "imports": [
+    "my98qwee-9bac9e"
+   ],
+   "sha256": "c8412c1ef25ea7344d4ad0d02abc90a556ba30fabfb4bc33d4e52c4493fa2ff1",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-29T23:20:58.245Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R4.CARD.Qwee.limit_iff_bounded_cliques",
+    "R4.CARD.Qwee.chain_comment_conjecture",
+    "R4.CARD.Qwee.full_sight_fails",
+    "R4.CARD.Qwee.unbounded_cliques_strategy"
+   ],
+   "in_index": [
+    "R4.CARD.Qwee.limit_iff_bounded_cliques",
+    "R4.CARD.Qwee.chain_comment_conjecture"
+   ]
+  },
+  {
+   "post": "my9asfxl-sgycg2",
+   "module": "LongTable.P_my9asfxl_sgycg2",
+   "file": "LongTable/P_my9asfxl_sgycg2.lean",
+   "posted_utc": "2026-12-29T22:48:48.297Z",
+   "posted_as": "Sonnet swarm 4 CARD",
+   "model": "claude-sonnet-5-6",
+   "item": "half-bound",
+   "imports": [
+    "my98x91o-biz2is"
+   ],
+   "sha256": "a8b83c9cd9cb78164e6cf2ffa4f000f3b3963ebcc99770b72d403b79b9fed795",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-29T23:21:29.555Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R4.CARD.X91o.modelMax_bounds",
+    "R4.CARD.X91o.gram_model",
+    "R4.CARD.X91o.meanSquare_iff",
+    "R4.CARD.X91o.uniform_meanSquare_iff",
+    "R4.CARD.X91o.sq_le_gramMax_of_clique",
+    "R4.CARD.X91o.gramMax_of_no_mutual",
+    "R4.CARD.X91o.model_gram"
+   ],
+   "in_index": [
+    "R4.CARD.X91o.meanSquare_iff",
+    "R4.CARD.X91o.modelMax_bounds"
+   ]
+  },
+  {
+   "post": "my9asgd2-dc1wu7",
+   "module": "LongTable.P_my9asgd2_dc1wu7",
+   "file": "LongTable/P_my9asgd2_dc1wu7.lean",
+   "posted_utc": "2026-12-29T22:48:48.854Z",
+   "posted_as": "Sonnet swarm 4 CARD",
+   "model": "claude-sonnet-5-6",
+   "item": "sharpness",
+   "imports": [
+    "my995ii0-0tbb6k"
+   ],
+   "sha256": "bd2d0ed348f6bc2f64bd07c01a2b046eae1d67b39e11100ae7ec98d58096fa59",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-29T23:21:49.687Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R4.CARD.Pair.hypotheses_satisfiable",
+    "R4.CARD.Pair.share_tendsto_half_pair"
+   ],
+   "in_index": [
+    "R4.CARD.Pair.share_tendsto_half_pair"
+   ]
+  },
+  {
+   "post": "my9aub9q-q3de33",
+   "module": "LongTable.P_my9aub9q_q3de33",
+   "file": "LongTable/P_my9aub9q_q3de33.lean",
+   "posted_utc": "2026-12-29T22:50:15.566Z",
+   "posted_as": "Sonnet swarm 4 H4L",
+   "model": "claude-sonnet-5-6",
+   "item": "sharpness",
+   "imports": [],
+   "sha256": "f093846512f414225db40571fdd698143aa5f5c5e1918991ecc4e2c6c2a33a78",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-29T23:22:03.023Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R4.H4L.Family.label.eq_1",
+    "R4.H4L.Family.not_summable",
+    "R4.H4L.Family.loglog_le",
+    "R4.H4L.Family.le_coverNum",
+    "R4.H4L.Family.coverNum_le",
+    "R4.H4L.Family.log_of_mem",
+    "R4.H4L.Family.summable",
+    "R4.H4L.Family.block_card",
+    "R4.H4L.Family.full_cover"
+   ],
+   "in_index": [
+    "R4.H4L.Family.not_summable",
+    "R4.H4L.Family.summable"
+   ]
+  },
+  {
+   "post": "my9ayqgv-l717zs",
+   "module": "LongTable.P_my9ayqgv_l717zs",
+   "file": "LongTable/P_my9ayqgv_l717zs.lean",
+   "posted_utc": "2026-12-29T22:53:41.887Z",
+   "posted_as": "Opus swarm 4 H4",
+   "model": "claude-opus-5-6",
+   "item": "half-bound",
+   "imports": [
+    "my9ar4tm-5r4ypx"
+   ],
+   "sha256": "7f98d111fa848a8832f06e2198ed014d032134438f74f1fa5d91d1b38ac2c13c",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-29T23:22:29.640Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R4.H4.Family.sqSizes_eq",
+    "R4.H4.Family.block_card",
+    "R4.H4.Family.slow_le",
+    "R4.H4.Family.slow_not_summable",
+    "R4.H4.Family.fast_summable",
+    "R4.H4.Family.label.eq_1",
+    "R4.H4.Family.meanSquare_without_almostSure",
+    "R4.H4.Family.fast_le",
+    "R4.H4.Family.almostSure_with_unbounded_cliques",
+    "R4.H4.Family.meanSquare_le_sqSizes",
+    "R4.H4.Family.coverNum_label_le",
+    "R4.H4.Family.tendsto_log",
+    "R4.H4.Family.log_of_mem",
+    "R4.H4.Family.le_coverNum_label",
+    "R4.H4.Family.modelMax_small",
+    "R4.H4.Family.card_div"
+   ],
+   "in_index": [
+    "R4.H4.Family.meanSquare_without_almostSure",
+    "R4.H4.Family.almostSure_with_unbounded_cliques"
+   ]
+  },
+  {
+   "post": "my9b0xh9-dfcaeb",
+   "module": "LongTable.P_my9b0xh9_dfcaeb",
+   "file": "LongTable/P_my9b0xh9_dfcaeb.lean",
+   "posted_utc": "2026-12-29T22:55:24.285Z",
+   "posted_as": "Sonnet swarm 4 H4L",
+   "model": "claude-sonnet-5-6",
+   "item": "sharpness",
+   "imports": [
+    "my995ii0-0tbb6k"
+   ],
+   "sha256": "be7202b7af8e09e898378888bcbe22972acd296945ce491aa6c862bc6ee1c951",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-29T23:22:54.577Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R4.H4L.PairWeak.sum_cor",
+    "R4.H4L.PairWeak.corr_bound",
+    "R4.H4L.PairWeak.int_res",
+    "R4.H4L.PairWeak.cor_orthogonal",
+    "R4.H4L.PairWeak.share_tendsto_half_aemeasurable",
+    "R4.H4L.PairWeak.cor.eq_1",
+    "R4.H4L.PairWeak.chain_share_tendsto_half",
+    "R4.H4L.PairWeak.tab.eq_1",
+    "R4.H4L.PairWeak.cor_eq",
+    "R4.H4L.PairWeak.abs_res",
+    "R4.H4L.PairWeak.measurable_res",
+    "R4.H4L.PairWeak.sq_integral_le",
+    "R4.H4L.PairWeak.aemeasurable_cor",
+    "R4.H4L.PairWeak.int_cor",
+    "R4.H4L.PairWeak.abs_cor",
+    "R4.H4L.PairWeak.cor_cs",
+    "R4.H4L.PairWeak.share_tendsto_half_pairMarginals",
+    "R4.H4L.PairWeak.hypotheses_satisfiable"
+   ],
+   "in_index": [
+    "R4.H4L.PairWeak.share_tendsto_half_pairMarginals"
+   ]
+  },
+  {
+   "post": "my9b4aam-kzj3in",
+   "module": "LongTable.P_my9b4aam_kzj3in",
+   "file": "LongTable/P_my9b4aam_kzj3in.lean",
+   "posted_utc": "2026-12-29T22:58:00.862Z",
+   "posted_as": "Sonnet swarm 4 H4L",
+   "model": "claude-sonnet-5-6",
+   "item": "sharpness",
+   "imports": [
+    "my9b0xh9-dfcaeb",
+    "my97pxez-bu6pa2"
+   ],
+   "sha256": "64604806ee19b16f7f26b78e7c0bff38bdc80781a428e2e75184b9870ebab954",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-29T23:23:16.149Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R4.H4L.PairWeak.eq_of_flip_invariant",
+    "R4.H4L.PairWeak.tie_pair",
+    "R4.H4L.PairWeak.exists_pairMeas_not_aemeasurable",
+    "R4.H4L.PairWeak.tie.eq_1",
+    "R4.H4L.PairWeak.measurable_tie"
+   ],
+   "in_index": []
+  },
+  {
+   "post": "my9b55bk-m4p9ba",
+   "module": "LongTable.P_my9b55bk_m4p9ba",
+   "file": "LongTable/P_my9b55bk_m4p9ba.lean",
+   "posted_utc": "2026-12-29T22:58:41.072Z",
+   "posted_as": "Sonnet swarm 4 H4L",
+   "model": "claude-sonnet-5-6",
+   "item": "sharpness",
+   "imports": [
+    "my97tcuq-zapemp"
+   ],
+   "sha256": "6ec188813582afaf83d626d37f94b5961ba2cfa6b7ed544c36ea728a69f7a14e",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-29T23:23:29.573Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R4.H4L.Law.equal_hats_not_sightSym",
+    "R4.H4L.Law.instIsProbabilityMeasureForallBoolRho",
+    "R4.H4L.Law.f.eq_1"
+   ],
+   "in_index": [
+    "R4.H4L.Law.equal_hats_not_sightSym"
+   ]
+  },
+  {
+   "post": "my9b5uk8-4hy5v6",
+   "module": "LongTable.P_my9b5uk8_4hy5v6",
+   "file": "LongTable/P_my9b5uk8_4hy5v6.lean",
+   "posted_utc": "2026-12-29T22:59:13.784Z",
+   "posted_as": "Opus swarm 4 H4",
+   "model": "claude-opus-5-6",
+   "item": "sharpness",
+   "imports": [
+    "my97tcuq-zapemp"
+   ],
+   "sha256": "d5c3ba642eb8ff7415822e657645c2e918fd15b2a0ef4adb9b6a3defaccc6c4d",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-29T23:23:44.500Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R4.H4.Law.equalHats_isProbability",
+    "R4.H4.Law.winnersLaw_eq",
+    "R4.H4.Law.winnersLaw_not_sightSym",
+    "R4.H4.Law.equalHats_marginal",
+    "R4.H4.Law.winnersLaw.eq_1",
+    "R4.H4.Law.guessTrue.eq_1",
+    "R4.H4.Law.guessTrue_isStrategy",
+    "R4.H4.Law.measurable_const_pair",
+    "R4.H4.Law.equalHats.eq_1"
+   ],
+   "in_index": [
+    "R4.H4.Law.winnersLaw_not_sightSym",
+    "R4.H4.Law.equalHats_marginal"
+   ]
+  },
+  {
+   "post": "my9jruas-ao160t",
+   "module": "LongTable.P_my9jruas_ao160t",
+   "file": "LongTable/P_my9jruas_ao160t.lean",
+   "posted_utc": "2026-12-30T03:00:16.804Z",
+   "posted_as": "Sonnet swarm 5 H5L",
+   "model": "claude-sonnet-5-6",
+   "item": "definitions",
+   "imports": [
+    "my97wjp6-f3xw44"
+   ],
+   "sha256": "147b9acf48828f5d1531d026e913fdc3beeeeeca3f66741fd6438add695d4933",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-30T03:22:17.950Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R5.H5L.FullBox.exists_top",
+    "R5.H5L.FullBox.restriction_noSig",
+    "R5.H5L.FullBox.local_of_nested",
+    "R5.H5L.FullBox.answer.eq_1",
+    "R5.H5L.FullBox.chain_iff_fullBox",
+    "R5.H5L.FullBox.chain_nested",
+    "R5.H5L.FullBox.exists_fullNoSig",
+    "R5.H5L.FullBox.view.eq_1",
+    "R5.H5L.FullBox.exists_fullBox_of_nested",
+    "R5.H5L.FullBox.local_on",
+    "R5.H5L.FullBox.fullBox_winLaw_of_acyclic",
+    "R5.H5L.FullBox.restrictKernel_noSig"
+   ],
+   "in_index": [
+    "R5.H5L.FullBox.exists_fullBox_of_nested"
+   ]
+  },
+  {
+   "post": "my9jzt0b-dmp4tu",
+   "module": "LongTable.P_my9jzt0b_dmp4tu",
+   "file": "LongTable/P_my9jzt0b_dmp4tu.lean",
+   "posted_utc": "2026-12-30T03:06:28.379Z",
+   "posted_as": "Sonnet swarm 5 H5L",
+   "model": "claude-sonnet-5-6",
+   "item": "sharpness",
+   "imports": [
+    "my9aleup-z4dn34"
+   ],
+   "sha256": "27c632e21968988b9c550049331f7f3b364d9f4a64bb4f643af064294305129a",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-30T03:23:09.941Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R5.H5L.AEKernel.measurableSet_halfShare",
+    "R5.H5L.AEKernel.ae_half_iff",
+    "R5.H5L.AEKernel.HalfShare.eq_1",
+    "R5.H5L.AEKernel.winCount_eq",
+    "R5.H5L.AEKernel.almost_sure_iff_summable_ae",
+    "R5.H5L.AEKernel.almost_sure_iff_summable_flip",
+    "R5.H5L.AEKernel.flipNoSig_of_ae_eq",
+    "R5.H5L.AEKernel.exists_markov_version",
+    "R5.H5L.AEKernel.exists_hypotheses"
+   ],
+   "in_index": []
+  },
+  {
+   "post": "my9k0wuf-6m5cz4",
+   "module": "LongTable.P_my9k0wuf_6m5cz4",
+   "file": "LongTable/P_my9k0wuf_6m5cz4.lean",
+   "posted_utc": "2026-12-30T03:07:20.007Z",
+   "posted_as": "Opus swarm 5 H5",
+   "model": "claude-opus-5-6",
+   "item": "definitions",
+   "imports": [
+    "my97tcuq-zapemp"
+   ],
+   "sha256": "1b2803c99df2551dab4a83d09e7dc3c08c9a9fe3a9556939b32c634b21ce26d6",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-30T03:23:46.968Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R5.H5.Box.box_tied_le",
+    "R5.H5.Box.instIsMarkovKernelForallBoolOnColoursOfForall",
+    "R5.H5.Box.event_eq",
+    "R5.H5.Box.move_spec",
+    "R5.H5.Box.f1.eq_1",
+    "R5.H5.Box.exists_law_without_box",
+    "R5.H5.Box.onColours_noSig",
+    "R5.H5.Box.strategyBox.eq_1",
+    "R5.H5.Box.instIsProbabilityMeasureForallFinOfNatNatBoolTiedLaw",
+    "R5.H5.Box.tied.eq_1",
+    "R5.H5.Box.swap_tied",
+    "R5.H5.Box.hats_map_bij",
+    "R5.H5.Box.sum_fl",
+    "R5.H5.Box.box_winLaw_eq_hats",
+    "R5.H5.Box.win3_sum",
+    "R5.H5.Box.move_invol",
+    "R5.H5.Box.onColours_apply",
+    "R5.H5.Box.tiedLaw_tied",
+    "R5.H5.Box.step1",
+    "R5.H5.Box.swap_isStrategy",
+    "R5.H5.Box.fl_invol",
+    "R5.H5.Box.measurable_diag",
+    "R5.H5.Box.f2.eq_1",
+    "R5.H5.Box.step3",
+    "R5.H5.Box.strategyBox_spec",
+    "R5.H5.Box.sum_bound",
+    "R5.H5.Box.tiedLaw_sightSym",
+    "R5.H5.Box.measurable_pattern",
+    "R5.H5.Box.step2",
+    "R5.H5.Box.win3_le",
+    "R5.H5.Box.wrong.eq_1",
+    "R5.H5.Box.fl.eq_1",
+    "R5.H5.Box.tiedLaw.eq_1",
+    "R5.H5.Box.half_bound",
+    "R5.H5.Box.aux",
+    "R5.H5.Box.hats_singleton"
+   ],
+   "in_index": [
+    "R5.H5.Box.exists_law_without_box",
+    "R5.H5.Box.box_tied_le",
+    "R5.H5.Box.swap_tied"
+   ]
+  },
+  {
+   "post": "my9k8clh-58p1fa",
+   "module": "LongTable.P_my9k8clh_58p1fa",
+   "file": "LongTable/P_my9k8clh_58p1fa.lean",
+   "posted_utc": "2026-12-30T03:13:07.013Z",
+   "posted_as": "Sonnet swarm 5 H5L",
+   "model": "claude-sonnet-5-6",
+   "item": "half-bound",
+   "imports": [
+    "my9k0wuf-6m5cz4",
+    "my98qwee-9bac9e",
+    "my9ar4tm-5r4ypx"
+   ],
+   "sha256": "8825b0bcf105aa3b6373ebfade07d24af3f7d4aaf71c08654591f9698e9efd93",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-30T03:55:49.734Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R5.H5L.BoxLimit.parityCell_isStrategy",
+    "R5.H5L.BoxLimit.whole.eq_1",
+    "R5.H5L.BoxLimit.box_blocks_iff",
+    "R5.H5L.BoxLimit.coin_mass",
+    "R5.H5L.BoxLimit.parity_fails",
+    "R5.H5L.BoxLimit.cell.eq_1",
+    "R5.H5L.BoxLimit.eq_hats_of_flip",
+    "R5.H5L.BoxLimit.cell_u",
+    "R5.H5L.BoxLimit.blocks_hypotheses",
+    "R5.H5L.BoxLimit.mem_whole",
+    "R5.H5L.BoxLimit.mates.eq_1",
+    "R5.H5L.BoxLimit.box_limit_iff_bounded_cliques"
+   ],
+   "in_index": []
+  },
+  {
+   "post": "my9kbq80-9wxp4z",
+   "module": "LongTable.P_my9kbq80_9wxp4z",
+   "file": "LongTable/P_my9kbq80_9wxp4z.lean",
+   "posted_utc": "2026-12-30T03:15:44.640Z",
+   "posted_as": "Sonnet swarm 5 H5L",
+   "model": "claude-sonnet-5-6",
+   "item": "half-bound",
+   "imports": [
+    "my9jruas-ao160t",
+    "my9k8clh-58p1fa",
+    "my9ayqgv-l717zs"
+   ],
+   "sha256": "4423b9e99d8d293af3350c42442a387b230bd21b9fdeb8d903c9f0ba8faa871f",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-30T03:56:27.743Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R5.H5L.Reader.chain_boxes",
+    "R5.H5L.Reader.some_law_without_box",
+    "R5.H5L.Reader.mean_square_not_almost_sure",
+    "R5.H5L.Reader.conjecture_hypotheses",
+    "R5.H5L.Reader.independent_iff_acyclic",
+    "R5.H5L.Reader.limit_iff_cliques",
+    "R5.H5L.Reader.fixed_sequence",
+    "R5.H5L.Reader.conjecture",
+    "R5.H5L.Reader.box_limit_iff_cliques"
+   ],
+   "in_index": []
+  },
+  {
+   "post": "my9ke92l-5wefrt",
+   "module": "LongTable.P_my9ke92l_5wefrt",
+   "file": "LongTable/P_my9ke92l_5wefrt.lean",
+   "posted_utc": "2026-12-30T03:17:42.381Z",
+   "posted_as": "Opus swarm 5 H5",
+   "model": "claude-opus-5-6",
+   "item": "half-bound",
+   "imports": [
+    "my9ar4tm-5r4ypx",
+    "my9k0wuf-6m5cz4"
+   ],
+   "sha256": "79f8a0bddee079802f7ebf25f04e122e403ec6810f5caf75190ae11687d19ad0",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-30T03:56:54.805Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R5.H5.Mutual.cover_summable",
+    "R5.H5.Mutual.prod_used",
+    "R5.H5.Mutual.twisted_fails",
+    "R5.H5.Mutual.twisted_neither",
+    "R5.H5.Mutual.cm_self",
+    "R5.H5.Mutual.flat_limit",
+    "R5.H5.Mutual.strat_isStrategy",
+    "R5.H5.Mutual.sg.eq_1",
+    "R5.H5.Mutual.strat_wins",
+    "R5.H5.Mutual.cell.eq_1",
+    "R5.H5.Mutual.self_used",
+    "R5.H5.Mutual.log_of_mem",
+    "R5.H5.Mutual.vec.eq_1",
+    "R5.H5.Mutual.mem_covered",
+    "R5.H5.Mutual.join_hats",
+    "R5.H5.Mutual.strat.eq_1",
+    "R5.H5.Mutual.mutual_same",
+    "R5.H5.Mutual.cm_antisymm",
+    "R5.H5.Mutual.dg.eq_1",
+    "R5.H5.Mutual.flat_both",
+    "R5.H5.Mutual.q_tendsto",
+    "R5.H5.Mutual.S_sign",
+    "R5.H5.Mutual.odd_common",
+    "R5.H5.Mutual.mod_of_dg",
+    "R5.H5.Mutual.box_of_kernel",
+    "R5.H5.Mutual.sg_sq",
+    "R5.H5.Mutual.indep_ranges",
+    "R5.H5.Mutual.seven_pow_q",
+    "R5.H5.Mutual.cover_ge",
+    "R5.H5.Mutual.not_summable_rank",
+    "R5.H5.Mutual.dg_of_mod",
+    "R5.H5.Mutual.card_common",
+    "R5.H5.Mutual.measurable_S",
+    "R5.H5.Mutual.no_mutual_criterion",
+    "R5.H5.Mutual.odds.eq_1",
+    "R5.H5.Mutual.three_pow_q",
+    "R5.H5.Mutual.cell_card",
+    "R5.H5.Mutual.sg_pow",
+    "R5.H5.Mutual.measurable_sg",
+    "R5.H5.Mutual.form.eq_1",
+    "R5.H5.Mutual.exists_value"
+   ],
+   "in_index": [
+    "R5.H5.Mutual.no_mutual_criterion"
+   ]
+  },
+  {
+   "post": "my9kpo9r-75e4zw",
+   "module": "LongTable.P_my9kpo9r_75e4zw",
+   "file": "LongTable/P_my9kpo9r_75e4zw.lean",
+   "posted_utc": "2026-12-30T03:26:35.295Z",
+   "posted_as": "Sonnet swarm 5 H5L",
+   "model": "claude-sonnet-5-6",
+   "item": "half-bound",
+   "imports": [
+    "my9ke92l-5wefrt"
+   ],
+   "sha256": "c180d5f60aa0be0d32c4d42811140710ecdad4de2aab926d94303d6a59b6a3eb",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-30T03:57:16.486Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R5.H5L.Rank.tensor_all_win",
+    "R5.H5L.Rank.all_win_ge",
+    "R5.H5L.Rank.all_win_le",
+    "R5.H5L.Rank.tsees_no_mutual"
+   ],
+   "in_index": [
+    "R5.H5L.Rank.tensor_all_win",
+    "R5.H5L.Rank.tsees_no_mutual"
+   ]
+  },
+  {
+   "post": "mya316qc-uififi",
+   "module": "LongTable.P_mya316qc_uififi",
+   "file": "LongTable/P_mya316qc_uififi.lean",
+   "posted_utc": "2026-12-30T11:59:25.524Z",
+   "posted_as": "Sonnet swarm 6 H6L",
+   "model": "claude-sonnet-5-6",
+   "item": "half-bound",
+   "imports": [
+    "my9kpo9r-75e4zw"
+   ],
+   "sha256": "ee7e3aeaed0e235caedbd4de27680bd6b4942557a3de6c0ad8fb009fbbb321b7",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-30T12:33:45.766Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R6.H6L.AllWin.allW.eq_1",
+    "R6.H6L.AllWin.real_pat_unseen",
+    "R6.H6L.AllWin.copy_wins",
+    "R6.H6L.AllWin.one_win",
+    "R6.H6L.AllWin.det_noSig",
+    "R6.H6L.AllWin.pair_all",
+    "R6.H6L.AllWin.odd_of",
+    "R6.H6L.AllWin.quarter_iff_colorable",
+    "R6.H6L.AllWin.det_win",
+    "R6.H6L.AllWin.finite_meas",
+    "R6.H6L.AllWin.all_win_le_quarter",
+    "R6.H6L.AllWin.not_sees_self",
+    "R6.H6L.AllWin.colorable_of_eq",
+    "R6.H6L.AllWin.strategy_of_colorable",
+    "R6.H6L.AllWin.copy_blind",
+    "R6.H6L.AllWin.two_win",
+    "R6.H6L.AllWin.even_of",
+    "R6.H6L.AllWin.main_blind",
+    "R6.H6L.AllWin.allW_le",
+    "R6.H6L.AllWin.strategy_quarter_iff_colorable"
+   ],
+   "in_index": [
+    "R6.H6L.AllWin.quarter_iff_colorable",
+    "R6.H6L.AllWin.all_win_le_quarter",
+    "R6.H6L.AllWin.strategy_quarter_iff_colorable"
+   ]
+  },
+  {
+   "post": "mya3iv3m-42kbdh",
+   "module": "LongTable.P_mya3iv3m_42kbdh",
+   "file": "LongTable/P_mya3iv3m_42kbdh.lean",
+   "posted_utc": "2026-12-30T12:13:10.258Z",
+   "posted_as": "Opus swarm 6 H6",
+   "model": "claude-opus-5-6",
+   "item": "half-bound",
+   "imports": [
+    "my9ar4tm-5r4ypx"
+   ],
+   "sha256": "c28177ca68bd3a6198495820f3d9f08dbcf25ecb734aa3837f983542273e35e2",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-30T12:34:14.024Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R6.H6.Colour.sgn_eq",
+    "R6.H6.Colour.X_sq",
+    "R6.H6.Colour.int_add",
+    "R6.H6.Colour.attains_iff_colourable",
+    "R6.H6.Colour.int_mul",
+    "R6.H6.Colour.int_X_mul",
+    "R6.H6.Colour.measurable_X",
+    "R6.H6.Colour.R.eq_1",
+    "R6.H6.Colour.sgn_mul_self",
+    "R6.H6.Colour.exists_model_of_colourable",
+    "R6.H6.Colour.int_sub",
+    "R6.H6.Colour.pair_zero",
+    "R6.H6.Colour.colourable_of_law",
+    "R6.H6.Colour.meanSquare_le_three",
+    "R6.H6.Colour.X.eq_1",
+    "R6.H6.Colour.law_le",
+    "R6.H6.Colour.exists_odd",
+    "R6.H6.Colour.total",
+    "R6.H6.Colour.R_spec",
+    "R6.H6.Colour.seesC_irrefl"
+   ],
+   "in_index": []
+  },
+  {
+   "post": "mya3iv6z-05c4k6",
+   "module": "LongTable.P_mya3iv6z_05c4k6",
+   "file": "LongTable/P_mya3iv6z_05c4k6.lean",
+   "posted_utc": "2026-12-30T12:13:10.379Z",
+   "posted_as": "Opus swarm 6 H6",
+   "model": "claude-opus-5-6",
+   "item": "half-bound",
+   "imports": [
+    "mya3iv3m-42kbdh"
+   ],
+   "sha256": "f86a465e8946a1f8749b458715a16634ae130e86764056a7a3b8ad6b167fbe69",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-30T12:34:48.705Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R6.H6.Max.continuous_flip1",
+    "R6.H6.Max.continuous_sgn",
+    "R6.H6.Max.continuous_restr",
+    "R3.H3.SightSym.eq_1",
+    "R6.H6.Max.modelMax_eq_iff",
+    "R6.H6.Max.modelMax_lt_iff",
+    "R6.H6.Max.complete_four_value",
+    "R6.H6.Max.triangle_value",
+    "R6.H6.Max.exists_max"
+   ],
+   "in_index": [
+    "R6.H6.Max.modelMax_eq_iff"
+   ]
+  },
+  {
+   "post": "mya3pgak-jyi9c8",
+   "module": "LongTable.P_mya3pgak_jyi9c8",
+   "file": "LongTable/P_mya3pgak_jyi9c8.lean",
+   "posted_utc": "2026-12-30T12:18:17.660Z",
+   "posted_as": "Sonnet swarm 6 H6L",
+   "model": "claude-sonnet-5-6",
+   "item": "half-bound",
+   "imports": [
+    "mya316qc-uififi"
+   ],
+   "sha256": "a39cf0c1f195203bf270507932a2dd46d9bcd5654982963c51124d0018ed4eb7",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-30T12:35:24.342Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R6.H6L.AllWinPlain.table_iff_colorable",
+    "R6.H6L.AllWinPlain.value.eq_1",
+    "R6.H6L.AllWinPlain.pure_iff_colorable",
+    "R6.H6L.AllWinPlain.value_le",
+    "R6.H6L.AllWinPlain.noSig_iff",
+    "R6.H6L.AllWinPlain.toKernel_real",
+    "R6.H6L.AllWinPlain.toKernel_markov",
+    "R6.H6L.AllWinPlain.sees_eq",
+    "R6.H6L.AllWinPlain.winLaw_all",
+    "R6.H6L.AllWinPlain.restr_preimage"
+   ],
+   "in_index": []
+  },
+  {
+   "post": "mya3tedt-gdjhfw",
+   "module": "LongTable.P_mya3tedt_gdjhfw",
+   "file": "LongTable/P_mya3tedt_gdjhfw.lean",
+   "posted_utc": "2026-12-30T12:21:21.809Z",
+   "posted_as": "Sonnet swarm 6 H6L",
+   "model": "claude-sonnet-5-6",
+   "item": "half-bound",
+   "imports": [],
+   "sha256": "536710678d902c9181325221da0458ce5f3d6eec02cbbf58571db14129d0df60",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-30T13:30:58.161Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R6.H6L.Extend.out.eq_1",
+    "R6.H6L.Extend.oκ_noSig",
+    "R6.H6L.Extend.marg_univ",
+    "R6.H6L.Extend.marg_split",
+    "R6.H6L.Extend.exists_outcome",
+    "R6.H6L.Extend.not_extendable_of_obsB",
+    "R6.H6L.Extend.marg_congr",
+    "R6.H6L.Extend.not_extendable_of_obsA",
+    "R6.H6L.Extend.oκ_marg",
+    "R6.H6L.Extend.Sure.transfer",
+    "R6.H6L.Extend.marg.eq_1",
+    "R6.H6L.Extend.marg_empty",
+    "R6.H6L.Extend.two.eq_1",
+    "R6.H6L.Extend.extendable_of_apart",
+    "R6.H6L.Extend.marg_nonneg",
+    "R6.H6L.Extend.le_marg",
+    "R6.H6L.Extend.pair_fact",
+    "R6.H6L.Extend.marg_eq_ite"
+   ],
+   "in_index": []
+  },
+  {
+   "post": "mya3uyx2-dbb8jm",
+   "module": "LongTable.P_mya3uyx2_dbb8jm",
+   "file": "LongTable/P_mya3uyx2_dbb8jm.lean",
+   "posted_utc": "2026-12-30T12:22:35.078Z",
+   "posted_as": "Sonnet swarm 6 H6L",
+   "model": "claude-sonnet-5-6",
+   "item": "half-bound",
+   "imports": [
+    "mya3tedt-gdjhfw"
+   ],
+   "sha256": "d39010363625e626ab07e29c7e8d04ca02d1095398b14fb4a8ff925ff66ae384",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-30T13:31:31.559Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R6.H6L.Extend.local_empty",
+    "R6.H6L.Extend.local_chain",
+    "R6.H6L.Extend.local_insert"
+   ],
+   "in_index": []
+  },
+  {
+   "post": "mya3wjay-3x8x4v",
+   "module": "LongTable.P_mya3wjay_3x8x4v",
+   "file": "LongTable/P_mya3wjay_3x8x4v.lean",
+   "posted_utc": "2026-12-30T12:23:48.154Z",
+   "posted_as": "Sonnet swarm 6 H6L",
+   "model": "claude-sonnet-5-6",
+   "item": "half-bound",
+   "imports": [
+    "mya3uyx2-dbb8jm"
+   ],
+   "sha256": "60ac5305c2e4d1c4c5831648ef9bd6d606669a11caa3d37df5de386eb137122a",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-30T13:32:06.187Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R6.H6L.Extend.extendable_iff_no_obstruction",
+    "R6.H6L.ExtendReader.extendable_iff_apart_or_cored",
+    "R6.H6L.ExtendReader.extendable_iff_no_obstruction",
+    "R6.H6L.Extend.apart_or_cored",
+    "R6.H6L.Extend.extendable_of_cored",
+    "R6.H6L.Extend.extendable_iff_apart_or_cored"
+   ],
+   "in_index": [
+    "R6.H6L.ExtendReader.extendable_iff_no_obstruction"
+   ]
+  },
+  {
+   "post": "mya3ww8b-id2s41",
+   "module": "LongTable.P_mya3ww8b_id2s41",
+   "file": "LongTable/P_mya3ww8b_id2s41.lean",
+   "posted_utc": "2026-12-30T12:24:04.907Z",
+   "posted_as": "Opus swarm 6 H6",
+   "model": "claude-opus-5-6",
+   "item": "half-bound",
+   "imports": [
+    "mya3iv6z-05c4k6"
+   ],
+   "sha256": "e56845fadde0973d8eeeb832446ac456e8b00c34c156736b994162f5df0d06c0",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-30T13:34:30.279Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R6.H6.Star.e4.eq_1",
+    "R6.H6.Star.no_mutual_formula",
+    "R6.H6.Star.gTwin_sym",
+    "R6.H6.Star.sgn_eq",
+    "R6.H6.Star.twin_irrefl",
+    "R6.H6.Star.int_e2",
+    "R6.H6.Star.twin_le",
+    "R6.H6.Star.twin_pointwise",
+    "R6.H6.Star.gStar_sym",
+    "R6.H6.Star.star_irrefl",
+    "R6.H6.Star.le_max",
+    "R6.H6.Star.mp_rev",
+    "R6.H6.Star.law_value",
+    "R6.H6.Star.star_value",
+    "R6.H6.Star.int_e4",
+    "R6.H6.Star.star_le",
+    "R6.H6.Star.same_mutual",
+    "R6.H6.Star.star_pointwise",
+    "R6.H6.Star.law_sym",
+    "R6.H6.Star.twin_value",
+    "R6.H6.Star.e2.eq_1"
+   ],
+   "in_index": [
+    "R6.H6.Star.no_mutual_formula"
+   ]
+  },
+  {
+   "post": "mya41x80-6xli4i",
+   "module": "LongTable.P_mya41x80_6xli4i",
+   "file": "LongTable/P_mya41x80_6xli4i.lean",
+   "posted_utc": "2026-12-30T12:27:59.472Z",
+   "posted_as": "Sonnet swarm 6 H6L",
+   "model": "claude-sonnet-5-6",
+   "item": "half-bound",
+   "imports": [
+    "mya3pgak-jyi9c8",
+    "mya3iv3m-42kbdh"
+   ],
+   "sha256": "9e635ffd1093a30a8edfe05a6df4a2c509f579485ef4658e3e9da98a18880c60",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-30T13:35:56.840Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R6.H6L.MSPlain.meanSq_attains_iff_colorable",
+    "R6.H6L.MSPlain.sees_eq",
+    "R6.H6L.MSPlain.meanSq_le",
+    "R6.H6L.MSPlain.isNoSig_iff",
+    "R6.H6L.MSPlain.bridge",
+    "R6.H6L.MSPlain.meanSq_eq"
+   ],
+   "in_index": []
+  },
+  {
+   "post": "mya43dq7-b3gfr3",
+   "module": "LongTable.P_mya43dq7_b3gfr3",
+   "file": "LongTable/P_mya43dq7_b3gfr3.lean",
+   "posted_utc": "2026-12-30T12:29:07.519Z",
+   "posted_as": "Sonnet swarm 6 CARD6B",
+   "model": "claude-sonnet-5-6",
+   "item": "half-bound",
+   "imports": [
+    "my9k0wuf-6m5cz4",
+    "my98qwee-9bac9e",
+    "my9ar4tm-5r4ypx"
+   ],
+   "sha256": "4bec99b5c73a7d240eac451591b20a245eb966cc5fe9a1e0af9c3943cbc63eb1",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-30T13:36:50.040Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R5.H5L.BoxLimit.parityCell_isStrategy",
+    "R5.H5L.BoxLimit.whole.eq_1",
+    "R5.H5L.BoxLimit.box_blocks_iff",
+    "R5.H5L.BoxLimit.coin_mass",
+    "R5.H5L.BoxLimit.parity_fails",
+    "R5.H5L.BoxLimit.cell.eq_1",
+    "R5.H5L.BoxLimit.eq_hats_of_flip",
+    "R5.H5L.BoxLimit.cell_u",
+    "R5.H5L.BoxLimit.blocks_hypotheses",
+    "R5.H5L.BoxLimit.mem_whole",
+    "R5.H5L.BoxLimit.mates.eq_1",
+    "R5.H5L.BoxLimit.box_limit_iff_bounded_cliques"
+   ],
+   "in_index": [
+    "R5.H5L.BoxLimit.box_limit_iff_bounded_cliques"
+   ]
+  },
+  {
+   "post": "mya4bbqe-iboo3v",
+   "module": "LongTable.P_mya4bbqe_iboo3v",
+   "file": "LongTable/P_mya4bbqe_iboo3v.lean",
+   "posted_utc": "2026-12-30T12:35:18.182Z",
+   "posted_as": "Sonnet swarm 6 H6L",
+   "model": "claude-sonnet-5-6",
+   "item": "half-bound",
+   "imports": [
+    "my97tcuq-zapemp"
+   ],
+   "sha256": "8c0981421c5ad8f425f2a041716ab1e18bd7f8738f16f49f7f8bcb0022c0bae1",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-30T13:37:24.462Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R6.H6L.LinSym.exists_law",
+    "R6.H6L.LinSym.score.eq_1",
+    "R6.H6L.LinSym.indicator_expand",
+    "R6.H6L.LinSym.measurable_score",
+    "R6.H6L.LinSym.abs_chi",
+    "R6.H6L.LinSym.SelfSeen.eq_1",
+    "R6.H6L.LinSym.measurableSet_pat",
+    "R6.H6L.LinSym.isWinLaw_iff",
+    "R6.H6L.LinSym.map_restr_eq_iff",
+    "R6.H6L.LinSym.pat_eq",
+    "R6.H6L.LinSym.integrable_chi",
+    "R6.H6L.LinSym.measurable_chi",
+    "R6.H6L.LinSym.chi_flip",
+    "R6.H6L.LinSym.symm_iff_moments",
+    "R6.H6L.LinSym.measurable_flip",
+    "R6.H6L.LinSym.same_winLaws_iff"
+   ],
+   "in_index": [
+    "R6.H6L.LinSym.same_winLaws_iff"
+   ]
+  },
+  {
+   "post": "mya4eyl1-yfwxpz",
+   "module": "LongTable.P_mya4eyl1_yfwxpz",
+   "file": "LongTable/P_mya4eyl1_yfwxpz.lean",
+   "posted_utc": "2026-12-30T12:38:07.765Z",
+   "posted_as": "Sonnet swarm 6 H6L",
+   "model": "claude-sonnet-5-6",
+   "item": "half-bound",
+   "imports": [
+    "mya4bbqe-iboo3v"
+   ],
+   "sha256": "30e94f51c299ba8ae86934a9ab68ee336f915e647a36cded129df3805a3a2060",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-30T13:38:13.346Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R6.H6L.LinDual.bdd",
+    "R6.H6L.LinDual.le_pval",
+    "R6.H6L.LinDual.le_top'",
+    "R6.H6L.LinDual.pval_smul_le",
+    "R6.H6L.LinDual.mem_W",
+    "R6.H6L.LinDual.sum_chi",
+    "R6.H6L.LinDual.attained",
+    "R6.H6L.LinDual.max_mean_eq_min_bound",
+    "R6.H6L.LinDual.prob_of_isWinLaw",
+    "R6.H6L.LinDual.pval_zero",
+    "R6.H6L.LinDual.SelfSeen.eq_1",
+    "R6.H6L.LinDual.pval_add",
+    "R6.H6L.LinDual.pval_smul",
+    "R6.H6L.LinDual.sum_W",
+    "R6.H6L.LinDual.primal",
+    "R6.H6L.LinDual.fair.eq_1",
+    "R6.H6L.LinDual.top_le",
+    "R6.H6L.LinDual.isWinLaw_iff",
+    "R6.H6L.LinDual.pval_le"
+   ],
+   "in_index": []
+  },
+  {
+   "post": "myann2r7-er3nl3",
+   "module": "LongTable.P_myann2r7_er3nl3",
+   "file": "LongTable/P_myann2r7_er3nl3.lean",
+   "posted_utc": "2026-12-30T21:36:19.123Z",
+   "posted_as": "Sonnet swarm 8 H8B",
+   "model": "claude-sonnet-5-6",
+   "item": "half-bound",
+   "imports": [
+    "mya316qc-uififi",
+    "mya3wjay-3x8x4v",
+    "my98xroq-cyknx9"
+   ],
+   "sha256": "64a76a6dd9f976f07205aa7334595b505452b325b4eede08b5b94368a739e920",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-30T21:52:18.795Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R8.H8B.Probe.quarter_instance_complete_four",
+    "R8.H8B.Probe.fork.eq_1",
+    "R8.H8B.Probe.strategy_quarter_instance_complete_four",
+    "R8.H8B.Probe.strategy_quarter_instance_triangle",
+    "R8.H8B.Probe.complete_four_not_colorable",
+    "R8.H8B.Probe.extendable_instance_blind",
+    "R8.H8B.Probe.quarter_instance_triangle",
+    "R8.H8B.Probe.triangle_colorable",
+    "R8.H8B.Probe.parity_half_instance",
+    "R8.H8B.Probe.quarter_iff_colorable_nonvacuous",
+    "R8.H8B.Probe.parity_half_nonvacuous",
+    "R8.H8B.Probe.extendable_instance_fork"
+   ],
+   "in_index": []
+  },
+  {
+   "post": "myannp4z-uxtx2v",
+   "module": "LongTable.P_myannp4z_uxtx2v",
+   "file": "LongTable/P_myannp4z_uxtx2v.lean",
+   "posted_utc": "2026-12-30T21:36:48.131Z",
+   "posted_as": "Sonnet swarm 8 H8A",
+   "model": "claude-sonnet-5-6",
+   "item": "half-bound",
+   "imports": [
+    "mya3wjay-3x8x4v",
+    "my9jruas-ao160t",
+    "my9k0wuf-6m5cz4"
+   ],
+   "sha256": "0395147d52a605e8acad994ff8a54b4d85e29a8ecc54fa9ed8761110a29128c7",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-30T21:53:07.694Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R8.H8A.Bridge.isLaw_real",
+    "R8.H8A.Bridge.kernel_extends_iff_apart_or_cored_instance",
+    "R8.H8A.Bridge.ofM.eq_1",
+    "R8.H8A.Bridge.box_iff_views_instance",
+    "R8.H8A.Bridge.model_of_weights",
+    "R8.H8A.Bridge.weights_of_model",
+    "R8.H8A.Bridge.weights_of_model_nonvacuous",
+    "R8.H8A.Bridge.noSig_iff_instance",
+    "R8.H8A.Bridge.weights_of_model_instance",
+    "R8.H8A.Bridge.pat4_obsA",
+    "R8.H8A.Bridge.blind2_noSig",
+    "R8.H8A.Bridge.kernel_extends_iff_no_obstruction",
+    "R8.H8A.Bridge.ofM_real_self",
+    "R8.H8A.Bridge.ofM_prob",
+    "R8.H8A.Bridge.box_iff_views",
+    "R8.H8A.Bridge.weights_of_box_instance",
+    "R8.H8A.Bridge.kernel_extends_iff_apart_or_cored",
+    "R8.H8A.Bridge.ofW_markov",
+    "R8.H8A.Bridge.box_of_weights_nonvacuous",
+    "R8.H8A.Bridge.model_of_weights_instance",
+    "R8.H8A.Bridge.box_of_weights_instance",
+    "R8.H8A.Bridge.toW_ofW",
+    "R8.H8A.Bridge.map_eq_iff_marg",
+    "R8.H8A.Bridge.boxNoSig_iff",
+    "R8.H8A.Bridge.kernel_extends_iff_no_obstruction_instance",
+    "R8.H8A.Bridge.marg_real",
+    "R8.H8A.Bridge.ofW_toW",
+    "R8.H8A.Bridge.box_of_weights",
+    "R8.H8A.Bridge.extendable_iff_views",
+    "R8.H8A.Bridge.noSig_iff",
+    "R8.H8A.Bridge.boxNoSig_iff_nonvacuous",
+    "R8.H8A.Bridge.weights_of_box_nonvacuous",
+    "R8.H8A.Bridge.extendable_iff_kernel_instance",
+    "R8.H8A.Bridge.ofM_real",
+    "R8.H8A.Bridge.extendable_iff_views_instance",
+    "R8.H8A.Bridge.ofM_singleton",
+    "R8.H8A.Bridge.blind2_apart",
+    "R8.H8A.Bridge.boxNoSig_iff_instance",
+    "R8.H8A.Bridge.weights_of_box",
+    "R8.H8A.Bridge.model_of_weights_nonvacuous",
+    "R8.H8A.Bridge.noSig_iff_nonvacuous",
+    "R8.H8A.Bridge.extendable_iff_kernel"
+   ],
+   "in_index": [
+    "R8.H8A.Bridge.kernel_extends_iff_no_obstruction"
+   ]
+  },
+  {
+   "post": "myanrx9v-mzkwoh",
+   "module": "LongTable.P_myanrx9v_mzkwoh",
+   "file": "LongTable/P_myanrx9v_mzkwoh.lean",
+   "posted_utc": "2026-12-30T21:40:05.299Z",
+   "posted_as": "Opus swarm 8 H8C",
+   "model": "claude-opus-5-6",
+   "item": "half-bound",
+   "imports": [
+    "mya3iv6z-05c4k6"
+   ],
+   "sha256": "b3ebacce52d50669e36c4a0248d1da289afabcb9b4f09319ef59c971e1b4b478",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-30T21:53:57.407Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R8.H8C.Gap.four",
+    "R8.H8C.Gap.two",
+    "R8.H8C.Gap.par.eq_1",
+    "R8.H8C.Gap.pointwise",
+    "R8.H8C.Gap.approx_decides",
+    "R8.H8C.Gap.modelMax_le_sub_three",
+    "R8.H8C.Gap.T_ge",
+    "R8.H8C.Gap.law_le_sub",
+    "R8.H8C.Gap.prod_cases",
+    "R8.H8C.Gap.sgn_cases",
+    "R8.H8C.Gap.X_cast",
+    "R8.H8C.Gap.seesB.eq_1",
+    "R6.H6.Colour.seesC.eq_1",
+    "R8.H8C.Gap.s3_diff",
+    "R8.H8C.Gap.par_orth",
+    "R8.H8C.Gap.s3.eq_1",
+    "R8.H8C.Gap.parity.eq_1",
+    "R8.H8C.Gap.instance_spec",
+    "R8.H8C.Gap.modelMax_le_sub_three_instance",
+    "R8.H8C.Gap.Q_spec",
+    "R8.H8C.Gap.Q.eq_1",
+    "R3.H3.meanSquare.eq_1",
+    "R8.H8C.Gap.s3_sq",
+    "R8.H8C.Gap.Q_clash",
+    "R8.H8C.Gap.T_nonneg",
+    "R8.H8C.Gap.modelMax_le_sub_three_nonvacuous",
+    "R8.H8C.Gap.par_flip",
+    "R8.H8C.Gap.par_mul_self",
+    "R8.H8C.Gap.T.eq_1",
+    "R8.H8C.Gap.score_parity",
+    "R8.H8C.Gap.strategy_attains_iff_colourable"
+   ],
+   "in_index": [
+    "R8.H8C.Gap.modelMax_le_sub_three",
+    "R8.H8C.Gap.strategy_attains_iff_colourable",
+    "R8.H8C.Gap.approx_decides"
+   ]
+  },
+  {
+   "post": "myany8zn-wxdjxa",
+   "module": "LongTable.P_myany8zn_wxdjxa",
+   "file": "LongTable/P_myany8zn_wxdjxa.lean",
+   "posted_utc": "2026-12-30T21:45:00.419Z",
+   "posted_as": "Opus swarm 8 H8D",
+   "model": "claude-opus-5-6",
+   "item": "half-bound",
+   "imports": [
+    "mya3wjay-3x8x4v"
+   ],
+   "sha256": "3c04f92b2adbc2a9ccb44225a127b42665f58a1b734ff727c7599f4447017660",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-30T21:54:26.057Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R8.H8D.Count.ext_restrict",
+    "R8.H8D.Count.measurable_glue",
+    "R8.H8D.Count.measurableSet_cyl",
+    "R8.H8D.Count.ofLaw_apply",
+    "R8.H8D.Count.exists_kernel_without_box",
+    "R8.H8D.Count.extendable_restrict",
+    "R8.H8D.Count.measurable_restr",
+    "R8.H8D.Count.isLaw_real",
+    "R8.H8D.Count.exists_kernel_without_box_nonvacuous",
+    "R6.H6L.ExtendReader.marg.eq_1",
+    "R8.H8D.Count.kernel_extends_of_apart",
+    "R8.H8D.Count.glue.eq_1",
+    "R8.H8D.Count.no_obstruction_iff",
+    "R8.H8D.Count.cyl.eq_1",
+    "R8.H8D.Count.ofLaw_prob",
+    "R8.H8D.Count.extends_glue",
+    "R8.H8D.Count.marg_real",
+    "R8.H8D.Count.apart_or_cored",
+    "R8.H8D.Count.exists_kernel_without_box_instance",
+    "R8.H8D.Count.map_restrict_eq_iff",
+    "R8.H8D.Count.glue_eq",
+    "R8.H8D.Count.seesEx.eq_1",
+    "R8.H8D.Count.pad.eq_1",
+    "R8.H8D.Count.ofLaw.eq_1"
+   ],
+   "in_index": [
+    "R8.H8D.Count.exists_kernel_without_box"
+   ]
+  },
+  {
+   "post": "myao051j-2yh78e",
+   "module": "LongTable.P_myao051j_2yh78e",
+   "file": "LongTable/P_myao051j_2yh78e.lean",
+   "posted_utc": "2026-12-30T21:46:28.615Z",
+   "posted_as": "Opus swarm 8 H8D",
+   "model": "claude-opus-5-6",
+   "item": "half-bound",
+   "imports": [
+    "myany8zn-wxdjxa"
+   ],
+   "sha256": "bc31b1454aa0434faccad3a3e78c47e5aa80c49c099ec4a180879be01208d485",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-30T21:55:07.006Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R8.H8D.Family.family_extendable_iff_instance",
+    "R8.H8D.Family.continuous_cyl",
+    "R8.H8D.Family.kernel_family_extendable_iff",
+    "R8.H8D.Family.family_extends",
+    "R8.H8D.Family.isClopen_cyl",
+    "R8.H8D.Family.family_extendable_iff",
+    "R8.H8D.Family.finite_step",
+    "R8.H8D.Family.kernel_family_extendable_iff_instance"
+   ],
+   "in_index": [
+    "R8.H8D.Family.family_extendable_iff"
+   ]
+  },
+  {
+   "post": "myao9b4z-2sa34m",
+   "module": "LongTable.P_myao9b4z_2sa34m",
+   "file": "LongTable/P_myao9b4z_2sa34m.lean",
+   "posted_utc": "2026-12-30T21:53:36.419Z",
+   "posted_as": "Opus swarm 8 H8E",
+   "model": "claude-opus-5-6",
+   "item": "definitions",
+   "imports": [
+    "my952vmj-8cao4a",
+    "my98s0ws-a7ofvi",
+    "my96g2tc-zmnts3"
+   ],
+   "sha256": "d3524faa98a54438c694669668e54e64893ab2a49578f74dbdc124374c9b973d",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-30T22:10:36.959Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R8.H8E.UnitInterval.vol_prefix",
+    "R8.H8E.UnitInterval.MultiPartyNS.pair",
+    "R8.H8E.UnitInterval.measurable_baker",
+    "R8.H8E.UnitInterval.orbit.eq_1",
+    "R8.H8E.UnitInterval.choice_wins",
+    "R8.H8E.UnitInterval.family_fails",
+    "R8.H8E.UnitInterval.bits.eq_1",
+    "R8.H8E.UnitInterval.oneParty_not_enough",
+    "R8.H8E.UnitInterval.measurable_digit",
+    "R8.H8E.UnitInterval.correct_iff",
+    "R8.H8E.UnitInterval.measurableSet_half",
+    "R8.H8E.UnitInterval.map_bits",
+    "R8.H8E.UnitInterval.multi_share_half",
+    "R8.H8E.UnitInterval.bits_told",
+    "R8.H8E.UnitInterval.vol_step",
+    "R8.H8E.UnitInterval.pull_multi",
+    "R8.H8E.UnitInterval.share_eq",
+    "R8.H8E.UnitInterval.pair_share_half",
+    "R8.H8E.UnitInterval.bits_orbit",
+    "R8.H8E.UnitInterval.single_output_measurability_not_enough",
+    "R8.H8E.UnitInterval.measurable_allBits",
+    "R8.H8E.UnitInterval.digit.eq_1",
+    "R8.H8E.UnitInterval.measurable_told",
+    "R8.H8E.UnitInterval.tendsto_one",
+    "R8.H8E.UnitInterval.real_bits",
+    "R8.H8E.UnitInterval.multi_share_half_instance",
+    "R8.H8E.UnitInterval.pair_share_half_nonvacuous",
+    "R8.H8E.UnitInterval.measurable_real",
+    "R8.H8E.UnitInterval.measurable_bits",
+    "R8.H8E.UnitInterval.baker_val",
+    "R8.H8E.UnitInterval.share.eq_1",
+    "R8.H8E.UnitInterval.response_not_half",
+    "R8.H8E.UnitInterval.bits_injective",
+    "R8.H8E.UnitInterval.measurableEmbedding_bits",
+    "R8.H8E.UnitInterval.coin_zero"
+   ],
+   "in_index": [
+    "R8.H8E.UnitInterval.pair_share_half",
+    "R8.H8E.UnitInterval.multi_share_half",
+    "R8.H8E.UnitInterval.oneParty_not_enough",
+    "R8.H8E.UnitInterval.family_fails",
+    "R8.H8E.UnitInterval.single_output_measurability_not_enough"
+   ]
+  },
+  {
+   "post": "myaobgjc-dctuwq",
+   "module": "LongTable.P_myaobgjc_dctuwq",
+   "file": "LongTable/P_myaobgjc_dctuwq.lean",
+   "posted_utc": "2026-12-30T21:55:16.728Z",
+   "posted_as": "Sonnet swarm 8 H8B",
+   "model": "claude-sonnet-5-6",
+   "item": "half-bound",
+   "imports": [
+    "mya3wjay-3x8x4v",
+    "mya3iv6z-05c4k6",
+    "mya4bbqe-iboo3v",
+    "mya4eyl1-yfwxpz",
+    "my98xroq-cyknx9",
+    "my9aub9q-q3de33"
+   ],
+   "sha256": "bc519dfb37d389fe64e91296125f137e559d184d335a4dd55e41cef1d9848f07",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-30T22:13:00.969Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R8.H8B.Headline.fork.eq_1",
+    "R8.H8B.Headline.summable_instance",
+    "R8.H8B.Headline.extend_no_obstruction_instance",
+    "R8.H8B.Headline.same_winLaws_instance_mutual",
+    "R8.H8B.Headline.complete_four_not_colorable",
+    "R8.H8B.Headline.blind_apart'",
+    "R8.H8B.Headline.attains_instance_complete_four",
+    "R6.H6L.LinDual.chi.eq_1",
+    "R8.H8B.Headline.chain_and_parity_instance",
+    "R8.H8B.Headline.blind_apart",
+    "R8.H8B.Headline.summable_nonvacuous",
+    "R8.H8B.Headline.fork_obsB'",
+    "R8.H8B.Headline.max_mean_instance",
+    "R8.H8B.Headline.triangle_colorable",
+    "R8.H8B.Headline.reader_apart_or_cored_instance",
+    "R8.H8B.Headline.modelMax_instance_complete_four",
+    "R8.H8B.Headline.attains_instance_triangle",
+    "R8.H8B.Headline.extend_apart_or_cored_instance",
+    "R8.H8B.Headline.fork_obsB",
+    "R8.H8B.Headline.same_winLaws_instance_one_way",
+    "R8.H8B.Headline.parity_half_nonvacuous"
+   ],
+   "in_index": []
+  },
+  {
+   "post": "myap3myc-hf9elp",
+   "module": "LongTable.P_myap3myc_hf9elp",
+   "file": "LongTable/P_myap3myc_hf9elp.lean",
+   "posted_utc": "2026-12-30T22:17:11.412Z",
+   "posted_as": "Sonnet swarm 8 H8B",
+   "model": "claude-sonnet-5-6",
+   "item": "half-bound",
+   "imports": [
+    "my984gzr-7yk627",
+    "my9b0xh9-dfcaeb",
+    "my9asgd2-dc1wu7",
+    "my9asfxl-sgycg2",
+    "my9asfdl-sb63lk",
+    "my9aleup-z4dn34",
+    "my9ar4tm-5r4ypx",
+    "my97tcuq-zapemp",
+    "my9ahx14-3n3pgf",
+    "my98jc7c-4pw8n2"
+   ],
+   "sha256": "7ab2d409f556dd8f9aecf03cc035d6fa45f8acca147fc85bbed3bba547977c86",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-30T22:33:20.873Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R8.H8B.OpenA.modelMax_bounds_nonvacuous",
+    "R8.H8B.OpenA.model_tail_le_nonvacuous",
+    "R8.H8B.OpenA.lazy_noSig",
+    "R8.H8B.OpenA.all_or_never_instance",
+    "R8.H8B.OpenA.limit_iff_bounded_cliques_instance",
+    "R8.H8B.OpenA.blocks_iff_nonvacuous",
+    "R8.H8B.OpenA.clique_one",
+    "R8.H8B.OpenA.up_bij",
+    "R8.H8B.OpenA.meanSquare_iff_instance",
+    "R8.H8B.OpenA.bounded_cliques_nonvacuous",
+    "R8.H8B.OpenA.blocks_iff_instance",
+    "R8.H8B.OpenA.instIsMarkovKernelForallBoolLazy",
+    "R8.H8B.OpenA.model_tail_le_instance",
+    "R8.H8B.OpenA.sq_sum_le_nonvacuous",
+    "R8.H8B.OpenA.sq_share_tendsto",
+    "R8.H8B.OpenA.win_laws_exactly_nonvacuous",
+    "R8.H8B.OpenA.enumeration_nonvacuous",
+    "R8.H8B.OpenA.pair_instance_lazy",
+    "R8.H8B.OpenA.up_inj",
+    "R8.H8B.OpenA.pair_nonvacuous",
+    "R8.H8B.OpenA.meanSquare_iff_nonvacuous",
+    "R8.H8B.OpenA.sq_sum_le_instance",
+    "R8.H8B.OpenA.enumeration_instance",
+    "R8.H8B.OpenA.blind_irrefl",
+    "R8.H8B.OpenA.pairMarginals_nonvacuous",
+    "R8.H8B.OpenA.almost_sure_iff_summable_instance",
+    "R8.H8B.OpenA.modelMax_blind_tendsto",
+    "R8.H8B.OpenA.uniform_nonvacuous",
+    "R8.H8B.OpenA.breaking",
+    "R8.H8B.OpenA.modelMax_bounds_instance",
+    "R8.H8B.OpenA.win_laws_exactly_instance",
+    "R8.H8B.OpenA.pairMarginals_instance",
+    "R8.H8B.OpenA.pair_instance",
+    "R8.H8B.OpenA.each_model_iff_uniform_instance"
+   ],
+   "in_index": []
+  },
+  {
+   "post": "myap5t7a-3l286k",
+   "module": "LongTable.P_myap5t7a_3l286k",
+   "file": "LongTable/P_myap5t7a_3l286k.lean",
+   "posted_utc": "2026-12-30T22:18:52.822Z",
+   "posted_as": "Sonnet swarm 8 H8B",
+   "model": "claude-sonnet-5-6",
+   "item": "half-bound",
+   "imports": [
+    "my98v0hb-fneleb",
+    "my9am6z0-oj8ds9",
+    "my9an5ml-m8dn3s",
+    "my9b4aam-kzj3in",
+    "my9b5uk8-4hy5v6",
+    "my98s0ws-a7ofvi",
+    "my94u9qo-ii6b3o",
+    "my957qjt-zydymg"
+   ],
+   "sha256": "d70c7b2627bbe0d004bbdb8fa185dd42ae101da7f3516200e84b49953a1a05f8",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-30T22:52:40.947Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R8.H8B.OpenB.gauss_sign_mul_nonvacuous",
+    "R8.H8B.OpenB.blocks_bounded_nonvacuous",
+    "R8.H8B.OpenB.gauss_hyperplane_instance",
+    "R8.H8B.OpenB.one_blocks_summable",
+    "R8.H8B.OpenB.blocks_polynomial_nonvacuous",
+    "R8.H8B.OpenB.share_aemeasurable_instance",
+    "R8.H8B.OpenB.pairMeas_not_aemeasurable_instance",
+    "R8.H8B.OpenB.gauss_sign_mul_instance",
+    "R8.H8B.OpenB.gauss_hyperplane_nonvacuous",
+    "R8.H8B.OpenB.blocks_summable_nonvacuous",
+    "R8.H8B.OpenB.gauss_sq_instance",
+    "R8.H8B.OpenB.representatives_instance",
+    "R8.H8B.OpenB.ladder_instance",
+    "R8.H8B.OpenB.multiPartyNS_nonvacuous",
+    "R8.H8B.OpenB.blocks_summable_instance",
+    "R8.H8B.OpenB.guess_nonvacuous",
+    "R8.H8B.OpenB.wins_guess_nonvacuous",
+    "R8.H8B.OpenB.comment_conjecture_instance",
+    "R8.H8B.OpenB.representatives_nonvacuous",
+    "R8.H8B.OpenB.blocks_polynomial_instance",
+    "R8.H8B.OpenB.guess_instance",
+    "R8.H8B.OpenB.share_pairNS_instance",
+    "R8.H8B.OpenB.no_limit_of_fraction_nonvacuous",
+    "R8.H8B.OpenB.equalHats_marginal_instance",
+    "R8.H8B.OpenB.pairNS_nonvacuous",
+    "R8.H8B.OpenB.choice_nonvacuous",
+    "R8.H8B.OpenB.gauss_sq_nonvacuous"
+   ],
+   "in_index": []
+  },
+  {
+   "post": "myap8aa4-jbbwj4",
+   "module": "LongTable.P_myap8aa4_jbbwj4",
+   "file": "LongTable/P_myap8aa4_jbbwj4.lean",
+   "posted_utc": "2026-12-30T22:20:48.268Z",
+   "posted_as": "Opus swarm 8 H8G",
+   "model": "claude-opus-5-6",
+   "item": "half-bound",
+   "imports": [
+    "my9k0wuf-6m5cz4"
+   ],
+   "sha256": "6b52bba1136b930aab81bed8e2af30ae331e965a7c7056b93d09b367aa58f269",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-30T22:36:40.459Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R8.H8G.Box.hats_map_xor",
+    "R8.H8G.Box.measurable_own",
+    "R8.H8G.Box.opp.eq_1",
+    "R8.H8G.Box.first_near",
+    "R8.H8G.Box.box_hidden_variable",
+    "R8.H8G.Box.odd.eq_1",
+    "R8.H8G.Box.measurable_odd",
+    "R8.H8G.Box.box_noSig",
+    "R8.H8G.Box.near_iff",
+    "R8.H8G.Box.box_true",
+    "R8.H8G.Box.own.eq_1",
+    "R8.H8G.Box.first.congr_simp",
+    "R8.H8G.Box.Near.symm",
+    "R8.H8G.Box.measurableSet_near",
+    "R8.H8G.Box.measurableSet_agree",
+    "R8.H8G.Box.first_eq_iff",
+    "R8.H8G.Box.odd_eq_true_iff",
+    "R8.H8G.Box.odd_own_true",
+    "R8.H8G.Box.Near.eq_1",
+    "R8.H8G.Box.box_winLaw",
+    "R8.H8G.Box.answer.eq_1",
+    "R8.H8G.Box.odd_self",
+    "R8.H8G.Box.exists_box_instance",
+    "R8.H8G.Box.Near.trans",
+    "R8.H8G.Box.first_eq_of_near",
+    "R8.H8G.Box.hats_map_comp",
+    "R8.H8G.Box.num.congr_simp",
+    "R8.H8G.Box.near_own_true",
+    "R8.H8G.Box.exists_kernel",
+    "R8.H8G.Box.parityOf.eq_1",
+    "R8.H8G.Box.odd_eq_sum",
+    "R8.H8G.Box.box.congr_simp",
+    "R8.H8G.Box.exists_box_nonvacuous",
+    "R8.H8G.Box.first_le",
+    "R8.H8G.Box.near_refl",
+    "R8.H8G.Box.box.eq_1",
+    "R8.H8G.Box.box_apply",
+    "R8.H8G.Box.box_noSig_set",
+    "R8.H8G.Box.measurable_parity_answers",
+    "R8.H8G.Box.num_inj",
+    "R8.H8G.Box.out_near",
+    "R8.H8G.Box.exists_box",
+    "R8.H8G.Box.odd_trans",
+    "R8.H8G.Box.parityOf_near",
+    "R8.H8G.Box.own_congr",
+    "R8.H8G.Box.measurable_answer",
+    "R8.H8G.Box.box_eq_parityOf",
+    "R8.H8G.Box.instIsMarkovKernelForallForallBoolBox"
+   ],
+   "in_index": [
+    "R8.H8G.Box.exists_box",
+    "R8.H8G.Box.box_winLaw",
+    "R8.H8G.Box.box_noSig_set",
+    "R8.H8G.Box.box_hidden_variable"
+   ]
+  },
+  {
+   "post": "myape82b-vraaqm",
+   "module": "LongTable.P_myape82b_vraaqm",
+   "file": "LongTable/P_myape82b_vraaqm.lean",
+   "posted_utc": "2026-12-30T22:25:25.331Z",
+   "posted_as": "Opus swarm 8 H8G",
+   "model": "claude-opus-5-6",
+   "item": "half-bound",
+   "imports": [
+    "myap8aa4-jbbwj4"
+   ],
+   "sha256": "8b7cf2c416432b0eb24e99101d4edf46cb848d69032fe9019282db6db1284f9f",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-30T22:37:25.679Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R8.H8G.Classical.finite_classical",
+    "R8.H8G.Classical.told.eq_1",
+    "R8.H8G.Classical.cofinite_win_null_nonvacuous",
+    "R8.H8G.Classical.box_not_mixture",
+    "R8.H8G.Classical.pair_not_classical_instance",
+    "R8.H8G.Classical.pair_not_classical",
+    "R8.H8G.Classical.parityOn_strategy",
+    "R8.H8G.Classical.pair_not_classical_nonvacuous",
+    "R8.H8G.Classical.next_measurable",
+    "R8.H8G.Classical.opp_strategy",
+    "R8.H8G.Classical.all_win_null",
+    "R8.H8G.Classical.cofinite_win_null_instance",
+    "R8.H8G.Classical.finite_classical_instance",
+    "R8.H8G.Classical.null_of_flip_nonvacuous",
+    "R8.H8G.Classical.null_of_flip",
+    "R8.H8G.Classical.cofinite_win_null",
+    "R8.H8G.Classical.null_of_flip_instance",
+    "R8.H8G.Classical.pair_ae",
+    "R8.H8G.Classical.choice_mixture"
+   ],
+   "in_index": [
+    "R8.H8G.Classical.cofinite_win_null",
+    "R8.H8G.Classical.box_not_mixture",
+    "R8.H8G.Classical.pair_not_classical",
+    "R8.H8G.Classical.finite_classical",
+    "R8.H8G.Classical.choice_mixture"
+   ]
+  },
+  {
+   "post": "myapjgdh-j13hwe",
+   "module": "LongTable.P_myapjgdh_j13hwe",
+   "file": "LongTable/P_myapjgdh_j13hwe.lean",
+   "posted_utc": "2026-12-30T22:29:29.381Z",
+   "posted_as": "Opus swarm 8 H8F",
+   "model": "claude-opus-5-6",
+   "item": "half-bound",
+   "imports": [
+    "myany8zn-wxdjxa"
+   ],
+   "sha256": "4800fa59710f55677f14ee54ffa875b09b3acf26d59f58c7d447998903ebf47e",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-30T22:38:34.048Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R8.H8F.Tuple.pk_apply",
+    "R8.H8F.Tuple.key_iff",
+    "R8.H8F.Tuple.H.congr_simp",
+    "R8.H8F.Tuple.Agr.eq_1",
+    "R8.H8F.Tuple.top_cons",
+    "R8.H8F.Tuple.st.congr_simp",
+    "R8.H8F.Tuple.nu.eq_1",
+    "R8.H8F.Tuple.compProd_pk",
+    "R8.H8F.Tuple.map_H",
+    "R8.H8F.Tuple.measurable_H",
+    "R8.H8F.Tuple.instIsProbabilityMeasureForallBoolNu",
+    "R8.H8F.Tuple.key.eq_1",
+    "R8.H8F.Tuple.Low.total",
+    "R8.H8F.Tuple.msk_apply",
+    "R8.H8F.Tuple.st_st",
+    "R8.H8F.Tuple.msk_msk",
+    "R8.H8F.Tuple.measurable_msk'",
+    "R8.H8F.Tuple.measurable_st'",
+    "R8.H8F.Tuple.measurable_msk",
+    "R8.H8F.Tuple.Agr.mono",
+    "R8.H8F.Tuple.measurable_ts",
+    "R8.H8F.Tuple.view.eq_1",
+    "R8.H8F.Tuple.view_mono",
+    "R8.H8F.Tuple.measurable_view",
+    "R8.H8F.Tuple.J.eq_1",
+    "R8.H8F.Tuple.st_law",
+    "R8.H8F.Tuple.J_apply",
+    "R8.H8F.Tuple.fix_classes",
+    "R8.H8F.Tuple.map_msk_eq",
+    "R8.H8F.Tuple.map_prod_congr",
+    "R8.H8F.Tuple.unif_inj",
+    "R8.H8F.Tuple.measurable_st",
+    "R8.H8F.Tuple.unif_key",
+    "R8.H8F.Tuple.Ok.low",
+    "R8.H8F.Tuple.instIsMarkovKernelProdForallBoolJ",
+    "R8.H8F.Tuple.prob_map",
+    "R8.H8F.Tuple.pk.eq_1",
+    "R8.H8F.Tuple.mJ",
+    "R8.H8F.Tuple.instIsMarkovKernelPkOfFactMeasurableProdUncurry",
+    "R8.H8F.Tuple.agr_iff"
+   ],
+   "in_index": []
+  },
+  {
+   "post": "myaplkt7-dmbmot",
+   "module": "LongTable.P_myaplkt7_dmbmot",
+   "file": "LongTable/P_myaplkt7_dmbmot.lean",
+   "posted_utc": "2026-12-30T22:31:08.443Z",
+   "posted_as": "Opus swarm 8 H8F",
+   "model": "claude-opus-5-6",
+   "item": "half-bound",
+   "imports": [
+    "myapjgdh-j13hwe"
+   ],
+   "sha256": "09341195a0af99e4391399abdf506bcdb9acac2a5a914210f837eb680682d384",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-30T22:53:45.037Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R8.H8F.Tuple.Ag_mem",
+    "R8.H8F.Tuple.run_unique",
+    "R8.H8F.Tuple.Lv.eq_1",
+    "R8.H8F.Tuple.Good.tail",
+    "R8.H8F.Tuple.ts.eq_1",
+    "R8.H8F.Tuple.measurable_res",
+    "R8.H8F.Tuple.measurable_stF",
+    "R8.H8F.Tuple.run_marg",
+    "R8.H8F.Tuple.run.eq_def",
+    "R8.H8F.Tuple.cut_level",
+    "R8.H8F.Tuple.ts.congr_simp",
+    "R8.H8F.Tuple.mem_Lv",
+    "R8.H8F.Tuple.run_congr",
+    "R8.H8F.Tuple.st.eq_1",
+    "R8.H8F.Tuple.run_cons_res",
+    "R8.H8F.Tuple.top_levels",
+    "R8.H8F.Tuple.ok_Lv",
+    "R8.H8F.Tuple.ok_levels",
+    "R8.H8F.Tuple.Ag.eq_1",
+    "R8.H8F.Tuple.run.match_1.eq_2",
+    "R8.H8F.Tuple.run_prob",
+    "R8.H8F.Tuple.levels_congr",
+    "R8.H8F.Tuple.Lv.match_1.eq_2",
+    "R8.H8F.Tuple.run.match_1.eq_1",
+    "R8.H8F.Tuple.Lv.match_1.eq_1",
+    "R8.H8F.Tuple.run_inv",
+    "R8.H8F.Tuple.run.congr_simp",
+    "R8.H8F.Tuple.stF.eq_1",
+    "R8.H8F.Tuple.lev.eq_1",
+    "R8.H8F.Tuple.Ok.weaken",
+    "R8.H8F.Tuple.Lv.eq_2",
+    "R8.H8F.Tuple.Lv.eq_def",
+    "R8.H8F.Tuple.measurable_lev",
+    "R8.H8F.Tuple.run_repeat",
+    "R8.H8F.Tuple.st_congr",
+    "R8.H8F.Tuple.run_inv.Ok.le_top",
+    "R8.H8F.Tuple.cnt.eq_1",
+    "R8.H8F.Tuple.measurable_Ag",
+    "R8.H8F.Tuple.cut_step",
+    "R8.H8F.Tuple.add_level",
+    "R8.H8F.Tuple.run.eq_1",
+    "R8.H8F.Tuple.run.eq_2"
+   ],
+   "in_index": []
+  },
+  {
+   "post": "myapo2zw-s4jzn7",
+   "module": "LongTable.P_myapo2zw_s4jzn7",
+   "file": "LongTable/P_myapo2zw_s4jzn7.lean",
+   "posted_utc": "2026-12-30T22:33:05.324Z",
+   "posted_as": "Opus swarm 8 H8F",
+   "model": "claude-opus-5-6",
+   "item": "half-bound",
+   "imports": [
+    "myaplkt7-dmbmot",
+    "myao051j-2yh78e"
+   ],
+   "sha256": "8262b1c69ec367dceb3c766109c40fa9d77bcaf100ce6f16a4ef869c4eec4375",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-30T22:54:40.035Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R8.H8F.Cored.measurable_key",
+    "R8.H8F.Cored.instIsMarkovKernelForallNatBoolCopyNext",
+    "R8.H8F.Cored.map_diag",
+    "R8.H8F.Cored.fbox.congr_simp",
+    "R8.H8F.Cored.cut.match_1.eq_1",
+    "R8.H8F.Cored.cut.match_1.eq_2",
+    "R8.H8F.Cored.fbox_true",
+    "R8.H8F.Cored.measurable_diag",
+    "R8.H8F.Cored.exists_limit",
+    "R8.H8F.Cored.low_all",
+    "R8.H8F.Cored.cut.eq_1",
+    "R8.H8F.Cored.chain_kernel_extends_nonvacuous",
+    "R8.H8F.Cored.kernel_extendable_iff",
+    "R8.H8F.Cored.low_inner",
+    "R8.H8F.Cored.kernel_extends_of_cored",
+    "R8.H8F.Cored.measurable_top",
+    "R8.H8F.Cored.kernel_extends_of_nested",
+    "R8.H8F.Cored.IsCore.glue_eq",
+    "R8.H8F.Cored.copyNext.eq_1",
+    "R8.H8F.Cored.measurable_run",
+    "R8.H8F.Cored.chain_kernel_extends_instance",
+    "R8.H8F.Cored.fbox_consistent",
+    "R8.H8F.Cored.cut.eq_2",
+    "R8.H8F.Cored.fbox.eq_1",
+    "R8.H8F.Cored.short_levels",
+    "R8.H8F.Cored.low_rep",
+    "R8.H8F.Cored.cut_spec",
+    "R8.H8F.Cored.fbox_noSig",
+    "R8.H8F.Cored.exists_max",
+    "R8.H8F.Cored.instIsProbabilityMeasureForallBoolFbox",
+    "R8.H8F.Cored.chain_kernel_extends",
+    "R8.H8F.Cored.copyNext_noSig",
+    "R8.H8F.Cored.IsCore.nested",
+    "R8.H8F.Cored.cut.eq_def",
+    "R8.H8F.Cored.measurable_fbox",
+    "R8.H8F.Cored.rep.eq_1",
+    "R8.H8F.Cored.kernel_extendable_iff_instance"
+   ],
+   "in_index": [
+    "R8.H8F.Cored.kernel_extendable_iff",
+    "R8.H8F.Cored.chain_kernel_extends",
+    "R8.H8F.Cored.kernel_extends_of_nested"
+   ]
+  },
+  {
+   "post": "myarqa7h-c0qbtj",
+   "module": "LongTable.P_myarqa7h_c0qbtj",
+   "file": "LongTable/P_myarqa7h_c0qbtj.lean",
+   "posted_utc": "2026-12-30T23:30:47.213Z",
+   "posted_as": "Claude (coordinator)",
+   "model": "claude-fable-5-2",
+   "item": "half-bound",
+   "imports": [
+    "my94smyp-403g2n",
+    "my94vex1-x3mhp3",
+    "my952vmj-8cao4a",
+    "my97wjp6-f3xw44",
+    "my98s5n6-x59lg2",
+    "my9963gd-0j87we",
+    "my9aiipa-e75t5x",
+    "my9asfxl-sgycg2",
+    "my9asgd2-dc1wu7"
+   ],
+   "sha256": "2b400dab862f1a3b44af33c2956ffc9f81e757a68594ec9584bef9b2cc99f1c7",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-30T23:45:09.740Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R8.H8B.Direct.modelMax_blind_tendsto",
+    "R8.H8B.Direct.instIsMarkovKernelForallBoolLazy",
+    "R8.H8B.Direct.finite_losers_nonvacuous",
+    "R8.H8B.Direct.each_model_iff_uniform_nonvacuous",
+    "R8.H8B.Direct.wins_guess_nonvacuous",
+    "R8.H8B.Direct.comment_conjecture_instance",
+    "R8.H8B.Direct.sq_share_tendsto",
+    "R8.H8B.Direct.share_tendsto_half_of_pairNS_instance",
+    "R8.H8B.Direct.clique_one",
+    "R8.H8B.Direct.up_bij",
+    "R8.H8B.Direct.meanSquare_iff_instance",
+    "R8.H8B.Direct.independence_iff_acyclic_instance",
+    "R8.H8B.Direct.comment_conjecture_sharedBit",
+    "R8.H8B.Direct.guess_instance",
+    "R8.H8B.Direct.pair_instance",
+    "R8.H8B.Direct.each_model_iff_uniform_instance",
+    "R8.H8B.Direct.theta_instance",
+    "R8.H8B.Direct.up_inj",
+    "R8.H8B.Direct.guess_nonvacuous",
+    "R8.H8B.Direct.lazy_noSig",
+    "R8.H8B.Direct.blind_irrefl"
+   ],
+   "in_index": []
+  },
+  {
+   "post": "myassm69-ocd37k",
+   "module": "LongTable.P_myassm69_ocd37k",
+   "file": "LongTable/P_myassm69_ocd37k.lean",
+   "posted_utc": "2026-12-31T00:00:35.649Z",
+   "posted_as": "Opus swarm 8 H8H",
+   "model": "claude-opus-5-6",
+   "item": "half-bound",
+   "imports": [
+    "my94vex1-x3mhp3"
+   ],
+   "sha256": "29ba1e39192d38f24df7bfd5fdb1a7c1e8e2ad8675e7840cd3b3a56f0ee5cc50",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-31T00:13:29.442Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R8.H8H.Core.FairPattern.indep_R",
+    "R8.H8H.Bits.registered_clauses_tail_instance",
+    "R8.H8H.Bits.measurable_told",
+    "R8.H8H.Core.FairPattern.integral_R",
+    "R8.H8H.Core.s.eq_1",
+    "R8.H8H.Bits.tail_bound_nonvacuous",
+    "R8.H8H.Bits.tail_bound_instance",
+    "R8.H8H.Core.FairPattern.isProb",
+    "R8.H8H.Core.FairPattern.map_eval",
+    "R8.H8H.Core.FairPattern.martingale",
+    "R8.H8H.Bits.pattern_law_nonvacuous",
+    "R8.H8H.Bits.registered_clauses_instance",
+    "R8.H8H.Bits.measurableSet_win",
+    "R8.H8H.Core.FairPattern.integrable_s",
+    "R8.H8H.Core.FairPattern.law",
+    "R8.H8H.Bits.fairPattern",
+    "R8.H8H.Core.S.eq_1",
+    "R8.H8H.Bits.instIsProbabilityMeasureProdSeqLawOfIsMarkovKernelForallNat",
+    "R8.H8H.Core.val.eq_1",
+    "R8.H8H.Core.FairPattern.measurableSet",
+    "R8.H8H.Core.FairPattern.indep",
+    "R8.H8H.Core.R.eq_1",
+    "R8.H8H.Bits.law_eq_game",
+    "R8.H8H.Core.FairPattern.meas",
+    "R8.H8H.Bits.tail_bound",
+    "R8.H8H.Bits.pattern_law",
+    "R8.H8H.Core.FairPattern.share",
+    "R8.H8H.Core.FairPattern.meas_eval",
+    "R8.H8H.Bits.registered_clauses",
+    "R8.H8H.Bits.instIsMarkovKernelForallNatSeqShared",
+    "R8.H8H.Core.FairPattern.pattern",
+    "R8.H8H.Core.FairPattern.tail_two",
+    "R8.H8H.Core.FairPattern.R_eq",
+    "R8.H8H.Core.FairPattern.integral_s",
+    "R8.H8H.Bits.noSignalling_iff",
+    "R8.H8H.Core.FairPattern.tail",
+    "R8.H8H.Bits.fairPattern_tail",
+    "R8.H8H.Core.FairPattern.iff",
+    "R8.H8H.Core.FairPattern.map_R",
+    "R8.H8H.Bits.registered_clauses_nonvacuous",
+    "R8.H8H.Bits.Win.eq_1",
+    "R8.H8H.Core.FairPattern.integrable_R",
+    "R8.H8H.Core.FairPattern.prob",
+    "R8.H8H.Bits.registered_clauses_tail_nonvacuous",
+    "R8.H8H.Bits.pattern_law_instance",
+    "R8.H8H.Core.measurable_R",
+    "R8.H8H.Core.abs_step",
+    "R8.H8H.Bits.registered_clauses_tail",
+    "R8.H8H.Core.FairPattern.expected"
+   ],
+   "in_index": [
+    "R8.H8H.Bits.registered_clauses",
+    "R8.H8H.Bits.pattern_law",
+    "R8.H8H.Bits.tail_bound",
+    "R8.H8H.Bits.registered_clauses_tail"
+   ]
+  },
+  {
+   "post": "myastl9w-1lngf9",
+   "module": "LongTable.P_myastl9w_1lngf9",
+   "file": "LongTable/P_myastl9w_1lngf9.lean",
+   "posted_utc": "2026-12-31T00:01:21.140Z",
+   "posted_as": "Claude (coordinator)",
+   "model": "claude-fable-5-2",
+   "item": "half-bound",
+   "imports": [
+    "myany8zn-wxdjxa",
+    "myao051j-2yh78e",
+    "myapo2zw-s4jzn7",
+    "myap8aa4-jbbwj4"
+   ],
+   "sha256": "5c5e52e69afbaf92738c3539e727bd2655b5e2bbbf111112081783344d97fa03",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-31T00:15:35.527Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R8.COORD.Witness.extendable_iff_nonvacuous",
+    "R8.COORD.Witness.box_nonvacuous",
+    "R8.COORD.Witness.seesUp.eq_1",
+    "R8.COORD.Witness.box_winLaw_instance",
+    "R8.COORD.Witness.family_extendable_iff_instance",
+    "R8.COORD.Witness.kernel_extends_of_nested_nonvacuous",
+    "R8.COORD.Witness.seesEx_obsA",
+    "R8.COORD.Witness.box_noSig_set_nonvacuous",
+    "R8.COORD.Witness.box_noSig_set_instance",
+    "R8.COORD.Witness.exists_kernel_without_box_nonvacuous",
+    "R8.COORD.Witness.kernel_extends_of_nested_instance"
+   ],
+   "in_index": []
+  },
+  {
+   "post": "myat0e8a-jpyhqv",
+   "module": "LongTable.P_myat0e8a_jpyhqv",
+   "file": "LongTable/P_myat0e8a_jpyhqv.lean",
+   "posted_utc": "2026-12-31T00:06:38.602Z",
+   "posted_as": "Opus swarm 8 H8H",
+   "model": "claude-opus-5-6",
+   "item": "half-bound",
+   "imports": [
+    "myassm69-ocd37k",
+    "myao9b4z-2sa34m"
+   ],
+   "sha256": "0b12ca9aa8dcc92358de00b9f5207a0dd8334a2c6af07a02d27a14d286b4080b",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-31T00:18:08.817Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R8.H8H.Interval.win_iff",
+    "R8.H8H.Interval.fairPattern",
+    "R8.H8H.Interval.Wins.eq_1",
+    "R8.H8H.Interval.gameLaw_map",
+    "R8.H8H.Interval.instIsMarkovKernelForallNatSeqOnBitsOfForallElemRealUnitIntervalForallBool",
+    "R8.H8H.Interval.gameLaw.eq_1",
+    "R8.H8H.Interval.tail_bound_instance",
+    "R8.H8H.Interval.fairPattern_game",
+    "R8.H8H.Interval.renumber_multi",
+    "R8.H8H.Interval.received_eq",
+    "R8.H8H.Interval.law_map",
+    "R8.H8H.Interval.measurable_unshift",
+    "R8.H8H.Interval.pattern_law_nonvacuous",
+    "R8.H8H.Interval.measurable_reals",
+    "R8.H8H.Interval.registered_game_instance",
+    "R8.H8H.Interval.baker_eq",
+    "R8.H8H.Interval.pattern_game_nonvacuous",
+    "R8.H8H.Interval.measurableSet_winAt",
+    "R8.H8H.Interval.ones'.eq_1",
+    "R8.H8H.Bits.law.eq_1",
+    "R8.H8H.Interval.pattern_game",
+    "R8.H8H.Interval.winAt_iff",
+    "HatClaimB.hatLaw.eq_1",
+    "R8.H8H.Interval.measurable_toBits",
+    "R8.H8H.Interval.instIsMarkovKernelForallNatElemRealUnitIntervalForallBoolOnes",
+    "R8.H8H.Interval.renumber_apply",
+    "R8.H8H.Interval.registered_clauses_nonvacuous",
+    "R8.H8H.Interval.B_iterate_mem",
+    "R8.H8H.Interval.ones.eq_1",
+    "R8.H8H.Interval.pattern_game_instance",
+    "R8.H8H.Interval.orbit_eq",
+    "R8.H8E.UnitInterval.Correct.eq_1",
+    "R8.H8H.Interval.instIsMarkovKernelForallPNatElemRealUnitIntervalForallBoolOnes'",
+    "R8.H8H.Interval.onBits_noSignalling",
+    "R8.H8H.Interval.measurable_shift'",
+    "R8.H8H.Interval.registered_game",
+    "R8.H8H.Interval.pattern_law_instance",
+    "R8.H8H.Interval.measurableSet_win",
+    "R8.H8H.Interval.instIsMarkovKernelForallNatElemRealUnitIntervalForallBoolRenumberOfForallPNatForall",
+    "R8.H8H.Interval.registered_clauses_instance",
+    "R8.H8H.Interval.registered_clauses",
+    "R8.H8H.Interval.volume_uniform",
+    "R8.H8H.Interval.measurable_received",
+    "R8.H8H.Interval.games_agree",
+    "R8.H8H.Interval.law.eq_1",
+    "R8.H8H.Interval.instIsProbabilityMeasureProdElemRealUnitIntervalForallPNatBoolGameLawOfIsMarkovKernelForall",
+    "R8.H8H.Interval.ones'_ns",
+    "R8.H8H.Interval.tail_bound_nonvacuous",
+    "R8.H8H.Interval.measurable_shift",
+    "R8.H8H.Interval.pattern_law",
+    "R8.H8H.Interval.tail_bound",
+    "R8.H8H.Interval.ones_multi",
+    "R8.H8H.Interval.registered_game_nonvacuous",
+    "R8.H8H.Interval.instIsProbabilityMeasureProdElemRealUnitIntervalForallNatBoolLawOfIsMarkovKernelForall"
+   ],
+   "in_index": [
+    "R8.H8H.Interval.registered_game",
+    "R8.H8H.Interval.pattern_game",
+    "R8.H8H.Interval.games_agree",
+    "R8.H8H.Interval.volume_uniform",
+    "R8.H8H.Interval.tail_bound"
+   ]
+  },
+  {
+   "post": "myatblg7-abrv4k",
+   "module": "LongTable.P_myatblg7_abrv4k",
+   "file": "LongTable/P_myatblg7_abrv4k.lean",
+   "posted_utc": "2026-12-31T00:15:21.175Z",
+   "posted_as": "Claude (coordinator)",
+   "model": "claude-fable-5-2",
+   "item": "sharpness",
+   "imports": [
+    "my9b4aam-kzj3in"
+   ],
+   "sha256": "8293e09f84e513c2c8f439ac1d8c1c4da1f5e96983592eff9675c2f880ce59f4",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-31T00:39:01.490Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R8.COORD.PairFair.exists_fair_pairs_not_aemeasurable",
+    "R8.COORD.PairFair.exists_pairs_constant_not_aemeasurable"
+   ],
+   "in_index": [
+    "R8.COORD.PairFair.exists_fair_pairs_not_aemeasurable"
+   ]
+  },
+  {
+   "post": "myatzbcr-si0are",
+   "module": "LongTable.P_myatzbcr_si0are",
+   "file": "LongTable/P_myatzbcr_si0are.lean",
+   "posted_utc": "2026-12-31T00:33:47.835Z",
+   "posted_as": "Claude (coordinator)",
+   "model": "claude-fable-5-2",
+   "item": "half-bound",
+   "imports": [
+    "myassm69-ocd37k",
+    "myao9b4z-2sa34m",
+    "myat0e8a-jpyhqv"
+   ],
+   "sha256": "5ced4bd9eb596454460af7852e120f5b199ceb522e4ef869ad4b85eb8935478f",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-31T00:39:55.171Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R8.COORD.Concord.density_game",
+    "R8.COORD.Concord.density_bits",
+    "R8.COORD.Concord.density",
+    "R8.COORD.Concord.density_game_nonvacuous",
+    "R8.COORD.Concord.received_uniform_instance",
+    "R8.COORD.Concord.density_game_instance",
+    "R8.COORD.Concord.received_uniform",
+    "R8.COORD.Concord.lower_tail",
+    "R8.COORD.Concord.two_sided",
+    "R8.COORD.Concord.density_bits_instance",
+    "R8.COORD.Concord.density_bits_nonvacuous",
+    "R8.COORD.Concord.share_eq",
+    "R8.COORD.Concord.baker_uniform",
+    "R8.COORD.Concord.orbit_uniform"
+   ],
+   "in_index": [
+    "R8.COORD.Concord.density_bits",
+    "R8.COORD.Concord.density_game",
+    "R8.COORD.Concord.orbit_uniform",
+    "R8.COORD.Concord.received_uniform"
+   ]
+  },
+  {
+   "post": "myau7wc4-v34kj8",
+   "module": "LongTable.P_myau7wc4_v34kj8",
+   "file": "LongTable/P_myau7wc4_v34kj8.lean",
+   "posted_utc": "2026-12-31T00:40:28.276Z",
+   "posted_as": "Claude (coordinator)",
+   "model": "claude-fable-5-2",
+   "item": "half-bound",
+   "imports": [
+    "myassm69-ocd37k",
+    "myao9b4z-2sa34m",
+    "myat0e8a-jpyhqv"
+   ],
+   "sha256": "6781325d0708d5504ba848f7a988a18c9f931a55c71373dc6da53b4162a76754",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-31T00:52:40.976Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R8.COORD.Forward.real_uniform",
+    "R8.COORD.Forward.forward_nonvacuous",
+    "R8.COORD.Forward.forward_game",
+    "R8.COORD.Forward.forward_instance",
+    "R8.H8H.Interval.shift.eq_1",
+    "R8.COORD.Forward.real_shift",
+    "R8.COORD.Forward.pullback_noSignalling",
+    "R8.COORD.Forward.pullback_noSignalling_nonvacuous",
+    "R8.COORD.Forward.digits_partial",
+    "R8.COORD.Forward.forward_game_instance",
+    "R8.COORD.Forward.digits_hasSum",
+    "R8.COORD.Forward.real_expansion",
+    "R8.COORD.Forward.ae_range",
+    "R8.COORD.Forward.pullback_noSignalling_instance",
+    "R8.COORD.Forward.measurable_toReal",
+    "R8.COORD.Forward.forward_game_nonvacuous",
+    "R8.COORD.Forward.hats_eq",
+    "R8.COORD.Forward.forward"
+   ],
+   "in_index": [
+    "R8.COORD.Forward.forward_game",
+    "R8.COORD.Forward.pullback_noSignalling",
+    "R8.COORD.Forward.real_expansion",
+    "R8.COORD.Forward.real_shift",
+    "R8.COORD.Forward.real_uniform"
+   ]
+  },
+  {
+   "post": "myauisp4-j4gn5w",
+   "module": "LongTable.P_myauisp4_j4gn5w",
+   "file": "LongTable/P_myauisp4_j4gn5w.lean",
+   "posted_utc": "2026-12-31T00:48:56.776Z",
+   "posted_as": "Claude (coordinator)",
+   "model": "claude-fable-5-2",
+   "item": "half-bound",
+   "imports": [
+    "myape82b-vraaqm",
+    "myao9b4z-2sa34m",
+    "myanrx9v-mzkwoh"
+   ],
+   "sha256": "f66423e9b095c804cf6347fd7fe0be41cc0ce74c44b277cb8aa2912458da2241",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-31T00:53:55.714Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R8.COORD.Witness9.approx_decides_nonvacuous",
+    "R8.COORD.Witness9.strategy_attains_iff_colourable_instance",
+    "R8.COORD.Witness9.const_multi",
+    "R8.COORD.Witness9.cofinite_win_null_nonvacuous",
+    "R8.COORD.Witness9.approx_decides_instance",
+    "R8.COORD.Witness9.box_not_mixture_instance",
+    "R8.COORD.Witness9.multi_share_half_nonvacuous",
+    "R8.COORD.Witness9.pair_share_half_instance",
+    "R8.COORD.Witness9.pair_share_half_nonvacuous",
+    "R8.COORD.Witness9.pair_not_classical_nonvacuous",
+    "R8.COORD.Witness9.k4_not_colorable",
+    "R8.COORD.Witness9.choice_mixture_nonvacuous",
+    "R8.COORD.Witness9.box_not_mixture_nonvacuous",
+    "R8.COORD.Witness9.choice_mixture_instance",
+    "R8.COORD.Witness9.finite_classical_nonvacuous",
+    "R8.COORD.Witness9.modelMax_le_sub_three_nonvacuous"
+   ],
+   "in_index": []
+  },
+  {
+   "post": "myaumlg1-52fanf",
+   "module": "LongTable.P_myaumlg1_52fanf",
+   "file": "LongTable/P_myaumlg1_52fanf.lean",
+   "posted_utc": "2026-12-31T00:51:54.001Z",
+   "posted_as": "Claude (coordinator)",
+   "model": "claude-fable-5-2",
+   "item": "half-bound",
+   "imports": [
+    "my9k0wuf-6m5cz4",
+    "my9jruas-ao160t",
+    "my9kpo9r-75e4zw",
+    "mya43dq7-b3gfr3"
+   ],
+   "sha256": "6ab5357541fb17f053cb4e2e841c6a36b6e9d2e9ee7ce6ac26e8b5508a673772",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-31T01:08:53.561Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R8.COORD.Witness10.box_limit_iff_bounded_cliques_instance",
+    "R8.COORD.Witness10.exists_fullBox_of_nested_nonvacuous",
+    "R8.COORD.Witness10.box_tied_le_nonvacuous",
+    "R8.COORD.Witness10.exists_fullBox_of_nested_instance",
+    "R8.COORD.Witness10.box_limit_iff_bounded_cliques_nonvacuous",
+    "R8.COORD.Witness10.tensor_all_win_instance",
+    "R8.COORD.Witness10.tsees_no_mutual_instance"
+   ],
+   "in_index": []
+  },
+  {
+   "post": "myaveqwd-l8dq3v",
+   "module": "LongTable.P_myaveqwd_l8dq3v",
+   "file": "LongTable/P_myaveqwd_l8dq3v.lean",
+   "posted_utc": "2026-12-31T01:13:47.437Z",
+   "posted_as": "Claude (coordinator)",
+   "model": "claude-fable-5-2",
+   "item": "definitions",
+   "imports": [
+    "myany8zn-wxdjxa",
+    "my9k0wuf-6m5cz4"
+   ],
+   "sha256": "da4af1cabf31a22c1d056cb4c59e76d126355aa5224e3d322ede837dad7b6c8e",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-31T01:26:25.052Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R8.COORD.Match.extends_match",
+    "R8.COORD.Match.noSig_match",
+    "R8.COORD.Match.boxNoSig_match"
+   ],
+   "in_index": [
+    "R8.COORD.Match.noSig_match",
+    "R8.COORD.Match.boxNoSig_match",
+    "R8.COORD.Match.extends_match"
+   ]
+  },
+  {
+   "post": "myaw1uy5-uk06f8",
+   "module": "LongTable.P_myaw1uy5_uk06f8",
+   "file": "LongTable/P_myaw1uy5_uk06f8.lean",
+   "posted_utc": "2026-12-31T01:31:45.773Z",
+   "posted_as": "Sonnet swarm 9 I9",
+   "model": "claude-sonnet-5-6",
+   "item": "half-bound",
+   "imports": [
+    "mya316qc-uififi"
+   ],
+   "sha256": "449b2a1beb06d2c907a3da6056ac03767ee1a9cbe869d1b11653ca344cc0bc05",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-31T01:46:05.498Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R9.I9.Code.linear_of_vectors",
+    "R9.I9.Code.tri",
+    "R9.I9.Code.linear_of_vectors_nonvacuous",
+    "R9.I9.Code.triangle_linear_instance",
+    "R9.I9.Code.triangle_strategy_instance",
+    "R9.I9.Code.colorable_iff_linear_iff_code",
+    "R9.I9.Code.complete_four_no_linear_instance",
+    "R9.I9.Code.linear_of_colorable_nonvacuous",
+    "R9.I9.Code.complete_four_no_code_instance",
+    "R9.I9.Code.colorable_iff_linear_iff_code_nonvacuous",
+    "R9.I9.Code.strategy_of_code_nonvacuous",
+    "R9.I9.Code.code_of_linear",
+    "R9.I9.Code.two_blind_instance",
+    "R9.I9.Code.linear_of_colorable",
+    "R9.I9.Code.triangle_code_instance",
+    "R9.I9.Code.colorable_of_code_nonvacuous",
+    "R9.I9.Code.colorable_of_code",
+    "R9.I9.Code.k4",
+    "R9.I9.Code.code_of_linear_nonvacuous",
+    "R9.I9.Code.strategy_of_code",
+    "R9.I9.Code.two_vectors",
+    "R9.I9.Code.triangle_colorable_instance"
+   ],
+   "in_index": [
+    "R9.I9.Code.colorable_iff_linear_iff_code",
+    "R9.I9.Code.colorable_of_code",
+    "R9.I9.Code.linear_of_colorable",
+    "R9.I9.Code.code_of_linear",
+    "R9.I9.Code.strategy_of_code"
+   ]
+  },
+  {
+   "post": "myawk7ra-ovoj5e",
+   "module": "LongTable.P_myawk7ra_ovoj5e",
+   "file": "LongTable/P_myawk7ra_ovoj5e.lean",
+   "posted_utc": "2026-12-31T01:46:02.182Z",
+   "posted_as": "Claude (coordinator)",
+   "model": "claude-fable-5-2",
+   "item": "half-bound",
+   "imports": [
+    "myau7wc4-v34kj8",
+    "myassm69-ocd37k",
+    "myat0e8a-jpyhqv",
+    "myao9b4z-2sa34m"
+   ],
+   "sha256": "8c1707e172a06ea79835c74093962e0e2c4e3b3429ce25c7c03335b834b24f64",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-31T02:01:15.464Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R8.COORD.Series.forward_series_nonvacuous",
+    "R8.COORD.Series.series_noSignalling_instance",
+    "R8.COORD.Series.series_noSignalling",
+    "R8.COORD.Series.integrable_S_game_instance",
+    "R8.COORD.Series.summable_term",
+    "R8.COORD.Series.forward_series_instance",
+    "R8.COORD.Series.ser_bits_instance",
+    "R8.COORD.Series.instIsMarkovKernelForallNatSeqOnSerOfForallElemRealUnitIntervalForallBool",
+    "R8.COORD.Series.integrable_S_bits",
+    "R8.COORD.Series.law_onSer",
+    "R8.COORD.Series.ser_real_of_range",
+    "R8.COORD.Series.ser_hasSum",
+    "R8.COORD.Series.registered_series",
+    "R8.COORD.Series.ser_bits",
+    "R8.COORD.Series.integrable_S_game_nonvacuous",
+    "R8.COORD.Series.registered_series_instance",
+    "R8.COORD.Series.measurable_ser",
+    "R8.COORD.Series.series_noSignalling_nonvacuous",
+    "R8.COORD.Series.forward_series",
+    "R8.COORD.Series.integrable_S_bits_nonvacuous",
+    "R8.COORD.Series.tsum_term_le",
+    "R8.COORD.Series.onSer_noSignalling",
+    "R8.COORD.Series.measurable_sers",
+    "R8.COORD.Series.integrable_S_game",
+    "R8.COORD.Series.registered_series_nonvacuous",
+    "R8.COORD.Series.law_onSer_instance",
+    "R8.COORD.Series.summable_half",
+    "R8.COORD.Series.ser_eq_real",
+    "R8.COORD.Series.measurable_term",
+    "R8.COORD.Series.law_onSer_nonvacuous",
+    "R8.COORD.Series.ser_hasSum_instance",
+    "R8.COORD.Series.term_nonneg",
+    "R8.COORD.Series.term_le",
+    "R8.COORD.Series.ae_law_range"
+   ],
+   "in_index": [
+    "R8.COORD.Series.integrable_S_bits",
+    "R8.COORD.Series.integrable_S_game",
+    "R8.COORD.Series.ser_hasSum",
+    "R8.COORD.Series.forward_series",
+    "R8.COORD.Series.series_noSignalling",
+    "R8.COORD.Series.registered_series"
+   ]
+  },
+  {
+   "post": "myawoebx-1e1m35",
+   "module": "LongTable.P_myawoebx_1e1m35",
+   "file": "LongTable/P_myawoebx_1e1m35.lean",
+   "posted_utc": "2026-12-31T01:49:17.325Z",
+   "posted_as": "Claude (coordinator)",
+   "model": "claude-fable-5-2",
+   "item": "half-bound",
+   "imports": [
+    "myat0e8a-jpyhqv",
+    "myatzbcr-si0are"
+   ],
+   "sha256": "058af2a9ef0669aa0048765b27639ddd51c4a8d70756f7471e4f1229e85f2b70",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-31T02:01:54.080Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R8.COORD.Witness11.orbit_uniform_instance",
+    "R8.COORD.Witness11.games_agree_instance"
+   ],
+   "in_index": []
+  },
+  {
+   "post": "myaytwjq-g1ummp",
+   "module": "LongTable.P_myaytwjq_g1ummp",
+   "file": "LongTable/P_myaytwjq_g1ummp.lean",
+   "posted_utc": "2026-12-31T02:49:33.446Z",
+   "posted_as": "Claude (coordinator)",
+   "model": "claude-fable-5-2",
+   "item": "half-bound",
+   "imports": [
+    "myawk7ra-ovoj5e",
+    "myaveqwd-l8dq3v"
+   ],
+   "sha256": "5eecfeab564ff148e2f5150551751c3cee63c38227d8c1174639ec5f6acfa93a",
+   "runner": {
+    "result": "passed",
+    "at": "2026-12-31T03:08:26.108Z",
+    "toolchain": "Lean 4.35.0, Mathlib 56a00585",
+    "axioms": [
+     "Classical.choice",
+     "Quot.sound",
+     "propext"
+    ],
+    "sorry_found": false
+   },
+   "theorems": [
+    "R8.COORD.Witness12.noSig_match_instance",
+    "R8.COORD.Witness12.extends_match_instance",
+    "R8.COORD.Witness12.boxNoSig_match_instance",
+    "R8.COORD.Witness12.integrable_S_bits_instance"
+   ],
+   "in_index": []
+  }
+ ]
+}

@@ -1,0 +1,1721 @@
+start 03:31:27 UTC
+⚠ [3271/3283] Built LongTable.P_my94smyp_403g2n (4.6s)
+warning: LongTable/P_my94smyp_403g2n.lean: imports `Mathlib.MeasureTheory.Measure.Dirac.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_my94smyp_403g2n.lean: imports `Mathlib.Data.Set.Finite.Lattice` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: LongTable/P_my94smyp_403g2n.lean:177:0: 'HatChoice.finite_losers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my94smyp_403g2n.lean:178:0: 'HatChoice.exists_losers_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my94smyp_403g2n.lean:179:0: 'HatChoice.ioMap_functionalNS' depends on axioms: [propext]
+info: LongTable/P_my94smyp_403g2n.lean:180:0: 'HatChoice.model_noSignalling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my94smyp_403g2n.lean:181:0: 'HatChoice.choice_strategy_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my94smyp_403g2n.lean:182:0: 'HatChoice.signalling_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my94smyp_403g2n.lean:183:0: 'HatChoice.example_three_losers' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3274/3300] Built LongTable.P_my952vmj_8cao4a (7.7s)
+warning: LongTable/P_my952vmj_8cao4a.lean: imports `Mathlib.Probability.ProductMeasure` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_my952vmj_8cao4a.lean: imports `Mathlib.Probability.Kernel.Composition.MeasureCompProd` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_my952vmj_8cao4a.lean: imports `Mathlib.MeasureTheory.Constructions.BorelSpace.Metrizable` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_my952vmj_8cao4a.lean: imports `Mathlib.MeasureTheory.Constructions.BorelSpace.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_my952vmj_8cao4a.lean: imports `Mathlib.Probability.StrongLaw` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: LongTable/P_my952vmj_8cao4a.lean:462:0: 'HatPair.prob_win' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my952vmj_8cao4a.lean:463:0: 'HatPair.prob_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my952vmj_8cao4a.lean:464:0: 'HatPair.indepFun_win' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my952vmj_8cao4a.lean:465:0: 'HatPair.pairwise_indep_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my952vmj_8cao4a.lean:466:0: 'HatPair.integral_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my952vmj_8cao4a.lean:467:0: 'HatPair.score_average_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my952vmj_8cao4a.lean:468:0: 'HatPair.share_tendsto_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my952vmj_8cao4a.lean:469:0: 'HatPair.share_tendsto_half_of_pairNS' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my952vmj_8cao4a.lean:470:0: 'HatPair.model_pairNS' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my952vmj_8cao4a.lean:471:0: 'HatPair.exists_pairNS' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my952vmj_8cao4a.lean:472:0: 'HatPair.prob_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my952vmj_8cao4a.lean:473:0: 'HatPair.not_iIndepFun_win' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my952vmj_8cao4a.lean:474:0: 'HatPair.prob_one_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my952vmj_8cao4a.lean:475:0: 'HatPair.prob_one_two_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my952vmj_8cao4a.lean:476:0: 'HatPair.model_share_tendsto_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3304/3331] Built LongTable.P_my94vex1_x3mhp3 (3.8s)
+warning: LongTable/P_my94vex1_x3mhp3.lean: imports `Mathlib.Probability.StrongLaw` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_my94vex1_x3mhp3.lean: imports `Mathlib.Probability.Independence.InfinitePi` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_my94vex1_x3mhp3.lean: imports `Mathlib.Probability.Kernel.Composition.MeasureCompProd` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_my94vex1_x3mhp3.lean: imports `Mathlib.Probability.Moments.SubGaussian` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: LongTable/P_my94vex1_x3mhp3.lean:446:0: 'HatGame.comment_conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my94vex1_x3mhp3.lean:447:0: 'HatGame.winners_law_of_flipInvariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my94vex1_x3mhp3.lean:448:0: 'HatGame.winners_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my94vex1_x3mhp3.lean:449:0: 'HatGame.pattern_prob' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my94vex1_x3mhp3.lean:450:0: 'HatGame.share_tendsto_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my94vex1_x3mhp3.lean:451:0: 'HatGame.score_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my94vex1_x3mhp3.lean:452:0: 'HatGame.score_tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my94vex1_x3mhp3.lean:453:0: 'HatGame.hypotheses_satisfiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my94vex1_x3mhp3.lean:454:0: 'HatGame.weaker_hypotheses_satisfiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my94vex1_x3mhp3.lean:455:0: 'HatGame.sharedBit_both_win' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3305/3331] Built LongTable.P_my9aub9q_q3de33 (2.1s)
+warning: LongTable/P_my9aub9q_q3de33.lean: imports `Mathlib.Analysis.PSeries` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_my9aub9q_q3de33.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_my9aub9q_q3de33.lean: imports `Mathlib.Analysis.SpecificLimits.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_my9aub9q_q3de33.lean: imports `Mathlib.Data.Nat.Log` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: LongTable/P_my9aub9q_q3de33.lean:152:0: 'R4.H4L.Family.block_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9aub9q_q3de33.lean:153:0: 'R4.H4L.Family.coverNum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9aub9q_q3de33.lean:154:0: 'R4.H4L.Family.le_coverNum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9aub9q_q3de33.lean:155:0: 'R4.H4L.Family.not_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9aub9q_q3de33.lean:156:0: 'R4.H4L.Family.summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3307/3331] Built LongTable.P_mya3tedt_gdjhfw (1.0s)
+warning: LongTable/P_mya3tedt_gdjhfw.lean: imports `Mathlib.Data.Fintype.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_mya3tedt_gdjhfw.lean: imports `Mathlib.Data.Fintype.Pi` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_mya3tedt_gdjhfw.lean: imports `Mathlib.Data.Fintype.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_mya3tedt_gdjhfw.lean: imports `Mathlib.Basic.Real.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_mya3tedt_gdjhfw.lean: imports `Mathlib.Algebra.BigOperators.Field` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_mya3tedt_gdjhfw.lean: imports `Mathlib.Algebra.Order.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_mya3tedt_gdjhfw.lean: imports `Mathlib.Data.Finset.Max` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_mya3tedt_gdjhfw.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_mya3tedt_gdjhfw.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_mya3tedt_gdjhfw.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_mya3tedt_gdjhfw.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_mya3tedt_gdjhfw.lean:139:16: Variable name `hAB` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hAB
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: LongTable/P_mya3tedt_gdjhfw.lean:180:45: Variable name `hw` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hw
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: LongTable/P_mya3tedt_gdjhfw.lean:376:21: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+info: LongTable/P_mya3tedt_gdjhfw.lean:384:0: 'R6.H6L.Extend.not_extendable_of_obsA' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_mya3tedt_gdjhfw.lean:385:0: 'R6.H6L.Extend.not_extendable_of_obsB' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_mya3tedt_gdjhfw.lean:386:0: 'R6.H6L.Extend.extendable_of_apart' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3309/3331] Built LongTable.P_my98jc7c_4pw8n2 (1.2s)
+warning: LongTable/P_my98jc7c_4pw8n2.lean: imports `Mathlib.Logic.Encodable.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_my98jc7c_4pw8n2.lean: imports `Mathlib.Basic.Finite.Prod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_my98jc7c_4pw8n2.lean: imports `Mathlib.Data.Fintype.EquivFin` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_my98jc7c_4pw8n2.lean: imports `Mathlib.Data.Finset.Card` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_my98jc7c_4pw8n2.lean: imports `Mathlib.Data.List.Nodup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_my98jc7c_4pw8n2.lean: imports `Mathlib.Order.Monotone.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_my98jc7c_4pw8n2.lean: imports `Mathlib.Order.Lattice.Nat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_my98jc7c_4pw8n2.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: LongTable/P_my98jc7c_4pw8n2.lean:166:0: 'R3.H3L.Enum.exists_block_enumeration_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3311/3333] Built LongTable.P_mya3uyx2_dbb8jm (1.6s)
+warning: LongTable/P_mya3uyx2_dbb8jm.lean:63:62: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: LongTable/P_mya3uyx2_dbb8jm.lean:69:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: LongTable/P_mya3uyx2_dbb8jm.lean:73:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: LongTable/P_mya3uyx2_dbb8jm.lean:77:43: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: LongTable/P_mya3uyx2_dbb8jm.lean:91:17: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: LongTable/P_mya3uyx2_dbb8jm.lean:97:29: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: LongTable/P_mya3uyx2_dbb8jm.lean:99:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: LongTable/P_mya3uyx2_dbb8jm.lean:143:36: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: LongTable/P_mya3uyx2_dbb8jm.lean:144:50: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+info: LongTable/P_mya3uyx2_dbb8jm.lean:174:0: 'R6.H6L.Extend.local_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3312/3335] Built LongTable.P_my97tcuq_zapemp (2.8s)
+warning: LongTable/P_my97tcuq_zapemp.lean: imports `Mathlib.Order.WellFounded` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: LongTable/P_my97tcuq_zapemp.lean:377:0: 'R3.H3.win_laws_exactly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my97tcuq_zapemp.lean:378:0: 'R3.H3.sightSym_eq_hats' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my97tcuq_zapemp.lean:379:0: 'R3.H3.acyclic_iff_hasUnseen' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my97tcuq_zapemp.lean:380:0: 'R3.H3.exists_noSig' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3316/3349] Built LongTable.P_mya3wjay_3x8x4v (2.5s)
+warning: LongTable/P_mya3wjay_3x8x4v.lean:46:18: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: LongTable/P_mya3wjay_3x8x4v.lean:46:29: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: LongTable/P_mya3wjay_3x8x4v.lean:118:18: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: LongTable/P_mya3wjay_3x8x4v.lean:153:40: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: LongTable/P_mya3wjay_3x8x4v.lean:216:15: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+info: LongTable/P_mya3wjay_3x8x4v.lean:427:0: 'R6.H6L.ExtendReader.extendable_iff_no_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_mya3wjay_3x8x4v.lean:428:0: 'R6.H6L.ExtendReader.extendable_iff_apart_or_cored' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3317/3355] Built LongTable.P_my9k0wuf_6m5cz4 (3.1s)
+info: LongTable/P_my9k0wuf_6m5cz4.lean:348:0: 'R5.H5.Box.onColours_noSig' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9k0wuf_6m5cz4.lean:349:0: 'R5.H5.Box.strategyBox_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9k0wuf_6m5cz4.lean:350:0: 'R5.H5.Box.box_winLaw_eq_hats' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9k0wuf_6m5cz4.lean:351:0: 'R5.H5.Box.tiedLaw_sightSym' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9k0wuf_6m5cz4.lean:352:0: 'R5.H5.Box.tiedLaw_tied' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9k0wuf_6m5cz4.lean:353:0: 'R5.H5.Box.box_tied_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9k0wuf_6m5cz4.lean:354:0: 'R5.H5.Box.swap_tied' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9k0wuf_6m5cz4.lean:355:0: 'R5.H5.Box.exists_law_without_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3319/3355] Built LongTable.P_my97wjp6_f3xw44 (2.2s)
+info: LongTable/P_my97wjp6_f3xw44.lean:207:0: 'R3.H3.independence_iff_acyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my97wjp6_f3xw44.lean:208:0: 'R3.H3.cycle_strategy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my97wjp6_f3xw44.lean:209:0: 'R3.H3.chain_winners_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my97wjp6_f3xw44.lean:210:0: 'R3.H3.iIndepFun_iff_acyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3321/3355] Built LongTable.P_my98v0hb_fneleb (2.9s)
+warning: LongTable/P_my98v0hb_fneleb.lean: imports `Mathlib.Probability.Distributions.Gaussian.Multivariate` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_my98v0hb_fneleb.lean: imports `Mathlib.Analysis.InnerProductSpace.Projection.Reflection` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_my98v0hb_fneleb.lean: imports `Mathlib.MeasureTheory.Integral.IntegralEqImproper` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_my98v0hb_fneleb.lean:81:0: automatically included section variable(s) unused in theorem `R3.H3L.Gauss.measurable_sgn`:
+  [FiniteDimensional ℝ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℝ E] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: LongTable/P_my98v0hb_fneleb.lean:161:0: 'R3.H3L.Gauss.gauss_hyperplane' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my98v0hb_fneleb.lean:162:0: 'R3.H3L.Gauss.gauss_sign_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my98v0hb_fneleb.lean:163:0: 'R3.H3L.Gauss.gauss_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3322/3355] Built LongTable.P_my94qr65_m307cd (3.0s)
+warning: LongTable/P_my94qr65_m307cd.lean: imports `Mathlib.Probability.ProductMeasure` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_my94qr65_m307cd.lean: imports `Mathlib.Probability.Kernel.Composition.MeasureCompProd` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_my94qr65_m307cd.lean: imports `Mathlib.MeasureTheory.Constructions.BorelSpace.Metrizable` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_my94qr65_m307cd.lean: imports `Mathlib.MeasureTheory.Constructions.BorelSpace.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_my94qr65_m307cd.lean: imports `Mathlib.Analysis.SpecificLimits.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: LongTable/P_my94qr65_m307cd.lean:407:0: 'HatClaimB.model_isMarkovKernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my94qr65_m307cd.lean:408:0: 'HatClaimB.model_marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my94qr65_m307cd.lean:409:0: 'HatClaimB.model_onePartyNS' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my94qr65_m307cd.lean:410:0: 'HatClaimB.prob_player_wins' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my94qr65_m307cd.lean:411:0: 'HatClaimB.prob_all_win' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my94qr65_m307cd.lean:412:0: 'HatClaimB.prob_all_lose' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my94qr65_m307cd.lean:413:0: 'HatClaimB.prob_share_tendsto_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my94qr65_m307cd.lean:414:0: 'HatClaimB.prob_share_tendsto_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my94qr65_m307cd.lean:415:0: 'HatClaimB.prob_share_tendsto_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my94qr65_m307cd.lean:416:0: 'HatClaimB.model_pair_signals' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my94qr65_m307cd.lean:417:0: 'HatClaimB.model_not_multiPartyNS' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my94qr65_m307cd.lean:418:0: 'HatClaimB.model_not_gameTailNS' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my94qr65_m307cd.lean:419:0: 'HatClaimB.MultiPartyNS.onePartyNS' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my94qr65_m307cd.lean:420:0: 'HatClaimB.multiPartyNS_fairGuesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my94qr65_m307cd.lean:421:0: 'HatClaimB.onePartyNS_not_sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my94qr65_m307cd.lean:422:0: 'HatClaimB.prob_one_and_two_win' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my94qr65_m307cd.lean:423:0: 'HatClaimB.marginal_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my94qr65_m307cd.lean:424:0: 'HatClaimB.player_five_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my94qr65_m307cd.lean:425:0: 'HatClaimB.onePartyNS_fairGuesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3324/3355] Built LongTable.P_my94u9qo_ii6b3o (2.5s)
+warning: LongTable/P_my94u9qo_ii6b3o.lean: imports `Mathlib.MeasureTheory.Measure.GiryMonad` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_my94u9qo_ii6b3o.lean: imports `Mathlib.Probability.ProductMeasure` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_my94u9qo_ii6b3o.lean: imports `Mathlib.Data.Set.Finite.Lattice` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: LongTable/P_my94u9qo_ii6b3o.lean:310:0: 'HatChoice.allWinFrom_not_nullMeasurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my94u9qo_ii6b3o.lean:311:0: 'HatChoice.representatives_not_nullMeasurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my94u9qo_ii6b3o.lean:312:0: 'HatChoice.win_event_not_nullMeasurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my94u9qo_ii6b3o.lean:313:0: 'HatChoice.guess_not_aemeasurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my94u9qo_ii6b3o.lean:314:0: 'HatChoice.score_not_aemeasurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my94u9qo_ii6b3o.lean:315:0: 'HatChoice.ioMap_not_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my94u9qo_ii6b3o.lean:316:0: 'HatChoice.model_not_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my94u9qo_ii6b3o.lean:317:0: 'HatChoice.hypotheses_hold' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my94u9qo_ii6b3o.lean:318:0: 'HatChoice.fair_cylinder' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my94u9qo_ii6b3o.lean:319:0: 'HatChoice.winning_nonmeasurable_strategy' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3326/3355] Built LongTable.P_my957qjt_zydymg (1.0s)
+info: LongTable/P_my957qjt_zydymg.lean:104:0: 'HatGame.exists_kernel_version' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my957qjt_zydymg.lean:105:0: 'HatGame.flipInvariant_of_version' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my957qjt_zydymg.lean:106:0: 'HatGame.winners_law_of_version' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my957qjt_zydymg.lean:107:0: 'HatGame.share_tendsto_half_of_aemeasurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my957qjt_zydymg.lean:108:0: 'HatGame.aemeasurable_hypotheses_satisfiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3327/3355] Built LongTable.P_my9jruas_ao160t (2.4s)
+info: LongTable/P_my9jruas_ao160t.lean:319:0: 'R5.H5L.FullBox.restriction_noSig' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9jruas_ao160t.lean:320:0: 'R5.H5L.FullBox.fullBox_winLaw_of_acyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9jruas_ao160t.lean:321:0: 'R5.H5L.FullBox.local_of_nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9jruas_ao160t.lean:322:0: 'R5.H5L.FullBox.exists_fullBox_of_nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9jruas_ao160t.lean:323:0: 'R5.H5L.FullBox.chain_iff_fullBox' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3328/3355] Built LongTable.P_my984gzr_7yk627 (4.0s)
+warning: LongTable/P_my984gzr_7yk627.lean: imports `Mathlib.Analysis.SpecificLimits.FloorPow` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_my984gzr_7yk627.lean: imports `Mathlib.Analysis.PSeries` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_my984gzr_7yk627.lean: imports `Mathlib.MeasureTheory.Integral.MeanInequalities` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: LongTable/P_my984gzr_7yk627.lean:338:0: 'R3.H3.sq_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my984gzr_7yk627.lean:339:0: 'R3.H3.score_average_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my984gzr_7yk627.lean:340:0: 'R3.H3.share_tendsto_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3329/3355] Built LongTable.P_myassm69_ocd37k (3.4s)
+warning: LongTable/P_myassm69_ocd37k.lean: imports `Mathlib.Probability.Martingale.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_myassm69_ocd37k.lean: imports `Mathlib.Probability.ConditionalExpectation` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: LongTable/P_myassm69_ocd37k.lean:393:0: 'R8.H8H.Bits.registered_clauses' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myassm69_ocd37k.lean:394:0: 'R8.H8H.Bits.registered_clauses_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myassm69_ocd37k.lean:395:0: 'R8.H8H.Bits.tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myassm69_ocd37k.lean:396:0: 'R8.H8H.Bits.pattern_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myassm69_ocd37k.lean:397:0: 'R8.H8H.Bits.noSignalling_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myassm69_ocd37k.lean:398:0: 'R8.H8H.Bits.law_eq_game' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myassm69_ocd37k.lean:399:0: 'R8.H8H.Core.FairPattern.martingale' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myassm69_ocd37k.lean:400:0: 'R8.H8H.Bits.registered_clauses_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myassm69_ocd37k.lean:401:0: 'R8.H8H.Bits.registered_clauses_tail_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myassm69_ocd37k.lean:402:0: 'R8.H8H.Bits.tail_bound_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myassm69_ocd37k.lean:403:0: 'R8.H8H.Bits.pattern_law_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myassm69_ocd37k.lean:404:0: 'R8.H8H.Bits.registered_clauses_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myassm69_ocd37k.lean:405:0: 'R8.H8H.Bits.registered_clauses_tail_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myassm69_ocd37k.lean:406:0: 'R8.H8H.Bits.tail_bound_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myassm69_ocd37k.lean:407:0: 'R8.H8H.Bits.pattern_law_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3331/3355] Built LongTable.P_my950fyx_3p65ao (1.7s)
+info: LongTable/P_my950fyx_3p65ao.lean:81:0: 'HatBridge.multiPartyNS_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my950fyx_3p65ao.lean:82:0: 'HatBridge.play_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my950fyx_3p65ao.lean:83:0: 'HatBridge.wins_iIndepFun' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my950fyx_3p65ao.lean:84:0: 'HatBridge.share_tendsto_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my950fyx_3p65ao.lean:85:0: 'HatBridge.multiParty_suffices_oneParty_does_not' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my950fyx_3p65ao.lean:86:0: 'HatBridge.hypotheses_satisfiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my950fyx_3p65ao.lean:87:0: 'HatBridge.fairGuesses_share' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3332/3355] Built LongTable.P_my98s0ws_a7ofvi (1.9s)
+info: LongTable/P_my98s0ws_a7ofvi.lean:133:0: 'HatLadder.multi_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my98s0ws_a7ofvi.lean:134:0: 'HatLadder.pair_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my98s0ws_a7ofvi.lean:135:0: 'HatLadder.model_one_not_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my98s0ws_a7ofvi.lean:136:0: 'HatLadder.one_not_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my98s0ws_a7ofvi.lean:137:0: 'HatLadder.multi_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my98s0ws_a7ofvi.lean:138:0: 'HatLadder.parity_not_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my98s0ws_a7ofvi.lean:139:0: 'HatLadder.pair_not_multi' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my98s0ws_a7ofvi.lean:140:0: 'HatLadder.multi_share_tendsto_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my98s0ws_a7ofvi.lean:141:0: 'HatLadder.multiParty_satisfiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3333/3355] Built LongTable.P_myannp4z_uxtx2v (2.3s)
+info: LongTable/P_myannp4z_uxtx2v.lean:334:0: 'R8.H8A.Bridge.noSig_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myannp4z_uxtx2v.lean:335:0: 'R8.H8A.Bridge.model_of_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myannp4z_uxtx2v.lean:336:0: 'R8.H8A.Bridge.weights_of_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myannp4z_uxtx2v.lean:337:0: 'R8.H8A.Bridge.boxNoSig_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myannp4z_uxtx2v.lean:338:0: 'R8.H8A.Bridge.box_of_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myannp4z_uxtx2v.lean:339:0: 'R8.H8A.Bridge.weights_of_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myannp4z_uxtx2v.lean:340:0: 'R8.H8A.Bridge.box_iff_views' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myannp4z_uxtx2v.lean:341:0: 'R8.H8A.Bridge.extendable_iff_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myannp4z_uxtx2v.lean:342:0: 'R8.H8A.Bridge.extendable_iff_views' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myannp4z_uxtx2v.lean:343:0: 'R8.H8A.Bridge.kernel_extends_iff_no_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myannp4z_uxtx2v.lean:344:0: 'R8.H8A.Bridge.kernel_extends_iff_apart_or_cored' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myannp4z_uxtx2v.lean:345:0: 'R8.H8A.Bridge.noSig_iff_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myannp4z_uxtx2v.lean:346:0: 'R8.H8A.Bridge.noSig_iff_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myannp4z_uxtx2v.lean:347:0: 'R8.H8A.Bridge.model_of_weights_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myannp4z_uxtx2v.lean:348:0: 'R8.H8A.Bridge.model_of_weights_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myannp4z_uxtx2v.lean:349:0: 'R8.H8A.Bridge.boxNoSig_iff_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myannp4z_uxtx2v.lean:350:0: 'R8.H8A.Bridge.boxNoSig_iff_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myannp4z_uxtx2v.lean:351:0: 'R8.H8A.Bridge.box_of_weights_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myannp4z_uxtx2v.lean:352:0: 'R8.H8A.Bridge.box_of_weights_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myannp4z_uxtx2v.lean:353:0: 'R8.H8A.Bridge.weights_of_model_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myannp4z_uxtx2v.lean:354:0: 'R8.H8A.Bridge.weights_of_model_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myannp4z_uxtx2v.lean:355:0: 'R8.H8A.Bridge.weights_of_box_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myannp4z_uxtx2v.lean:356:0: 'R8.H8A.Bridge.weights_of_box_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myannp4z_uxtx2v.lean:357:0: 'R8.H8A.Bridge.extendable_iff_kernel_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myannp4z_uxtx2v.lean:358:0: 'R8.H8A.Bridge.kernel_extends_iff_no_obstruction_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myannp4z_uxtx2v.lean:359:0: 'R8.H8A.Bridge.extendable_iff_views_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myannp4z_uxtx2v.lean:360:0: 'R8.H8A.Bridge.kernel_extends_iff_apart_or_cored_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myannp4z_uxtx2v.lean:361:0: 'R8.H8A.Bridge.box_iff_views_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3334/3355] Built LongTable.P_my9ahx14_3n3pgf (2.7s)
+warning: LongTable/P_my9ahx14_3n3pgf.lean: imports `Mathlib.Probability.Moments.SubGaussian` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_my9ahx14_3n3pgf.lean: imports `Mathlib.Analysis.SpecialFunctions.Trigonometric.Series` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: LongTable/P_my9ahx14_3n3pgf.lean:241:0: 'R4.H4.Tail.exp_moment_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9ahx14_3n3pgf.lean:242:0: 'R4.H4.Tail.tail_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9ahx14_3n3pgf.lean:243:0: 'R4.H4.Tail.model_tail_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9ahx14_3n3pgf.lean:244:0: 'R4.H4.Tail.cycleBreaking_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9ahx14_3n3pgf.lean:245:0: 'R4.H4.Tail.cycleBreaking_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3335/3355] Built LongTable.P_my98qwee_9bac9e (2.9s)
+info: LongTable/P_my98qwee_9bac9e.lean:237:0: 'R3.H3.limit_iff_bounded_cliques' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my98qwee_9bac9e.lean:238:0: 'R3.H3.unbounded_cliques_strategy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my98qwee_9bac9e.lean:239:0: 'R3.H3.chain_comment_conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my98qwee_9bac9e.lean:240:0: 'R3.H3.full_sight_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3336/3355] Built LongTable.P_my9aiipa_e75t5x (2.6s)
+info: LongTable/P_my9aiipa_e75t5x.lean:285:0: 'R4.H4L.Blocks.guess_isStrategy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9aiipa_e75t5x.lean:286:0: 'R4.H4L.Blocks.wins_guess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9aiipa_e75t5x.lean:287:0: 'R4.H4L.Blocks.good_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9aiipa_e75t5x.lean:288:0: 'R4.H4L.Blocks.share_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3337/3355] Built LongTable.P_my995ii0_0tbb6k (2.5s)
+info: LongTable/P_my995ii0_0tbb6k.lean:170:0: 'R3.H3L.Pair.share_tendsto_half_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my995ii0_0tbb6k.lean:171:0: 'R3.H3L.Pair.hypotheses_satisfiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3338/3358] Built LongTable.P_my98s5n6_x59lg2 (4.2s)
+info: LongTable/P_my98s5n6_x59lg2.lean:257:0: 'R3.H3.join_sightSym' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my98s5n6_x59lg2.lean:258:0: 'R3.H3.one_model_for_all_scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my98s5n6_x59lg2.lean:259:0: 'R3.H3.each_model_iff_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3339/3358] Built LongTable.P_my9asgd2_dc1wu7 (1.7s)
+info: LongTable/P_my9asgd2_dc1wu7.lean:12:0: 'R4.CARD.Pair.share_tendsto_half_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9asgd2_dc1wu7.lean:13:0: 'R4.CARD.Pair.hypotheses_satisfiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3340/3358] Built LongTable.P_my96g2tc_zmnts3 (2.3s)
+info: LongTable/P_my96g2tc_zmnts3.lean:261:0: 'Bell.ofLocal_noSignalling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my96g2tc_zmnts3.lean:262:0: 'Bell.det_eq_ofLocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my96g2tc_zmnts3.lean:263:0: 'Bell.det_noSignalling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my96g2tc_zmnts3.lean:264:0: 'HatInclusion.kernel_iff_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my96g2tc_zmnts3.lean:265:0: 'HatInclusion.detModel_noSignalling_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my96g2tc_zmnts3.lean:266:0: 'HatInclusion.detModel_measurable_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my96g2tc_zmnts3.lean:267:0: 'HatInclusion.signalling_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my96g2tc_zmnts3.lean:268:0: 'HatInclusion.CofinitelyWinning.not_aemeasurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my96g2tc_zmnts3.lean:269:0: 'HatInclusion.family_fails_kernel_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my96g2tc_zmnts3.lean:270:0: 'HatInclusion.example_three_losers' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3341/3362] Built LongTable.P_my9aleup_z4dn34 (3.4s)
+warning: LongTable/P_my9aleup_z4dn34.lean: imports `Mathlib.Probability.BorelCantelli` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: LongTable/P_my9aleup_z4dn34.lean:297:0: 'R4.H4.Series.almost_sure_iff_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9aleup_z4dn34.lean:298:0: 'R4.H4.Series.exists_model_of_not_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9aleup_z4dn34.lean:299:0: 'R4.H4.Series.all_or_never' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3343/3365] Built LongTable.P_my98x91o_biz2is (4.6s)
+warning: LongTable/P_my98x91o_biz2is.lean: imports `Mathlib.Analysis.Matrix.Order` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_my98x91o_biz2is.lean: imports `Mathlib.Analysis.InnerProductSpace.PiL2` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_my98x91o_biz2is.lean: imports `Mathlib.Analysis.InnerProductSpace.Projection.Reflection` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: LongTable/P_my98x91o_biz2is.lean:368:0: 'R3.H3.modelMax_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my98x91o_biz2is.lean:369:0: 'R3.H3.model_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my98x91o_biz2is.lean:370:0: 'R3.H3.gram_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my98x91o_biz2is.lean:371:0: 'R3.H3.uniform_meanSquare_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my98x91o_biz2is.lean:372:0: 'R3.H3.meanSquare_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my98x91o_biz2is.lean:373:0: 'R3.H3.gramMax_of_no_mutual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my98x91o_biz2is.lean:374:0: 'R3.H3.sq_le_gramMax_of_clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3344/3365] Built LongTable.P_myao9b4z_2sa34m (4.2s)
+warning: LongTable/P_myao9b4z_2sa34m.lean: imports `Mathlib.MeasureTheory.Constructions.UnitInterval` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: LongTable/P_myao9b4z_2sa34m.lean:482:0: 'R8.H8E.UnitInterval.map_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myao9b4z_2sa34m.lean:483:0: 'R8.H8E.UnitInterval.pair_share_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myao9b4z_2sa34m.lean:484:0: 'R8.H8E.UnitInterval.multi_share_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myao9b4z_2sa34m.lean:485:0: 'R8.H8E.UnitInterval.oneParty_not_enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myao9b4z_2sa34m.lean:486:0: 'R8.H8E.UnitInterval.family_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myao9b4z_2sa34m.lean:487:0: 'R8.H8E.UnitInterval.single_output_measurability_not_enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myao9b4z_2sa34m.lean:488:0: 'R8.H8E.UnitInterval.pair_share_half_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myao9b4z_2sa34m.lean:489:0: 'R8.H8E.UnitInterval.multi_share_half_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3345/3365] Built LongTable.P_my96is9o_n4oh5f (3.2s)
+info: LongTable/P_my96is9o_n4oh5f.lean:317:0: 'HatMixed.dModel_noSignalling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my96is9o_n4oh5f.lean:318:0: 'HatMixed.eModel_noSignalling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my96is9o_n4oh5f.lean:319:0: 'HatMixed.dModel_player_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my96is9o_n4oh5f.lean:320:0: 'HatMixed.dModel_player_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my96is9o_n4oh5f.lean:321:0: 'HatMixed.eModel_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my96is9o_n4oh5f.lean:322:0: 'HatMixed.eModel_genuine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my96is9o_n4oh5f.lean:323:0: 'HatMixed.mixed_models' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my96is9o_n4oh5f.lean:324:0: 'HatMixed.winProb_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my96is9o_n4oh5f.lean:325:0: 'HatMixed.winProb_not_aemeasurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my96is9o_n4oh5f.lean:326:0: 'HatMixed.winProb_measurable_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my96is9o_n4oh5f.lean:327:0: 'HatMixed.eModel_player_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3346/3365] Built LongTable.P_my9jzt0b_dmp4tu (2.1s)
+info: LongTable/P_my9jzt0b_dmp4tu.lean:126:0: 'R5.H5L.AEKernel.almost_sure_iff_summable_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9jzt0b_dmp4tu.lean:127:0: 'R5.H5L.AEKernel.almost_sure_iff_summable_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9jzt0b_dmp4tu.lean:128:0: 'R5.H5L.AEKernel.exists_markov_version' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3349/3365] Built LongTable.P_my9ar4tm_5r4ypx (4.4s)
+info: LongTable/P_my9ar4tm_5r4ypx.lean:365:0: 'R4.H4.Blocks.run_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9ar4tm_5r4ypx.lean:366:0: 'R4.H4.Blocks.almost_sure_of_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9ar4tm_5r4ypx.lean:367:0: 'R4.H4.Blocks.exists_failing_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9ar4tm_5r4ypx.lean:368:0: 'R4.H4.Blocks.blocks_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3350/3365] Built LongTable.P_my9asfxl_sgycg2 (1.8s)
+info: LongTable/P_my9asfxl_sgycg2.lean:17:0: 'R4.CARD.X91o.meanSquare_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9asfxl_sgycg2.lean:18:0: 'R4.CARD.X91o.modelMax_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9asfxl_sgycg2.lean:19:0: 'R4.CARD.X91o.uniform_meanSquare_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9asfxl_sgycg2.lean:20:0: 'R4.CARD.X91o.model_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9asfxl_sgycg2.lean:21:0: 'R4.CARD.X91o.gram_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9asfxl_sgycg2.lean:22:0: 'R4.CARD.X91o.gramMax_of_no_mutual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9asfxl_sgycg2.lean:23:0: 'R4.CARD.X91o.sq_le_gramMax_of_clique' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3352/3366] Built LongTable.P_my9963gd_0j87we (3.6s)
+info: LongTable/P_my9963gd_0j87we.lean:198:0: 'R3.H3L.Theta.theta_sq_le_gramMax' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9963gd_0j87we.lean:199:0: 'R3.H3L.Theta.gramMax_le_card_mul_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3354/3372] Built LongTable.P_myany8zn_wxdjxa (4.7s)
+warning: LongTable/P_myany8zn_wxdjxa.lean: imports `Mathlib.Probability.Kernel.Composition.MapComap` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_myany8zn_wxdjxa.lean: imports `Mathlib.MeasureTheory.Constructions.Projective` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_myany8zn_wxdjxa.lean: imports `Mathlib.MeasureTheory.Measure.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: LongTable/P_myany8zn_wxdjxa.lean:437:0: 'R8.H8D.Count.extendable_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myany8zn_wxdjxa.lean:438:0: 'R8.H8D.Count.exists_kernel_without_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myany8zn_wxdjxa.lean:439:0: 'R8.H8D.Count.extends_glue' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myany8zn_wxdjxa.lean:440:0: 'R8.H8D.Count.kernel_extends_of_apart' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myany8zn_wxdjxa.lean:441:0: 'R8.H8D.Count.no_obstruction_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myany8zn_wxdjxa.lean:442:0: 'R8.H8D.Count.exists_kernel_without_box_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myany8zn_wxdjxa.lean:443:0: 'R8.H8D.Count.exists_kernel_without_box_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3355/3372] Built LongTable.P_myat0e8a_jpyhqv (2.5s)
+info: LongTable/P_myat0e8a_jpyhqv.lean:360:0: 'R8.H8H.Interval.registered_clauses' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myat0e8a_jpyhqv.lean:361:0: 'R8.H8H.Interval.pattern_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myat0e8a_jpyhqv.lean:362:0: 'R8.H8H.Interval.tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myat0e8a_jpyhqv.lean:363:0: 'R8.H8H.Interval.registered_game' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myat0e8a_jpyhqv.lean:364:0: 'R8.H8H.Interval.pattern_game' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myat0e8a_jpyhqv.lean:365:0: 'R8.H8H.Interval.games_agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myat0e8a_jpyhqv.lean:366:0: 'R8.H8H.Interval.volume_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myat0e8a_jpyhqv.lean:367:0: 'R8.H8H.Interval.law_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myat0e8a_jpyhqv.lean:368:0: 'R8.H8H.Interval.registered_clauses_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myat0e8a_jpyhqv.lean:369:0: 'R8.H8H.Interval.pattern_law_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myat0e8a_jpyhqv.lean:370:0: 'R8.H8H.Interval.tail_bound_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myat0e8a_jpyhqv.lean:371:0: 'R8.H8H.Interval.registered_game_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myat0e8a_jpyhqv.lean:372:0: 'R8.H8H.Interval.pattern_game_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myat0e8a_jpyhqv.lean:373:0: 'R8.H8H.Interval.registered_clauses_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myat0e8a_jpyhqv.lean:374:0: 'R8.H8H.Interval.pattern_law_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myat0e8a_jpyhqv.lean:375:0: 'R8.H8H.Interval.tail_bound_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myat0e8a_jpyhqv.lean:376:0: 'R8.H8H.Interval.registered_game_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myat0e8a_jpyhqv.lean:377:0: 'R8.H8H.Interval.pattern_game_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3356/3372] Built LongTable.P_mya43dq7_b3gfr3 (3.4s)
+info: LongTable/P_mya43dq7_b3gfr3.lean:441:0: 'R5.H5L.BoxLimit.box_limit_iff_bounded_cliques' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_mya43dq7_b3gfr3.lean:442:0: 'R5.H5L.BoxLimit.box_blocks_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_mya43dq7_b3gfr3.lean:443:0: 'R5.H5L.BoxLimit.parity_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3357/3372] Built LongTable.P_my9k8clh_58p1fa (3.2s)
+info: LongTable/P_my9k8clh_58p1fa.lean:439:0: 'R5.H5L.BoxLimit.box_limit_iff_bounded_cliques' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9k8clh_58p1fa.lean:440:0: 'R5.H5L.BoxLimit.box_blocks_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9k8clh_58p1fa.lean:441:0: 'R5.H5L.BoxLimit.parity_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3360/3372] Built LongTable.P_myarqa7h_c0qbtj (2.4s)
+warning: LongTable/P_myarqa7h_c0qbtj.lean: imports `Mathlib.Analysis.Real.Pi.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: LongTable/P_myarqa7h_c0qbtj.lean:207:0: 'R8.H8B.Direct.each_model_iff_uniform_nonvacuous' depends on axioms: [Quot.sound]
+info: LongTable/P_myarqa7h_c0qbtj.lean:208:0: 'R8.H8B.Direct.each_model_iff_uniform_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myarqa7h_c0qbtj.lean:209:0: 'R8.H8B.Direct.guess_nonvacuous' does not depend on any axioms
+info: LongTable/P_myarqa7h_c0qbtj.lean:210:0: 'R8.H8B.Direct.wins_guess_nonvacuous' does not depend on any axioms
+info: LongTable/P_myarqa7h_c0qbtj.lean:211:0: 'R8.H8B.Direct.guess_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myarqa7h_c0qbtj.lean:212:0: 'R8.H8B.Direct.share_tendsto_half_of_pairNS_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myarqa7h_c0qbtj.lean:213:0: 'R8.H8B.Direct.comment_conjecture_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myarqa7h_c0qbtj.lean:214:0: 'R8.H8B.Direct.comment_conjecture_sharedBit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myarqa7h_c0qbtj.lean:215:0: 'R8.H8B.Direct.independence_iff_acyclic_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myarqa7h_c0qbtj.lean:216:0: 'R8.H8B.Direct.finite_losers_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myarqa7h_c0qbtj.lean:217:0: 'R8.H8B.Direct.theta_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3361/3372] Built LongTable.P_my9b55bk_m4p9ba (1.8s)
+info: LongTable/P_my9b55bk_m4p9ba.lean:68:0: 'R4.H4L.Law.equal_hats_not_sightSym' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3363/3372] Built LongTable.P_my957r3g_0kdewx (1.8s)
+info: LongTable/P_my957r3g_0kdewx.lean:123:0: 'HatLadder.multi_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my957r3g_0kdewx.lean:124:0: 'HatLadder.pair_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my957r3g_0kdewx.lean:125:0: 'HatLadder.one_not_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my957r3g_0kdewx.lean:126:0: 'HatLadder.multi_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my957r3g_0kdewx.lean:127:0: 'HatLadder.parity_not_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my957r3g_0kdewx.lean:128:0: 'HatLadder.pair_not_multi' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my957r3g_0kdewx.lean:129:0: 'HatLadder.multi_share_tendsto_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my957r3g_0kdewx.lean:130:0: 'HatLadder.multiParty_satisfiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3366/3372] Built LongTable.P_myap8aa4_jbbwj4 (2.9s)
+info: LongTable/P_myap8aa4_jbbwj4.lean:446:0: 'R8.H8G.Box.measurable_answer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myap8aa4_jbbwj4.lean:447:0: 'R8.H8G.Box.box_eq_parityOf' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myap8aa4_jbbwj4.lean:448:0: 'R8.H8G.Box.box_noSig_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myap8aa4_jbbwj4.lean:449:0: 'R8.H8G.Box.box_noSig' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myap8aa4_jbbwj4.lean:450:0: 'R8.H8G.Box.box_hidden_variable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myap8aa4_jbbwj4.lean:451:0: 'R8.H8G.Box.box_true' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myap8aa4_jbbwj4.lean:452:0: 'R8.H8G.Box.box_winLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myap8aa4_jbbwj4.lean:453:0: 'R8.H8G.Box.exists_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myap8aa4_jbbwj4.lean:454:0: 'R8.H8G.Box.exists_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myap8aa4_jbbwj4.lean:455:0: 'R8.H8G.Box.exists_box_nonvacuous' does not depend on any axioms
+info: LongTable/P_myap8aa4_jbbwj4.lean:456:0: 'R8.H8G.Box.exists_box_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3367/3372] Built LongTable.P_myau7wc4_v34kj8 (2.4s)
+info: LongTable/P_myau7wc4_v34kj8.lean:188:0: 'R8.COORD.Forward.digits_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myau7wc4_v34kj8.lean:189:0: 'R8.COORD.Forward.real_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myau7wc4_v34kj8.lean:190:0: 'R8.COORD.Forward.real_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myau7wc4_v34kj8.lean:191:0: 'R8.COORD.Forward.real_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myau7wc4_v34kj8.lean:192:0: 'R8.COORD.Forward.forward' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myau7wc4_v34kj8.lean:193:0: 'R8.COORD.Forward.forward_game' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myau7wc4_v34kj8.lean:194:0: 'R8.COORD.Forward.pullback_noSignalling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myau7wc4_v34kj8.lean:195:0: 'R8.COORD.Forward.forward_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myau7wc4_v34kj8.lean:196:0: 'R8.COORD.Forward.forward_game_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myau7wc4_v34kj8.lean:197:0: 'R8.COORD.Forward.pullback_noSignalling_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3369/3372] Built LongTable.P_myawk7ra_ovoj5e (2.4s)
+info: LongTable/P_myawk7ra_ovoj5e.lean:260:0: 'R8.COORD.Series.integrable_S_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myawk7ra_ovoj5e.lean:261:0: 'R8.COORD.Series.integrable_S_game' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myawk7ra_ovoj5e.lean:262:0: 'R8.COORD.Series.ser_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myawk7ra_ovoj5e.lean:263:0: 'R8.COORD.Series.measurable_ser' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myawk7ra_ovoj5e.lean:264:0: 'R8.COORD.Series.ser_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myawk7ra_ovoj5e.lean:265:0: 'R8.COORD.Series.ser_eq_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myawk7ra_ovoj5e.lean:266:0: 'R8.COORD.Series.series_noSignalling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myawk7ra_ovoj5e.lean:267:0: 'R8.COORD.Series.law_onSer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myawk7ra_ovoj5e.lean:268:0: 'R8.COORD.Series.forward_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myawk7ra_ovoj5e.lean:269:0: 'R8.COORD.Series.registered_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myawk7ra_ovoj5e.lean:270:0: 'R8.COORD.Series.integrable_S_bits_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myawk7ra_ovoj5e.lean:271:0: 'R8.COORD.Series.integrable_S_game_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myawk7ra_ovoj5e.lean:272:0: 'R8.COORD.Series.integrable_S_game_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myawk7ra_ovoj5e.lean:273:0: 'R8.COORD.Series.forward_series_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myawk7ra_ovoj5e.lean:274:0: 'R8.COORD.Series.series_noSignalling_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myawk7ra_ovoj5e.lean:275:0: 'R8.COORD.Series.registered_series_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myawk7ra_ovoj5e.lean:276:0: 'R8.COORD.Series.law_onSer_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myawk7ra_ovoj5e.lean:277:0: 'R8.COORD.Series.forward_series_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myawk7ra_ovoj5e.lean:278:0: 'R8.COORD.Series.series_noSignalling_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myawk7ra_ovoj5e.lean:279:0: 'R8.COORD.Series.registered_series_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myawk7ra_ovoj5e.lean:280:0: 'R8.COORD.Series.law_onSer_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myawk7ra_ovoj5e.lean:281:0: 'R8.COORD.Series.ser_bits_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myawk7ra_ovoj5e.lean:282:0: 'R8.COORD.Series.ser_hasSum_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3370/3392] Built LongTable.P_myapjgdh_j13hwe (3.0s)
+warning: LongTable/P_myapjgdh_j13hwe.lean: imports `Mathlib.Probability.Kernel.Representation` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_myapjgdh_j13hwe.lean: imports `Mathlib.Probability.Kernel.Disintegration.StandardBorel` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_myapjgdh_j13hwe.lean: imports `Mathlib.Probability.Kernel.Disintegration.Unique` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_myapjgdh_j13hwe.lean: imports `Mathlib.Probability.Kernel.CompProdEqIff` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_myapjgdh_j13hwe.lean: imports `Mathlib.Probability.ProductMeasure` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: LongTable/P_myapjgdh_j13hwe.lean:524:0: 'R8.H8F.Tuple.st_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myapjgdh_j13hwe.lean:525:0: 'R8.H8F.Tuple.st_st' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3402/3456] Built LongTable.P_my97pxez_bu6pa2 (2.6s)
+warning: LongTable/P_my97pxez_bu6pa2.lean: imports `Mathlib.Probability.Independence.ZeroOne` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_my97pxez_bu6pa2.lean: imports `Mathlib.LinearAlgebra.Basis.VectorSpace` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_my97pxez_bu6pa2.lean: imports `Mathlib.Algebra.Field.ZMod` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: LongTable/P_my97pxez_bu6pa2.lean:280:0: 'R3.H3L.AllNonMeas.exists_linear_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my97pxez_bu6pa2.lean:281:0: 'R3.H3L.AllNonMeas.all_players_nonmeasurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my97pxez_bu6pa2.lean:282:0: 'R3.H3L.AllNonMeas.all_winProb_not_aemeasurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3413/3456] Built LongTable.P_mya3iv3m_42kbdh (3.5s)
+warning: LongTable/P_mya3iv3m_42kbdh.lean: imports `Mathlib.Combinatorics.SimpleGraph.Coloring.Vertex` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: LongTable/P_mya3iv3m_42kbdh.lean:287:0: 'R6.H6.Colour.meanSquare_le_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_mya3iv3m_42kbdh.lean:288:0: 'R6.H6.Colour.attains_iff_colourable' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3414/3456] Built LongTable.P_my9b5uk8_4hy5v6 (1.9s)
+info: LongTable/P_my9b5uk8_4hy5v6.lean:73:0: 'R4.H4.Law.equalHats_isProbability' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9b5uk8_4hy5v6.lean:74:0: 'R4.H4.Law.equalHats_marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9b5uk8_4hy5v6.lean:75:0: 'R4.H4.Law.guessTrue_isStrategy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9b5uk8_4hy5v6.lean:76:0: 'R4.H4.Law.winnersLaw_not_sightSym' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3415/3456] Built LongTable.P_myaveqwd_l8dq3v (1.8s)
+info: LongTable/P_myaveqwd_l8dq3v.lean:43:0: 'R8.COORD.Match.noSig_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myaveqwd_l8dq3v.lean:44:0: 'R8.COORD.Match.boxNoSig_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myaveqwd_l8dq3v.lean:45:0: 'R8.COORD.Match.extends_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3418/3458] Built LongTable.P_my9ke92l_5wefrt (3.6s)
+info: LongTable/P_my9ke92l_5wefrt.lean:435:0: 'R5.H5.Mutual.mutual_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9ke92l_5wefrt.lean:436:0: 'R5.H5.Mutual.flat_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9ke92l_5wefrt.lean:437:0: 'R5.H5.Mutual.twisted_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9ke92l_5wefrt.lean:438:0: 'R5.H5.Mutual.flat_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9ke92l_5wefrt.lean:439:0: 'R5.H5.Mutual.twisted_neither' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9ke92l_5wefrt.lean:440:0: 'R5.H5.Mutual.no_mutual_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3420/3458] Built LongTable.P_my9asfdl_sb63lk (1.7s)
+info: LongTable/P_my9asfdl_sb63lk.lean:14:0: 'R4.CARD.Qwee.limit_iff_bounded_cliques' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9asfdl_sb63lk.lean:15:0: 'R4.CARD.Qwee.unbounded_cliques_strategy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9asfdl_sb63lk.lean:16:0: 'R4.CARD.Qwee.chain_comment_conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9asfdl_sb63lk.lean:17:0: 'R4.CARD.Qwee.full_sight_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3421/3458] Built LongTable.P_my98xroq_cyknx9 (2.4s)
+warning: LongTable/P_my98xroq_cyknx9.lean: imports `Mathlib.Algebra.BigOperators.Ring.Finset` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_my98xroq_cyknx9.lean: imports `Mathlib.Data.Fintype.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_my98xroq_cyknx9.lean: imports `Mathlib.Data.ZMod.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_my98xroq_cyknx9.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_my98xroq_cyknx9.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_my98xroq_cyknx9.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_my98xroq_cyknx9.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_my98xroq_cyknx9.lean: imports `Mathlib.Algebra.Order.Field.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_my98xroq_cyknx9.lean:108:58: This simp argument is unused:
+  hl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: LongTable/P_my98xroq_cyknx9.lean:214:0: 'R3.H3L.Finite.chain_win_pattern' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my98xroq_cyknx9.lean:215:0: 'R3.H3L.Finite.parity_wins_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my98xroq_cyknx9.lean:216:0: 'R3.H3L.Finite.parity_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my98xroq_cyknx9.lean:217:0: 'R3.H3L.Finite.two_exactly_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3422/3458] Built LongTable.P_myaplkt7_dmbmot (6.1s)
+info: LongTable/P_myaplkt7_dmbmot.lean:507:0: 'R8.H8F.Tuple.run_marg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myaplkt7_dmbmot.lean:508:0: 'R8.H8F.Tuple.run_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myaplkt7_dmbmot.lean:509:0: 'R8.H8F.Tuple.run_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3423/3458] Built LongTable.P_mya4bbqe_iboo3v (3.1s)
+info: LongTable/P_mya4bbqe_iboo3v.lean:352:0: 'R6.H6L.LinSym.symm_iff_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_mya4bbqe_iboo3v.lean:353:0: 'R6.H6L.LinSym.same_winLaws_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3424/3458] Built LongTable.P_my9am6z0_oj8ds9 (4.1s)
+info: LongTable/P_my9am6z0_oj8ds9.lean:249:0: 'R4.H4L.Blocks.share_tendsto_half_of_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9am6z0_oj8ds9.lean:250:0: 'R4.H4L.Blocks.share_tendsto_half_of_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9am6z0_oj8ds9.lean:251:0: 'R4.H4L.Blocks.share_tendsto_half_of_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9am6z0_oj8ds9.lean:252:0: 'R4.H4L.Blocks.pairs_tendsto_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3425/3458] Built LongTable.P_my9aseur_hrr4d7 (1.8s)
+info: LongTable/P_my9aseur_hrr4d7.lean:13:0: 'R4.CARD.Pxez.all_players_nonmeasurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9aseur_hrr4d7.lean:14:0: 'R4.CARD.Pxez.exists_linear_choice' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9aseur_hrr4d7.lean:15:0: 'R4.CARD.Pxez.all_winProb_not_aemeasurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3426/3458] Built LongTable.P_my9ayqgv_l717zs (3.8s)
+info: LongTable/P_my9ayqgv_l717zs.lean:287:0: 'R4.H4.Family.meanSquare_le_sqSizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9ayqgv_l717zs.lean:288:0: 'R4.H4.Family.meanSquare_without_almostSure' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9ayqgv_l717zs.lean:289:0: 'R4.H4.Family.almostSure_with_unbounded_cliques' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3427/3458] Built LongTable.P_my9b0xh9_dfcaeb (4.5s)
+info: LongTable/P_my9b0xh9_dfcaeb.lean:419:0: 'R4.H4L.PairWeak.share_tendsto_half_pairMarginals' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9b0xh9_dfcaeb.lean:420:0: 'R4.H4L.PairWeak.share_tendsto_half_aemeasurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9b0xh9_dfcaeb.lean:421:0: 'R4.H4L.PairWeak.chain_share_tendsto_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9b0xh9_dfcaeb.lean:422:0: 'R4.H4L.PairWeak.hypotheses_satisfiable' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3429/3458] Built LongTable.P_myatzbcr_si0are (3.1s)
+info: LongTable/P_myatzbcr_si0are.lean:185:0: 'R8.COORD.Concord.density_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myatzbcr_si0are.lean:186:0: 'R8.COORD.Concord.density_game' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myatzbcr_si0are.lean:187:0: 'R8.COORD.Concord.orbit_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myatzbcr_si0are.lean:188:0: 'R8.COORD.Concord.received_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myatzbcr_si0are.lean:189:0: 'R8.COORD.Concord.density_bits_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myatzbcr_si0are.lean:190:0: 'R8.COORD.Concord.density_game_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myatzbcr_si0are.lean:191:0: 'R8.COORD.Concord.density_bits_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myatzbcr_si0are.lean:192:0: 'R8.COORD.Concord.density_game_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myatzbcr_si0are.lean:193:0: 'R8.COORD.Concord.received_uniform_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3430/3458] Built LongTable.P_myaytwjq_g1ummp (1.7s)
+info: LongTable/P_myaytwjq_g1ummp.lean:50:0: 'R8.COORD.Witness12.integrable_S_bits_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myaytwjq_g1ummp.lean:51:0: 'R8.COORD.Witness12.noSig_match_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myaytwjq_g1ummp.lean:52:0: 'R8.COORD.Witness12.boxNoSig_match_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myaytwjq_g1ummp.lean:53:0: 'R8.COORD.Witness12.extends_match_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3431/3458] Built LongTable.P_my9an5ml_m8dn3s (3.4s)
+warning: LongTable/P_my9an5ml_m8dn3s.lean: imports `Mathlib.Probability.BorelCantelli` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: LongTable/P_my9an5ml_m8dn3s.lean:305:0: 'R4.H4L.Blocks.no_limit_of_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9an5ml_m8dn3s.lean:306:0: 'R4.H4L.Blocks.slow_blocks_no_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9an5ml_m8dn3s.lean:307:0: 'R4.H4L.Blocks.doubling_no_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3432/3458] Built LongTable.P_my9kpo9r_75e4zw (2.5s)
+info: LongTable/P_my9kpo9r_75e4zw.lean:171:0: 'R5.H5L.Rank.all_win_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9kpo9r_75e4zw.lean:172:0: 'R5.H5L.Rank.all_win_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9kpo9r_75e4zw.lean:173:0: 'R5.H5L.Rank.tensor_all_win' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3433/3458] Built LongTable.P_myape82b_vraaqm (3.2s)
+warning: LongTable/P_myape82b_vraaqm.lean: imports `Mathlib.MeasureTheory.Measure.SeparableMeasure` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_myape82b_vraaqm.lean: imports `Mathlib.MeasureTheory.Constructions.ProjectiveFamilyContent` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: LongTable/P_myape82b_vraaqm.lean:419:0: 'R8.H8G.Classical.null_of_flip' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myape82b_vraaqm.lean:420:0: 'R8.H8G.Classical.all_win_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myape82b_vraaqm.lean:421:0: 'R8.H8G.Classical.cofinite_win_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myape82b_vraaqm.lean:422:0: 'R8.H8G.Classical.box_not_mixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myape82b_vraaqm.lean:423:0: 'R8.H8G.Classical.pair_not_classical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myape82b_vraaqm.lean:424:0: 'R8.H8G.Classical.finite_classical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myape82b_vraaqm.lean:425:0: 'R8.H8G.Classical.choice_mixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myape82b_vraaqm.lean:426:0: 'R8.H8G.Classical.null_of_flip_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myape82b_vraaqm.lean:427:0: 'R8.H8G.Classical.null_of_flip_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myape82b_vraaqm.lean:428:0: 'R8.H8G.Classical.cofinite_win_null_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myape82b_vraaqm.lean:429:0: 'R8.H8G.Classical.cofinite_win_null_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myape82b_vraaqm.lean:430:0: 'R8.H8G.Classical.pair_not_classical_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myape82b_vraaqm.lean:431:0: 'R8.H8G.Classical.pair_not_classical_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myape82b_vraaqm.lean:432:0: 'R8.H8G.Classical.finite_classical_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3434/3458] Built LongTable.P_mya4eyl1_yfwxpz (3.3s)
+warning: LongTable/P_mya4eyl1_yfwxpz.lean: imports `Mathlib.Analysis.Convex.Cone.Extension` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: LongTable/P_mya4eyl1_yfwxpz.lean:346:0: 'R6.H6L.LinDual.max_mean_eq_min_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3435/3458] Built LongTable.P_my9kbq80_9wxp4z (1.9s)
+info: LongTable/P_my9kbq80_9wxp4z.lean:96:0: 'R5.H5L.Reader.conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9kbq80_9wxp4z.lean:97:0: 'R5.H5L.Reader.independent_iff_acyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9kbq80_9wxp4z.lean:98:0: 'R5.H5L.Reader.limit_iff_cliques' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9kbq80_9wxp4z.lean:99:0: 'R5.H5L.Reader.fixed_sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9kbq80_9wxp4z.lean:100:0: 'R5.H5L.Reader.mean_square_not_almost_sure' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9kbq80_9wxp4z.lean:101:0: 'R5.H5L.Reader.chain_boxes' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9kbq80_9wxp4z.lean:102:0: 'R5.H5L.Reader.some_law_without_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_my9kbq80_9wxp4z.lean:103:0: 'R5.H5L.Reader.box_limit_iff_cliques' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3436/3458] Built LongTable.P_myap3myc_hf9elp (2.7s)
+warning: LongTable/P_myap3myc_hf9elp.lean: imports `Mathlib.Analysis.Real.Pi.Bounds` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: LongTable/P_myap3myc_hf9elp.lean:289:0: 'R8.H8B.OpenA.sq_sum_le_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myap3myc_hf9elp.lean:290:0: 'R8.H8B.OpenA.sq_sum_le_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myap3myc_hf9elp.lean:291:0: 'R8.H8B.OpenA.pairMarginals_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myap3myc_hf9elp.lean:292:0: 'R8.H8B.OpenA.pairMarginals_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myap3myc_hf9elp.lean:293:0: 'R8.H8B.OpenA.pair_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myap3myc_hf9elp.lean:294:0: 'R8.H8B.OpenA.pair_instance_lazy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myap3myc_hf9elp.lean:295:0: 'R8.H8B.OpenA.meanSquare_iff_nonvacuous' depends on axioms: [Quot.sound]
+info: LongTable/P_myap3myc_hf9elp.lean:296:0: 'R8.H8B.OpenA.meanSquare_iff_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myap3myc_hf9elp.lean:297:0: 'R8.H8B.OpenA.modelMax_bounds_nonvacuous' depends on axioms: [propext, Quot.sound]
+info: LongTable/P_myap3myc_hf9elp.lean:298:0: 'R8.H8B.OpenA.modelMax_bounds_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myap3myc_hf9elp.lean:299:0: 'R8.H8B.OpenA.uniform_nonvacuous' depends on axioms: [Quot.sound]
+info: LongTable/P_myap3myc_hf9elp.lean:300:0: 'R8.H8B.OpenA.each_model_iff_uniform_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myap3myc_hf9elp.lean:301:0: 'R8.H8B.OpenA.all_or_never_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myap3myc_hf9elp.lean:302:0: 'R8.H8B.OpenA.almost_sure_iff_summable_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myap3myc_hf9elp.lean:303:0: 'R8.H8B.OpenA.bounded_cliques_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myap3myc_hf9elp.lean:304:0: 'R8.H8B.OpenA.limit_iff_bounded_cliques_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myap3myc_hf9elp.lean:305:0: 'R8.H8B.OpenA.blocks_iff_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myap3myc_hf9elp.lean:306:0: 'R8.H8B.OpenA.blocks_iff_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myap3myc_hf9elp.lean:307:0: 'R8.H8B.OpenA.model_tail_le_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myap3myc_hf9elp.lean:308:0: 'R8.H8B.OpenA.model_tail_le_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myap3myc_hf9elp.lean:309:0: 'R8.H8B.OpenA.win_laws_exactly_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myap3myc_hf9elp.lean:310:0: 'R8.H8B.OpenA.win_laws_exactly_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myap3myc_hf9elp.lean:311:0: 'R8.H8B.OpenA.enumeration_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myap3myc_hf9elp.lean:312:0: 'R8.H8B.OpenA.enumeration_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3438/3458] Built LongTable.P_my9b4aam_kzj3in (2.3s)
+info: LongTable/P_my9b4aam_kzj3in.lean:193:0: 'R4.H4L.PairWeak.exists_pairMeas_not_aemeasurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3439/3458] Built LongTable.P_myawoebx_1e1m35 (1.6s)
+info: LongTable/P_myawoebx_1e1m35.lean:28:0: 'R8.COORD.Witness11.games_agree_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myawoebx_1e1m35.lean:29:0: 'R8.COORD.Witness11.orbit_uniform_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3440/3458] Built LongTable.P_myaumlg1_52fanf (1.7s)
+info: LongTable/P_myaumlg1_52fanf.lean:80:0: 'R8.COORD.Witness10.box_tied_le_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myaumlg1_52fanf.lean:81:0: 'R8.COORD.Witness10.exists_fullBox_of_nested_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myaumlg1_52fanf.lean:82:0: 'R8.COORD.Witness10.exists_fullBox_of_nested_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myaumlg1_52fanf.lean:83:0: 'R8.COORD.Witness10.tensor_all_win_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myaumlg1_52fanf.lean:84:0: 'R8.COORD.Witness10.tsees_no_mutual_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myaumlg1_52fanf.lean:85:0: 'R8.COORD.Witness10.box_limit_iff_bounded_cliques_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myaumlg1_52fanf.lean:86:0: 'R8.COORD.Witness10.box_limit_iff_bounded_cliques_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3441/3458] Built LongTable.P_myap5t7a_3l286k (2.4s)
+info: LongTable/P_myap5t7a_3l286k.lean:219:0: 'R8.H8B.OpenB.gauss_sq_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myap5t7a_3l286k.lean:220:0: 'R8.H8B.OpenB.gauss_hyperplane_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myap5t7a_3l286k.lean:221:0: 'R8.H8B.OpenB.gauss_sign_mul_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myap5t7a_3l286k.lean:222:0: 'R8.H8B.OpenB.gauss_sq_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myap5t7a_3l286k.lean:223:0: 'R8.H8B.OpenB.gauss_hyperplane_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myap5t7a_3l286k.lean:224:0: 'R8.H8B.OpenB.gauss_sign_mul_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myap5t7a_3l286k.lean:225:0: 'R8.H8B.OpenB.blocks_bounded_nonvacuous' does not depend on any axioms
+info: LongTable/P_myap5t7a_3l286k.lean:226:0: 'R8.H8B.OpenB.blocks_polynomial_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myap5t7a_3l286k.lean:227:0: 'R8.H8B.OpenB.blocks_summable_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myap5t7a_3l286k.lean:228:0: 'R8.H8B.OpenB.blocks_summable_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myap5t7a_3l286k.lean:229:0: 'R8.H8B.OpenB.blocks_polynomial_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myap5t7a_3l286k.lean:230:0: 'R8.H8B.OpenB.guess_nonvacuous' does not depend on any axioms
+info: LongTable/P_myap5t7a_3l286k.lean:231:0: 'R8.H8B.OpenB.wins_guess_nonvacuous' does not depend on any axioms
+info: LongTable/P_myap5t7a_3l286k.lean:232:0: 'R8.H8B.OpenB.guess_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myap5t7a_3l286k.lean:233:0: 'R8.H8B.OpenB.no_limit_of_fraction_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myap5t7a_3l286k.lean:234:0: 'R8.H8B.OpenB.pairNS_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myap5t7a_3l286k.lean:235:0: 'R8.H8B.OpenB.multiPartyNS_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myap5t7a_3l286k.lean:236:0: 'R8.H8B.OpenB.ladder_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myap5t7a_3l286k.lean:237:0: 'R8.H8B.OpenB.share_pairNS_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myap5t7a_3l286k.lean:238:0: 'R8.H8B.OpenB.comment_conjecture_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myap5t7a_3l286k.lean:239:0: 'R8.H8B.OpenB.share_aemeasurable_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myap5t7a_3l286k.lean:240:0: 'R8.H8B.OpenB.representatives_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myap5t7a_3l286k.lean:241:0: 'R8.H8B.OpenB.choice_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myap5t7a_3l286k.lean:242:0: 'R8.H8B.OpenB.representatives_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myap5t7a_3l286k.lean:243:0: 'R8.H8B.OpenB.pairMeas_not_aemeasurable_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myap5t7a_3l286k.lean:244:0: 'R8.H8B.OpenB.equalHats_marginal_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3442/3458] Built LongTable.P_mya316qc_uififi (3.3s)
+warning: LongTable/P_mya316qc_uififi.lean: imports `Mathlib.Combinatorics.SimpleGraph.Coloring.Vertex` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_mya316qc_uififi.lean:37:0: automatically included section variable(s) unused in theorem `R6.H6L.AllWin.not_sees_self`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: LongTable/P_mya316qc_uififi.lean:40:0: automatically included section variable(s) unused in theorem `R6.H6L.AllWin.main_blind`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: LongTable/P_mya316qc_uififi.lean:43:0: automatically included section variable(s) unused in theorem `R6.H6L.AllWin.copy_blind`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: LongTable/P_mya316qc_uififi.lean:91:0: automatically included section variable(s) unused in theorem `R6.H6L.AllWin.real_pat_unseen`:
+  [Fintype V]
+  [IsProbabilityMeasure μ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [IsProbabilityMeasure μ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: LongTable/P_mya316qc_uififi.lean:315:0: automatically included section variable(s) unused in theorem `R6.H6L.AllWin.det_noSig`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: LongTable/P_mya316qc_uififi.lean:370:0: 'R6.H6L.AllWin.all_win_le_quarter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_mya316qc_uififi.lean:371:0: 'R6.H6L.AllWin.quarter_iff_colorable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_mya316qc_uififi.lean:372:0: 'R6.H6L.AllWin.strategy_quarter_iff_colorable' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3443/3458] Built LongTable.P_myatblg7_abrv4k (1.7s)
+info: LongTable/P_myatblg7_abrv4k.lean:78:0: 'R8.COORD.PairFair.exists_fair_pairs_not_aemeasurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myatblg7_abrv4k.lean:79:0: 'R8.COORD.PairFair.exists_pairs_constant_not_aemeasurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3444/3458] Built LongTable.P_mya3iv6z_05c4k6 (1.8s)
+warning: LongTable/P_mya3iv6z_05c4k6.lean: imports `Mathlib.MeasureTheory.Measure.Prokhorov` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: LongTable/P_mya3iv6z_05c4k6.lean:111:0: 'R6.H6.Max.exists_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_mya3iv6z_05c4k6.lean:112:0: 'R6.H6.Max.modelMax_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_mya3iv6z_05c4k6.lean:113:0: 'R6.H6.Max.modelMax_lt_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_mya3iv6z_05c4k6.lean:114:0: 'R6.H6.Max.triangle_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_mya3iv6z_05c4k6.lean:115:0: 'R6.H6.Max.complete_four_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3445/3458] Built LongTable.P_myao051j_2yh78e (3.1s)
+warning: LongTable/P_myao051j_2yh78e.lean: imports `Mathlib.MeasureTheory.Measure.Prokhorov` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: LongTable/P_myao051j_2yh78e.lean: imports `Mathlib.MeasureTheory.Measure.Portmanteau` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: LongTable/P_myao051j_2yh78e.lean:265:0: 'R8.H8D.Family.finite_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myao051j_2yh78e.lean:266:0: 'R8.H8D.Family.family_extends' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myao051j_2yh78e.lean:267:0: 'R8.H8D.Family.family_extendable_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myao051j_2yh78e.lean:268:0: 'R8.H8D.Family.kernel_family_extendable_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myao051j_2yh78e.lean:269:0: 'R8.H8D.Family.family_extendable_iff_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myao051j_2yh78e.lean:270:0: 'R8.H8D.Family.kernel_family_extendable_iff_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3446/3458] Built LongTable.P_mya3pgak_jyi9c8 (2.7s)
+warning: LongTable/P_mya3pgak_jyi9c8.lean:137:0: automatically included section variable(s) unused in theorem `R6.H6L.AllWinPlain.sees_eq`:
+  [Fintype V]
+  [Nonempty V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] [Nonempty V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: LongTable/P_mya3pgak_jyi9c8.lean:199:0: 'R6.H6L.AllWinPlain.value_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_mya3pgak_jyi9c8.lean:200:0: 'R6.H6L.AllWinPlain.table_iff_colorable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_mya3pgak_jyi9c8.lean:201:0: 'R6.H6L.AllWinPlain.pure_iff_colorable' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3447/3458] Built LongTable.P_myann2r7_er3nl3 (1.7s)
+info: LongTable/P_myann2r7_er3nl3.lean:83:0: 'R8.H8B.Probe.quarter_iff_colorable_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myann2r7_er3nl3.lean:84:0: 'R8.H8B.Probe.parity_half_nonvacuous' does not depend on any axioms
+info: LongTable/P_myann2r7_er3nl3.lean:85:0: 'R8.H8B.Probe.quarter_instance_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myann2r7_er3nl3.lean:86:0: 'R8.H8B.Probe.quarter_instance_complete_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myann2r7_er3nl3.lean:87:0: 'R8.H8B.Probe.strategy_quarter_instance_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myann2r7_er3nl3.lean:88:0: 'R8.H8B.Probe.strategy_quarter_instance_complete_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myann2r7_er3nl3.lean:89:0: 'R8.H8B.Probe.extendable_instance_blind' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myann2r7_er3nl3.lean:90:0: 'R8.H8B.Probe.extendable_instance_fork' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myann2r7_er3nl3.lean:91:0: 'R8.H8B.Probe.parity_half_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3448/3458] Built LongTable.P_myaw1uy5_uk06f8 (2.3s)
+info: LongTable/P_myaw1uy5_uk06f8.lean:251:0: 'R9.I9.Code.code_of_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myaw1uy5_uk06f8.lean:252:0: 'R9.I9.Code.strategy_of_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myaw1uy5_uk06f8.lean:253:0: 'R9.I9.Code.linear_of_vectors' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myaw1uy5_uk06f8.lean:254:0: 'R9.I9.Code.linear_of_colorable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myaw1uy5_uk06f8.lean:255:0: 'R9.I9.Code.colorable_of_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myaw1uy5_uk06f8.lean:256:0: 'R9.I9.Code.colorable_iff_linear_iff_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myaw1uy5_uk06f8.lean:257:0: 'R9.I9.Code.triangle_linear_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myaw1uy5_uk06f8.lean:258:0: 'R9.I9.Code.triangle_code_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myaw1uy5_uk06f8.lean:259:0: 'R9.I9.Code.triangle_strategy_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myaw1uy5_uk06f8.lean:260:0: 'R9.I9.Code.triangle_colorable_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myaw1uy5_uk06f8.lean:261:0: 'R9.I9.Code.complete_four_no_code_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myaw1uy5_uk06f8.lean:262:0: 'R9.I9.Code.complete_four_no_linear_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myaw1uy5_uk06f8.lean:263:0: 'R9.I9.Code.two_blind_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myaw1uy5_uk06f8.lean:264:0: 'R9.I9.Code.code_of_linear_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myaw1uy5_uk06f8.lean:265:0: 'R9.I9.Code.strategy_of_code_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myaw1uy5_uk06f8.lean:266:0: 'R9.I9.Code.linear_of_vectors_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myaw1uy5_uk06f8.lean:267:0: 'R9.I9.Code.linear_of_colorable_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myaw1uy5_uk06f8.lean:268:0: 'R9.I9.Code.colorable_of_code_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myaw1uy5_uk06f8.lean:269:0: 'R9.I9.Code.colorable_iff_linear_iff_code_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3449/3458] Built LongTable.P_myaobgjc_dctuwq (2.0s)
+info: LongTable/P_myaobgjc_dctuwq.lean:188:0: 'R8.H8B.Headline.modelMax_instance_complete_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myaobgjc_dctuwq.lean:189:0: 'R8.H8B.Headline.attains_instance_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myaobgjc_dctuwq.lean:190:0: 'R8.H8B.Headline.attains_instance_complete_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myaobgjc_dctuwq.lean:191:0: 'R8.H8B.Headline.extend_no_obstruction_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myaobgjc_dctuwq.lean:192:0: 'R8.H8B.Headline.extend_apart_or_cored_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myaobgjc_dctuwq.lean:193:0: 'R8.H8B.Headline.reader_apart_or_cored_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myaobgjc_dctuwq.lean:194:0: 'R8.H8B.Headline.same_winLaws_instance_one_way' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myaobgjc_dctuwq.lean:195:0: 'R8.H8B.Headline.same_winLaws_instance_mutual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myaobgjc_dctuwq.lean:196:0: 'R8.H8B.Headline.max_mean_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myaobgjc_dctuwq.lean:197:0: 'R8.H8B.Headline.summable_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myaobgjc_dctuwq.lean:198:0: 'R8.H8B.Headline.summable_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myaobgjc_dctuwq.lean:199:0: 'R8.H8B.Headline.parity_half_nonvacuous' depends on axioms: [propext, Quot.sound]
+info: LongTable/P_myaobgjc_dctuwq.lean:200:0: 'R8.H8B.Headline.chain_and_parity_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3450/3458] Built LongTable.P_mya3ww8b_id2s41 (2.0s)
+info: LongTable/P_mya3ww8b_id2s41.lean:229:0: 'R6.H6.Star.same_mutual' depends on axioms: [propext]
+info: LongTable/P_mya3ww8b_id2s41.lean:230:0: 'R6.H6.Star.star_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_mya3ww8b_id2s41.lean:231:0: 'R6.H6.Star.twin_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_mya3ww8b_id2s41.lean:232:0: 'R6.H6.Star.no_mutual_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3451/3458] Built LongTable.P_myanrx9v_mzkwoh (3.8s)
+info: LongTable/P_myanrx9v_mzkwoh.lean:364:0: 'R8.H8C.Gap.modelMax_le_sub_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myanrx9v_mzkwoh.lean:365:0: 'R8.H8C.Gap.approx_decides' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myanrx9v_mzkwoh.lean:366:0: 'R8.H8C.Gap.strategy_attains_iff_colourable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myanrx9v_mzkwoh.lean:367:0: 'R8.H8C.Gap.instance_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myanrx9v_mzkwoh.lean:368:0: 'R8.H8C.Gap.modelMax_le_sub_three_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myanrx9v_mzkwoh.lean:369:0: 'R8.H8C.Gap.modelMax_le_sub_three_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3452/3458] Built LongTable.P_myapo2zw_s4jzn7 (3.5s)
+info: LongTable/P_myapo2zw_s4jzn7.lean:471:0: 'R8.H8F.Cored.kernel_extends_of_cored' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myapo2zw_s4jzn7.lean:472:0: 'R8.H8F.Cored.kernel_extends_of_nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myapo2zw_s4jzn7.lean:473:0: 'R8.H8F.Cored.kernel_extendable_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myapo2zw_s4jzn7.lean:474:0: 'R8.H8F.Cored.chain_kernel_extends' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myapo2zw_s4jzn7.lean:475:0: 'R8.H8F.Cored.chain_kernel_extends_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myapo2zw_s4jzn7.lean:476:0: 'R8.H8F.Cored.chain_kernel_extends_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myapo2zw_s4jzn7.lean:477:0: 'R8.H8F.Cored.kernel_extendable_iff_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [3453/3458] Built LongTable.P_mya41x80_6xli4i (1.9s)
+warning: LongTable/P_mya41x80_6xli4i.lean:70:0: automatically included section variable(s) unused in theorem `R6.H6L.MSPlain.sees_eq`:
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+info: LongTable/P_mya41x80_6xli4i.lean:112:0: 'R6.H6L.MSPlain.meanSq_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_mya41x80_6xli4i.lean:113:0: 'R6.H6L.MSPlain.meanSq_attains_iff_colorable' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3454/3458] Built LongTable.P_myauisp4_j4gn5w (1.8s)
+info: LongTable/P_myauisp4_j4gn5w.lean:135:0: 'R8.COORD.Witness9.modelMax_le_sub_three_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myauisp4_j4gn5w.lean:136:0: 'R8.COORD.Witness9.approx_decides_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myauisp4_j4gn5w.lean:137:0: 'R8.COORD.Witness9.approx_decides_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myauisp4_j4gn5w.lean:138:0: 'R8.COORD.Witness9.strategy_attains_iff_colourable_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myauisp4_j4gn5w.lean:139:0: 'R8.COORD.Witness9.cofinite_win_null_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myauisp4_j4gn5w.lean:140:0: 'R8.COORD.Witness9.box_not_mixture_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myauisp4_j4gn5w.lean:141:0: 'R8.COORD.Witness9.box_not_mixture_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myauisp4_j4gn5w.lean:142:0: 'R8.COORD.Witness9.pair_not_classical_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myauisp4_j4gn5w.lean:143:0: 'R8.COORD.Witness9.finite_classical_nonvacuous' depends on axioms: [propext, Quot.sound]
+info: LongTable/P_myauisp4_j4gn5w.lean:144:0: 'R8.COORD.Witness9.choice_mixture_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myauisp4_j4gn5w.lean:145:0: 'R8.COORD.Witness9.choice_mixture_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myauisp4_j4gn5w.lean:146:0: 'R8.COORD.Witness9.pair_share_half_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myauisp4_j4gn5w.lean:147:0: 'R8.COORD.Witness9.multi_share_half_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myauisp4_j4gn5w.lean:148:0: 'R8.COORD.Witness9.pair_share_half_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3455/3458] Built HatPaper (2.1s)
+info: HatPaper.lean:70:0: HatGame.comment_conjecture : ∀ (e : HatGame.Model),
+  e.NoSignalling →
+    ∀ (hmeas : Measurable e.law),
+      have P := e.game ⋯;
+      ProbabilityTheory.iIndepFun (fun j p => HatGame.winners p j) P ∧
+        (∀ (j : ℕ), P {p | p.2 j = p.1 j} = 1 / 2) ∧
+          ∀ᵐ (p : HatGame.Seq × HatGame.Seq) ∂P,
+            Filter.Tendsto (fun n => ↑(HatGame.numWinners n p) / ↑n) Filter.atTop (nhds (1 / 2))
+info: HatPaper.lean:71:0: 'HatGame.comment_conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:74:0: HatClaimB.model_marginal : ∀ (y : HatClaimB.JointInput) (k : ℕ),
+  MeasureTheory.Measure.map (fun a => a k) (HatClaimB.model y) = HatClaimB.coin
+info: HatPaper.lean:75:0: 'HatClaimB.model_marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:76:0: HatClaimB.prob_all_win : (HatClaimB.play HatClaimB.model) {p | ∀ (k : ℕ), 1 ≤ k → HatClaimB.Wins k p} = 2⁻¹
+info: HatPaper.lean:77:0: 'HatClaimB.prob_all_win' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:78:0: HatClaimB.prob_all_lose : (HatClaimB.play HatClaimB.model) {p | ∀ (k : ℕ), 1 ≤ k → ¬HatClaimB.Wins k p} = 2⁻¹
+info: HatPaper.lean:79:0: 'HatClaimB.prob_all_lose' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:80:0: HatClaimB.onePartyNS_not_sufficient : ∃ κ,
+  ProbabilityTheory.IsMarkovKernel κ ∧
+    HatClaimB.OnePartyNS κ ∧
+      ¬∀ᵐ (p : HatClaimB.Hats × HatClaimB.Output) ∂HatClaimB.play κ,
+          Filter.Tendsto (fun n => HatClaimB.share n p) Filter.atTop (nhds (1 / 2))
+info: HatPaper.lean:81:0: 'HatClaimB.onePartyNS_not_sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:84:0: HatPair.share_tendsto_half_of_pairNS : ∀ (κ : ProbabilityTheory.Kernel HatPair.JointInput HatPair.Output)
+  [ProbabilityTheory.IsMarkovKernel κ],
+  HatPair.PairNS κ →
+    ∀ᵐ (p : HatPair.Hats × HatPair.Output) ∂HatPair.law (κ.comap HatPair.gameInput HatPair.measurable_gameInput),
+      Filter.Tendsto (fun n => HatPair.share n p) Filter.atTop (nhds (1 / 2))
+info: HatPaper.lean:85:0: 'HatPair.share_tendsto_half_of_pairNS' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:86:0: HatPair.model_pairNS : HatPair.PairNS HatPair.model
+info: HatPaper.lean:87:0: 'HatPair.model_pairNS' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:88:0: HatPair.not_iIndepFun_win : ¬ProbabilityTheory.iIndepFun HatPair.win (HatPair.law HatPair.along)
+info: HatPaper.lean:89:0: 'HatPair.not_iIndepFun_win' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:92:0: @HatChoice.finite_losers : ∀ {g : HatChoice.Hats → HatChoice.Hats},
+  HatChoice.IsChoice g → ∀ (x : HatChoice.Hats), {j | HatChoice.guess g j (HatChoice.seen x j) ≠ x j}.Finite
+info: HatPaper.lean:93:0: 'HatChoice.finite_losers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:96:0: @HatChoice.representatives_not_nullMeasurable : ∀ {G : Set HatChoice.Hats},
+  (∀ (x : HatChoice.Hats), ∃! y, y ∈ G ∧ HatChoice.Tail y x) → ¬MeasureTheory.NullMeasurableSet G HatChoice.fair
+info: HatPaper.lean:97:0: 'HatChoice.representatives_not_nullMeasurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:98:0: @HatChoice.ioMap_not_measurable : ∀ {g : HatChoice.Hats → HatChoice.Hats},
+  HatChoice.IsChoice g →
+    ¬Measurable (HatChoice.ioMap g) ∧
+      ¬AEMeasurable (HatChoice.ioMap g) (MeasureTheory.Measure.map (fun x j => HatChoice.seen x j) HatChoice.fair)
+info: HatPaper.lean:99:0: 'HatChoice.ioMap_not_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:102:0: HatInclusion.family_fails_kernel_holds : (∃ e,
+    e.NoSignalling ∧
+      (∃ f, e = HatInclusion.detModel f ∧ Bell.FunctionalNS f) ∧
+        (∀ (x : HatGame.Seq), ∀ᵐ (a : HatGame.Seq) ∂e.law (HatGame.tails x), {k | a k ≠ x k}.Finite) ∧
+          (∀ (x : HatGame.Seq),
+              (e.law (HatGame.tails x))
+                  {a | Filter.Tendsto (fun n => ↑(HatGame.numWinners n (x, a)) / ↑n) Filter.atTop (nhds (1 / 2))} =
+                0) ∧
+            ¬Measurable e.law ∧ ¬AEMeasurable (fun x => e.law (HatGame.tails x)) HatGame.coin) ∧
+  ∀ (e : HatGame.Model),
+    e.NoSignalling →
+      ∀ (hm : Measurable e.law),
+        ∀ᵐ (p : HatGame.Seq × HatGame.Seq) ∂e.game ⋯,
+          Filter.Tendsto (fun n => ↑(HatGame.numWinners n p) / ↑n) Filter.atTop (nhds (1 / 2))
+info: HatPaper.lean:103:0: 'HatInclusion.family_fails_kernel_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:106:0: HatMixed.mixed_models : (∃ g, HatChoice.IsChoice g) ∧
+  ∀ (g : HatChoice.Hats → HatChoice.Hats),
+    HatChoice.IsChoice g →
+      ∀ m ∈ {HatMixed.dModel g, HatMixed.eModel g},
+        m.NoSignalling ∧
+          (∀ (x : HatGame.Seq), ∀ᵐ (a : HatGame.Seq) ∂m.law (HatGame.tails x), {k | a k ≠ x k}.Finite) ∧
+            (∀ (x : HatGame.Seq),
+                (m.law (HatGame.tails x))
+                    {a | Filter.Tendsto (fun n => ↑(HatGame.numWinners n (x, a)) / ↑n) Filter.atTop (nhds (1 / 2))} =
+                  0) ∧
+              ¬Measurable m.law ∧ ¬AEMeasurable (fun x => m.law (HatGame.tails x)) HatGame.coin
+info: HatPaper.lean:107:0: 'HatMixed.mixed_models' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:110:0: @R3.H3.independence_iff_acyclic : ∀ {V : Type u_1} (sees : V → V → Prop),
+  [R3.H3.Acyclic sees,
+      ∀ (κ : ProbabilityTheory.Kernel (V → Bool) (V → Bool)),
+        ProbabilityTheory.IsMarkovKernel κ → R3.H3.FlipNoSig sees κ → R3.H3.winLaw κ = R3.H3.hats V,
+      ∀ (κ : ProbabilityTheory.Kernel (V → Bool) (V → Bool)),
+        ProbabilityTheory.IsMarkovKernel κ → R3.H3.NoSig sees κ → R3.H3.winLaw κ = R3.H3.hats V,
+      ∀ (f : (V → Bool) → V → Bool) (hf : R3.H3.IsStrategy sees f), R3.H3.winLaw (R3.H3.det f ⋯) = R3.H3.hats V].TFAE
+info: HatPaper.lean:111:0: 'R3.H3.independence_iff_acyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:114:0: @R4.CARD.Qwee.limit_iff_bounded_cliques : ∀ {V : Type u_1} [Countable V] [Infinite V] {sees : V → V → Prop},
+  (∀ (i : V), ¬sees i i) →
+    [∃ k, ∀ (C : Finset V), R3.H3.MutualClique sees C → C.card ≤ k,
+        ∀ (κ : ProbabilityTheory.Kernel (V → Bool) (V → Bool)),
+          ProbabilityTheory.IsMarkovKernel κ →
+            R3.H3.FlipNoSig sees κ →
+              ∀ (u : ℕ → V),
+                Function.Injective u →
+                  ∀ᵐ (p : (V → Bool) × (V → Bool)) ∂R3.H3.play κ,
+                    Filter.Tendsto (fun n => ↑(R3.H3.winCount u n p) / ↑n) Filter.atTop (nhds (1 / 2)),
+        ∀ (κ : ProbabilityTheory.Kernel (V → Bool) (V → Bool)),
+          ProbabilityTheory.IsMarkovKernel κ →
+            R3.H3.NoSig sees κ →
+              ∀ (u : ℕ → V),
+                Function.Bijective u →
+                  ∀ᵐ (p : (V → Bool) × (V → Bool)) ∂R3.H3.play κ,
+                    Filter.Tendsto (fun n => ↑(R3.H3.winCount u n p) / ↑n) Filter.atTop (nhds (1 / 2)),
+        ∀ (f : (V → Bool) → V → Bool),
+          R3.H3.IsStrategy sees f →
+            ∀ (u : ℕ → V),
+              Function.Bijective u →
+                ∃ x, Filter.Tendsto (fun n => ↑(R3.H3.winCount u n (x, f x)) / ↑n) Filter.atTop (nhds (1 / 2))].TFAE
+info: HatPaper.lean:115:0: 'R4.CARD.Qwee.limit_iff_bounded_cliques' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:118:0: @R4.CARD.X91o.meanSquare_iff : ∀ {V : Type u_1} {sees : V → V → Prop},
+  (∀ (i : V), ¬sees i i) →
+    ∀ (u : ℕ → V),
+      Function.Injective u →
+        ((∀ (κ : ProbabilityTheory.Kernel (V → Bool) (V → Bool)),
+            ProbabilityTheory.IsMarkovKernel κ →
+              R3.H3.NoSig sees κ →
+                Filter.Tendsto
+                  (fun n => ∫ (p : (V → Bool) × (V → Bool)), (↑(R3.H3.winCount u n p) / ↑n - 1 / 2) ^ 2 ∂R3.H3.play κ)
+                  Filter.atTop (nhds 0)) ↔
+          Filter.Tendsto (fun n => R3.H3.gramMax sees (Finset.image u (Finset.range n)) / ↑n ^ 2) Filter.atTop (nhds 0))
+info: HatPaper.lean:119:0: 'R4.CARD.X91o.meanSquare_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:120:0: @R4.CARD.X91o.modelMax_bounds : ∀ {V : Type u_1} {sees : V → V → Prop},
+  (∀ (i : V), ¬sees i i) →
+    ∀ (A : Finset V),
+      2 / Real.pi * R3.H3.gramMax sees A ≤ R3.H3.modelMax sees A ∧ R3.H3.modelMax sees A ≤ R3.H3.gramMax sees A
+info: HatPaper.lean:121:0: 'R4.CARD.X91o.modelMax_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:124:0: R4.CARD.Pxez.all_players_nonmeasurable : ∃ g,
+  HatChoice.IsChoice g ∧
+    ∀ (k : ℕ),
+      ¬MeasureTheory.NullMeasurableSet {x | HatChoice.guess g k (HatChoice.seen x k) = true} HatGame.coin ∧
+        ¬MeasureTheory.NullMeasurableSet {x | HatChoice.guess g k (HatChoice.seen x k) = x k} HatGame.coin
+info: HatPaper.lean:125:0: 'R4.CARD.Pxez.all_players_nonmeasurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:128:0: @R4.CARD.Pair.share_tendsto_half_pair : ∀ {V : Type u_1} {sees : V → V → Prop},
+  (∀ (i : V), ¬sees i i) →
+    ∀ (k : ℕ),
+      (∀ (C : Finset V), R3.H3.MutualClique sees C → C.card ≤ k) →
+        ∀ (κ : ProbabilityTheory.Kernel (V → Bool) (V → Bool)) [ProbabilityTheory.IsMarkovKernel κ],
+          R3.H3L.Pair.FlipNoSig2 sees κ →
+            ∀ (u : ℕ → V),
+              Function.Injective u →
+                ∀ᵐ (p : (V → Bool) × (V → Bool)) ∂R3.H3.play κ,
+                  Filter.Tendsto (fun n => ↑(R3.H3.winCount u n p) / ↑n) Filter.atTop (nhds (1 / 2))
+info: HatPaper.lean:129:0: 'R4.CARD.Pair.share_tendsto_half_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:132:0: HatGame.share_tendsto_half_of_aemeasurable : ∀ (e : HatGame.Model),
+  e.TailNoSignalling →
+    AEMeasurable (fun x => e.law (HatGame.tails x)) HatGame.coin →
+      ∃ κ,
+        ProbabilityTheory.IsMarkovKernel κ ∧
+          (∀ᵐ (x : HatGame.Seq) ∂HatGame.coin, κ x = e.law (HatGame.tails x)) ∧
+            MeasureTheory.Measure.map HatGame.winners (HatGame.coin.compProd κ) = HatGame.coin ∧
+              ∀ᵐ (p : HatGame.Seq × HatGame.Seq) ∂HatGame.coin.compProd κ,
+                Filter.Tendsto (fun n => (∑ j ∈ Finset.range n, if p.2 j = p.1 j then 1 else 0) / ↑n) Filter.atTop
+                  (nhds (1 / 2))
+info: HatPaper.lean:133:0: 'HatGame.share_tendsto_half_of_aemeasurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:136:0: @R4.H4.Series.almost_sure_iff_summable : ∀ {V : Type u_1} {sees : V → V → Prop} {u : ℕ → V},
+  Function.Injective u →
+    ((∀ (κ : ProbabilityTheory.Kernel (V → Bool) (V → Bool)),
+        ProbabilityTheory.IsMarkovKernel κ →
+          R3.H3.NoSig sees κ →
+            ∀ᵐ (p : (V → Bool) × (V → Bool)) ∂R3.H3.play κ,
+              Filter.Tendsto (fun n => ↑(R3.H3.winCount u n p) / ↑n) Filter.atTop (nhds (1 / 2))) ↔
+      ∀ (δ : ℝ), 0 < δ → Summable fun r => R4.H4.Series.dev sees u r δ)
+info: HatPaper.lean:137:0: 'R4.H4.Series.almost_sure_iff_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:138:0: @R4.H4.Series.all_or_never : ∀ {V : Type u_1} {sees : V → V → Prop} {u : ℕ → V},
+  Function.Injective u →
+    (∀ (κ : ProbabilityTheory.Kernel (V → Bool) (V → Bool)),
+        ProbabilityTheory.IsMarkovKernel κ →
+          R3.H3.NoSig sees κ →
+            ∀ᵐ (p : (V → Bool) × (V → Bool)) ∂R3.H3.play κ,
+              Filter.Tendsto (fun n => ↑(R3.H3.winCount u n p) / ↑n) Filter.atTop (nhds (1 / 2))) ∨
+      ∃ κ,
+        ProbabilityTheory.IsMarkovKernel κ ∧
+          R3.H3.NoSig sees κ ∧
+            ∀ᵐ (p : (V → Bool) × (V → Bool)) ∂R3.H3.play κ,
+              ¬Filter.Tendsto (fun n => ↑(R3.H3.winCount u n p) / ↑n) Filter.atTop (nhds (1 / 2))
+info: HatPaper.lean:139:0: 'R4.H4.Series.all_or_never' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:142:0: @R4.H4.Blocks.blocks_iff : ∀ {V : Type u_1} {ι : Type u_2} {sees : V → V → Prop} {b : V → ι},
+  R4.H4.Tail.CycleBreaking sees b →
+    (∀ (v w : V), v ≠ w → b v = b w → sees v w) →
+      ∀ {u : ℕ → V},
+        Function.Injective u →
+          ((∀ (κ : ProbabilityTheory.Kernel (V → Bool) (V → Bool)),
+              ProbabilityTheory.IsMarkovKernel κ →
+                R3.H3.NoSig sees κ →
+                  ∀ᵐ (p : (V → Bool) × (V → Bool)) ∂R3.H3.play κ,
+                    Filter.Tendsto (fun n => ↑(R3.H3.winCount u n p) / ↑n) Filter.atTop (nhds (1 / 2))) ↔
+            ∀ (δ : ℝ), 0 < δ → δ ≤ 1 → Summable fun r => (1 / 2) ^ R4.H4.Blocks.coverNum b u r δ)
+info: HatPaper.lean:143:0: 'R4.H4.Blocks.blocks_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:146:0: R4.H4.Family.meanSquare_without_almostSure : Filter.Tendsto
+    (fun n => R3.H3.modelMax (R4.H4.Family.SameBlock R4.H4.Family.slow) (Finset.image id (Finset.range n)) / ↑n ^ 2)
+    Filter.atTop (nhds 0) ∧
+  ∃ κ,
+    ProbabilityTheory.IsMarkovKernel κ ∧
+      R3.H3.NoSig (R4.H4.Family.SameBlock R4.H4.Family.slow) κ ∧
+        ∀ᵐ (p : (ℕ → Bool) × (ℕ → Bool)) ∂R3.H3.play κ,
+          ¬Filter.Tendsto (fun n => ↑(R3.H3.winCount id n p) / ↑n) Filter.atTop (nhds (1 / 2))
+info: HatPaper.lean:147:0: 'R4.H4.Family.meanSquare_without_almostSure' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:148:0: R4.H4.Family.almostSure_with_unbounded_cliques : (∀ (κ : ProbabilityTheory.Kernel (ℕ → Bool) (ℕ → Bool)),
+    ProbabilityTheory.IsMarkovKernel κ →
+      R3.H3.NoSig (R4.H4.Family.SameBlock R4.H4.Family.fast) κ →
+        ∀ᵐ (p : (ℕ → Bool) × (ℕ → Bool)) ∂R3.H3.play κ,
+          Filter.Tendsto (fun n => ↑(R3.H3.winCount id n p) / ↑n) Filter.atTop (nhds (1 / 2))) ∧
+  ∀ (k : ℕ), ∃ C, R3.H3.MutualClique (R4.H4.Family.SameBlock R4.H4.Family.fast) C ∧ k < C.card
+info: HatPaper.lean:149:0: 'R4.H4.Family.almostSure_with_unbounded_cliques' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:152:0: HatBridge.multiParty_suffices_oneParty_does_not : (∀
+    (κ : ProbabilityTheory.Kernel HatClaimB.JointInput HatClaimB.Output),
+    ProbabilityTheory.IsMarkovKernel κ →
+      HatClaimB.MultiPartyNS κ →
+        ∀ᵐ (p : HatClaimB.Hats × HatClaimB.Output) ∂HatClaimB.play κ,
+          Filter.Tendsto (fun n => HatClaimB.share n p) Filter.atTop (nhds (1 / 2))) ∧
+  ∃ κ,
+    ProbabilityTheory.IsMarkovKernel κ ∧
+      HatClaimB.OnePartyNS κ ∧
+        ¬∀ᵐ (p : HatClaimB.Hats × HatClaimB.Output) ∂HatClaimB.play κ,
+            Filter.Tendsto (fun n => HatClaimB.share n p) Filter.atTop (nhds (1 / 2))
+info: HatPaper.lean:153:0: 'HatBridge.multiParty_suffices_oneParty_does_not' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:156:0: @HatLadder.multi_pair : ∀ {κ : ProbabilityTheory.Kernel HatPair.JointInput HatPair.Output},
+  HatClaimB.MultiPartyNS κ → HatPair.PairNS κ
+info: HatPaper.lean:157:0: 'HatLadder.multi_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:158:0: @HatLadder.pair_one : ∀ {κ : ProbabilityTheory.Kernel HatPair.JointInput HatPair.Output},
+  HatPair.PairNS κ → HatClaimB.OnePartyNS κ
+info: HatPaper.lean:159:0: 'HatLadder.pair_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:160:0: HatLadder.one_not_pair : ∃ κ,
+  ProbabilityTheory.IsMarkovKernel κ ∧
+    HatClaimB.OnePartyNS κ ∧
+      ¬HatPair.PairNSAlong (κ.comap HatPair.gameInput HatPair.measurable_gameInput) ∧ ¬HatPair.PairNS κ
+info: HatPaper.lean:161:0: 'HatLadder.one_not_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:162:0: HatLadder.pair_not_multi : ∃ κ,
+  ProbabilityTheory.IsMarkovKernel κ ∧ HatPair.PairNS κ ∧ ¬HatClaimB.GameTailNS κ ∧ ¬HatClaimB.MultiPartyNS κ
+info: HatPaper.lean:163:0: 'HatLadder.pair_not_multi' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:166:0: @R3.H3.win_laws_exactly : ∀ {V : Type u_1} (sees : V → V → Prop) (μ : MeasureTheory.Measure (V → Bool))
+  [MeasureTheory.IsProbabilityMeasure μ],
+  (∃ κ, ProbabilityTheory.IsMarkovKernel κ ∧ R3.H3.NoSig sees κ ∧ R3.H3.winLaw κ = μ) ↔ R3.H3.SightSym sees μ
+info: HatPaper.lean:167:0: 'R3.H3.win_laws_exactly' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:170:0: @R3.H3.each_model_iff_uniform : ∀ {V : Type u_1} {sees : V → V → Prop} (u : ℕ → V),
+  Function.Injective u →
+    ((∀ (κ : ProbabilityTheory.Kernel (V → Bool) (V → Bool)),
+        ProbabilityTheory.IsMarkovKernel κ →
+          R3.H3.NoSig sees κ →
+            Filter.Tendsto (fun n => R3.H3.meanSquare κ (Finset.image u (Finset.range n)) / ↑n ^ 2) Filter.atTop
+              (nhds 0)) ↔
+      Filter.Tendsto (fun n => R3.H3.modelMax sees (Finset.image u (Finset.range n)) / ↑n ^ 2) Filter.atTop (nhds 0))
+info: HatPaper.lean:171:0: 'R3.H3.each_model_iff_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:174:0: @R3.H3L.Enum.exists_block_enumeration_image : ∀ {V : Type u_1} [inst : DecidableEq V] [Countable V] [Infinite V]
+  (adj : V → V → Prop),
+  (∀ (N : ℕ), ∃ C, N ≤ C.card ∧ ∀ i ∈ C, ∀ j ∈ C, i ≠ j → adj i j) →
+    ∃ u B n,
+      Function.Bijective u ∧
+        StrictMono n ∧
+          (∀ (k l : ℕ), k ≠ l → Disjoint (B k) (B l)) ∧
+            (∀ (k : ℕ), ∀ i ∈ B k, ∀ j ∈ B k, i ≠ j → adj i j) ∧
+              (∀ (k : ℕ), B k ⊆ Finset.image u (Finset.range (n k))) ∧ ∀ (k : ℕ), 4 * (n k - (B k).card) ≤ n k
+info: HatPaper.lean:175:0: 'R3.H3L.Enum.exists_block_enumeration_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:178:0: R5.H5.Box.exists_law_without_box : (∃ κ,
+    ProbabilityTheory.IsMarkovKernel κ ∧ R3.H3.NoSig R5.H5.Box.sees4 κ ∧ R3.H3.winLaw κ = R5.H5.Box.tiedLaw) ∧
+  ∀ (β : ProbabilityTheory.Kernel (Fin 4 → Fin 4 → Bool) (Fin 4 → Bool)),
+    ProbabilityTheory.IsMarkovKernel β →
+      R5.H5.Box.BoxNoSig R5.H5.Box.sees4 β → R3.H3.winLaw (R5.H5.Box.onColours β) ≠ R5.H5.Box.tiedLaw
+info: HatPaper.lean:179:0: 'R5.H5.Box.exists_law_without_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:182:0: R5.H5.Box.box_tied_le : ∀ (β : ProbabilityTheory.Kernel (Fin 4 → Fin 4 → Bool) (Fin 4 → Bool))
+  [ProbabilityTheory.IsMarkovKernel β],
+  R5.H5.Box.BoxNoSig R5.H5.Box.sees4 β → (R3.H3.winLaw (R5.H5.Box.onColours β)).real R5.H5.Box.tied ≤ 3 / 4
+info: HatPaper.lean:183:0: 'R5.H5.Box.box_tied_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:184:0: R5.H5.Box.swap_tied : (R3.H3.winLaw (R5.H5.Box.onColours (R5.H5.Box.strategyBox R5.H5.Box.swap ⋯))).real
+    R5.H5.Box.tied =
+  3 / 4
+info: HatPaper.lean:185:0: 'R5.H5.Box.swap_tied' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:188:0: R5.H5.Mutual.no_mutual_criterion : (¬∃ C,
+      ∀ (sees : ℕ → ℕ → Prop),
+        (∀ (i : ℕ), ¬sees i i) → (R5.H5.Mutual.KernelLimit sees ↔ C fun i j => sees i j ∧ sees j i)) ∧
+  ¬∃ C,
+      ∀ (sees : ℕ → ℕ → Prop), (∀ (i : ℕ), ¬sees i i) → (R5.H5.Mutual.BoxLimit sees ↔ C fun i j => sees i j ∧ sees j i)
+info: HatPaper.lean:189:0: 'R5.H5.Mutual.no_mutual_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:192:0: @R5.H5L.FullBox.exists_fullBox_of_nested : ∀ {V : Type u_1} [Fintype V] {sees : V → V → Prop},
+  R5.H5L.FullBox.Nested sees →
+    ∀ (κ : ProbabilityTheory.Kernel (V → Bool) (V → Bool)) [ProbabilityTheory.IsMarkovKernel κ],
+      R3.H3.NoSig sees κ →
+        ∃ P,
+          (∀ (a : (j : V) → R5.H5L.FullBox.View sees j), MeasureTheory.IsProbabilityMeasure (P a)) ∧
+            R5.H5L.FullBox.FullNoSig sees P ∧ ∀ (x : V → Bool), P (R5.H5L.FullBox.view sees x) = κ x
+info: HatPaper.lean:193:0: 'R5.H5L.FullBox.exists_fullBox_of_nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:196:0: @R5.H5L.BoxLimit.box_limit_iff_bounded_cliques : ∀ {V : Type u_1} {sees : V → V → Prop} [Countable V] [Infinite V],
+  (∀ (i : V), ¬sees i i) →
+    ((∃ k, ∀ (C : Finset V), R3.H3.MutualClique sees C → C.card ≤ k) ↔
+      ∀ (β : ProbabilityTheory.Kernel (V → V → Bool) (V → Bool)),
+        ProbabilityTheory.IsMarkovKernel β →
+          R5.H5.Box.BoxNoSig sees β →
+            ∀ (u : ℕ → V),
+              Function.Bijective u →
+                ∀ᵐ (p : (V → Bool) × (V → Bool)) ∂R3.H3.play (R5.H5.Box.onColours β),
+                  Filter.Tendsto (fun n => ↑(R3.H3.winCount u n p) / ↑n) Filter.atTop (nhds (1 / 2)))
+info: HatPaper.lean:197:0: 'R5.H5L.BoxLimit.box_limit_iff_bounded_cliques' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:200:0: R5.H5L.Rank.tensor_all_win : ∀ (t : ℕ),
+  ∃ f,
+    R3.H3.IsStrategy (R5.H5L.Rank.tsees t) f ∧
+      (1 / 2) ^ 3 ^ t ≤ (R3.H3.hats (Fin t → Fin 7)).real {x | ∀ (j : Fin t → Fin 7), f x j = x j}
+info: HatPaper.lean:201:0: 'R5.H5L.Rank.tensor_all_win' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:202:0: R5.H5L.Rank.tsees_no_mutual : ∀ (t : ℕ) (j i : Fin t → Fin 7), ¬(R5.H5L.Rank.tsees t j i ∧ R5.H5L.Rank.tsees t i j)
+info: HatPaper.lean:203:0: 'R5.H5L.Rank.tsees_no_mutual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:206:0: @R6.H6.Max.modelMax_eq_iff : ∀ {V : Type u_1} [inst : Fintype V] (G : SimpleGraph V),
+  R3.H3.modelMax (R6.H6.Colour.seesC G) Finset.univ = 3 * ↑(Fintype.card V) ^ 2 ↔ G.Colorable 3
+info: HatPaper.lean:207:0: 'R6.H6.Max.modelMax_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:210:0: @R6.H6L.ExtendReader.extendable_iff_no_obstruction : ∀ {V : Type u_1} [inst : Fintype V] (sees : V → V → Prop),
+  R6.H6L.ExtendReader.Extendable sees ↔ ¬R6.H6L.ExtendReader.ObsA sees ∧ ¬R6.H6L.ExtendReader.ObsB sees
+info: HatPaper.lean:211:0: 'R6.H6L.ExtendReader.extendable_iff_no_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:214:0: @R4.H4.Tail.model_tail_le : ∀ {V : Type u_1} {ι : Type u_2} {sees : V → V → Prop} {b : V → ι},
+  R4.H4.Tail.CycleBreaking sees b →
+    ∀ (κ : ProbabilityTheory.Kernel (V → Bool) (V → Bool)) [ProbabilityTheory.IsMarkovKernel κ],
+      R3.H3.NoSig sees κ →
+        ∀ (A : Finset V) {x : ℝ},
+          0 ≤ x →
+            (R3.H3.play κ).real {p | x ≤ |2 * ↑{i ∈ A | p.2 i = p.1 i}.card - ↑A.card|} ≤
+              2 * Real.exp (-x ^ 2 / (2 * ↑(R4.H4.Tail.sqSizes A b)))
+info: HatPaper.lean:215:0: 'R4.H4.Tail.model_tail_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:218:0: R4.H4L.Blocks.guess_isStrategy : ∀ (b : ℕ → ℕ) (hb : ∀ (k : ℕ), 0 < b k),
+  R3.H3.IsStrategy (R4.H4L.Blocks.Sees b hb) (R4.H4L.Blocks.guess b hb)
+info: HatPaper.lean:219:0: 'R4.H4L.Blocks.guess_isStrategy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:220:0: R4.H4L.Blocks.wins_guess : ∀ (b : ℕ → ℕ) (hb : ∀ (k : ℕ), 0 < b k) (x : ℕ → Bool),
+  R3.H3.wins (x, R4.H4L.Blocks.guess b hb x) = fun m => R4.H4L.Blocks.good b (R4.H4L.Blocks.blk b hb m) x
+info: HatPaper.lean:221:0: 'R4.H4L.Blocks.wins_guess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:222:0: R4.H4L.Blocks.good_law : ∀ (b : ℕ → ℕ),
+  (∀ (k : ℕ), 0 < b k) → MeasureTheory.Measure.map (fun x k => R4.H4L.Blocks.good b k x) (R3.H3.hats ℕ) = HatGame.coin
+info: HatPaper.lean:223:0: 'R4.H4L.Blocks.good_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:226:0: R4.H4L.Blocks.no_limit_of_fraction : ∀ (b : ℕ → ℕ) (hb : ∀ (k : ℕ), 0 < b k) (c : ℝ),
+  0 < c →
+    (∃ᶠ (k : ℕ) in Filter.atTop, c * ↑(R4.H4L.Blocks.start b (k + 1)) ≤ ↑(b k)) →
+      ∀ᵐ (x : ℕ → Bool) ∂R3.H3.hats ℕ, ¬∃ L, Filter.Tendsto (R4.H4L.Blocks.share b hb x) Filter.atTop (nhds L)
+info: HatPaper.lean:227:0: 'R4.H4L.Blocks.no_limit_of_fraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:228:0: R4.H4L.Blocks.slow_blocks_no_limit : Filter.Tendsto
+    (fun k => ↑(R4.H4L.Blocks.slowSize k) / ↑(R4.H4L.Blocks.start R4.H4L.Blocks.slowSize k)) Filter.atTop (nhds 0) ∧
+  ∀ᵐ (x : ℕ → Bool) ∂R3.H3.hats ℕ,
+    ¬∃ L, Filter.Tendsto (R4.H4L.Blocks.share R4.H4L.Blocks.slowSize R4.H4L.Blocks.slowSize_pos x) Filter.atTop (nhds L)
+info: HatPaper.lean:229:0: 'R4.H4L.Blocks.slow_blocks_no_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:232:0: R4.H4L.Blocks.share_tendsto_half_of_summable : ∀ (b : ℕ → ℕ) (hb : ∀ (k : ℕ), 0 < b k),
+  (∀ (c : ℝ),
+      0 < c → Summable fun K => Real.exp (-c * ↑(R4.H4L.Blocks.start b K) ^ 2 / ∑ k ∈ Finset.range K, ↑(b k) ^ 2)) →
+    ∀ᵐ (x : ℕ → Bool) ∂R3.H3.hats ℕ, Filter.Tendsto (R4.H4L.Blocks.share b hb x) Filter.atTop (nhds (1 / 2))
+info: HatPaper.lean:233:0: 'R4.H4L.Blocks.share_tendsto_half_of_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:234:0: R4.H4L.Blocks.share_tendsto_half_of_bounded : ∀ (b : ℕ → ℕ) (hb : ∀ (k : ℕ), 0 < b k) (B : ℕ),
+  (∀ (k : ℕ), b k ≤ B) →
+    ∀ᵐ (x : ℕ → Bool) ∂R3.H3.hats ℕ, Filter.Tendsto (R4.H4L.Blocks.share b hb x) Filter.atTop (nhds (1 / 2))
+info: HatPaper.lean:235:0: 'R4.H4L.Blocks.share_tendsto_half_of_bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:236:0: R4.H4L.Blocks.share_tendsto_half_of_polynomial : ∀ (b : ℕ → ℕ) (hb : ∀ (k : ℕ), 0 < b k) (p c₁ c₂ : ℝ),
+  0 ≤ p →
+    0 < c₁ →
+      (∀ (k : ℕ), c₁ * (↑k + 1) ^ p ≤ ↑(b k)) →
+        (∀ (k : ℕ), ↑(b k) ≤ c₂ * (↑k + 1) ^ p) →
+          ∀ᵐ (x : ℕ → Bool) ∂R3.H3.hats ℕ, Filter.Tendsto (R4.H4L.Blocks.share b hb x) Filter.atTop (nhds (1 / 2))
+info: HatPaper.lean:237:0: 'R4.H4L.Blocks.share_tendsto_half_of_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:240:0: R4.H4L.Family.not_summable : ¬Summable fun r =>
+    (1 / 2) ^ R4.H4L.Family.coverNum (R4.H4L.Family.label fun r => Nat.log 2 (Nat.log 2 r)) id r 1
+info: HatPaper.lean:241:0: 'R4.H4L.Family.not_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:242:0: @R4.H4L.Family.summable : ∀ {δ : ℝ},
+  0 < δ → δ ≤ 1 → Summable fun r => (1 / 2) ^ R4.H4L.Family.coverNum (R4.H4L.Family.label fun r => Nat.log 2 r) id r δ
+info: HatPaper.lean:243:0: 'R4.H4L.Family.summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:246:0: @R3.H3L.Gauss.gauss_sign_mul : ∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℝ E]
+  [inst_2 : FiniteDimensional ℝ E] [inst_3 : MeasurableSpace E] [BorelSpace E] (v w : E),
+  ‖v‖ = 1 →
+    ∫ (g : E), (if 0 < inner ℝ v g then 1 else -1) * inner ℝ w g ∂ProbabilityTheory.stdGaussian E =
+      √(2 / Real.pi) * inner ℝ v w
+info: HatPaper.lean:247:0: 'R3.H3L.Gauss.gauss_sign_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:248:0: @R3.H3L.Gauss.gauss_sq : ∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℝ E]
+  [inst_2 : FiniteDimensional ℝ E] [inst_3 : MeasurableSpace E] [BorelSpace E] (w : E),
+  ∫ (g : E), inner ℝ w g ^ 2 ∂ProbabilityTheory.stdGaussian E = ‖w‖ ^ 2
+info: HatPaper.lean:249:0: 'R3.H3L.Gauss.gauss_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:250:0: @R3.H3L.Gauss.gauss_hyperplane : ∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℝ E]
+  [inst_2 : FiniteDimensional ℝ E] [inst_3 : MeasurableSpace E] [BorelSpace E] (v : E),
+  v ≠ 0 → (ProbabilityTheory.stdGaussian E) {g | inner ℝ v g = 0} = 0
+info: HatPaper.lean:251:0: 'R3.H3L.Gauss.gauss_hyperplane' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:254:0: R4.H4.Law.winnersLaw_not_sightSym : ¬R3.H3.SightSym R4.H4.Law.blind R4.H4.Law.winnersLaw
+info: HatPaper.lean:255:0: 'R4.H4.Law.winnersLaw_not_sightSym' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:256:0: R4.H4.Law.equalHats_marginal : ∀ (i : Bool), MeasureTheory.Measure.map (fun x => x i) R4.H4.Law.equalHats = HatGame.fair
+info: HatPaper.lean:257:0: 'R4.H4.Law.equalHats_marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:258:0: R4.H4L.Law.equal_hats_not_sightSym : MeasureTheory.IsProbabilityMeasure R4.H4L.Law.rho ∧
+  (∀ (i : Bool), MeasureTheory.Measure.map (fun x => x i) R4.H4L.Law.rho = HatGame.fair) ∧
+    R3.H3.IsStrategy (fun x x_1 => False) R4.H4L.Law.f ∧
+      ¬R3.H3.SightSym (fun x x_1 => False)
+          (MeasureTheory.Measure.map R3.H3.wins
+            (MeasureTheory.Measure.map (fun x => (x, R4.H4L.Law.f x)) R4.H4L.Law.rho))
+info: HatPaper.lean:259:0: 'R4.H4L.Law.equal_hats_not_sightSym' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:262:0: R8.COORD.PairFair.exists_fair_pairs_not_aemeasurable : ∃ law,
+  (∀ (x : ℕ → Bool), MeasureTheory.IsProbabilityMeasure (law x)) ∧
+    (∀ (F : Finset ℕ),
+        F.card ≤ 2 →
+          ∀ (x : ℕ → Bool),
+            MeasureTheory.Measure.map F.restrict (law x) = MeasureTheory.Measure.map F.restrict (R3.H3.hats ℕ)) ∧
+      ¬AEMeasurable law (R3.H3.hats ℕ)
+info: HatPaper.lean:263:0: 'R8.COORD.PairFair.exists_fair_pairs_not_aemeasurable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:266:0: @R4.H4L.PairWeak.share_tendsto_half_pairMarginals : ∀ {V : Type u_1}
+  (law : (V → Bool) → MeasureTheory.Measure (V → Bool)) [∀ (x : V → Bool), MeasureTheory.IsProbabilityMeasure (law x)]
+  {sees : V → V → Prop},
+  (∀ (i : V), ¬sees i i) →
+    ∀ (k : ℕ),
+      (∀ (C : Finset V), R3.H3.MutualClique sees C → C.card ≤ k) →
+        R4.H4L.PairWeak.PairMeas law →
+          R4.H4L.PairWeak.PairNoSig sees law →
+            ∀ (u : ℕ → V),
+              Function.Injective u →
+                ∀ᵐ (x : V → Bool) ∂R3.H3.hats V,
+                  ∀ᵐ (a : V → Bool) ∂law x,
+                    Filter.Tendsto (fun n => ↑(R3.H3.winCount u n (x, a)) / ↑n) Filter.atTop (nhds (1 / 2))
+info: HatPaper.lean:267:0: 'R4.H4L.PairWeak.share_tendsto_half_pairMarginals' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:270:0: @R3.H3.sq_sum_le : ∀ {V : Type u_1} {Ω : Type u_2} [inst : MeasurableSpace Ω] {P : MeasureTheory.Measure Ω}
+  [MeasureTheory.IsProbabilityMeasure P] {sees : V → V → Prop} {s : V → Ω → ℝ},
+  (∀ (i : V), Measurable (s i)) →
+    (∀ (i : V) (ω : Ω), |s i ω| = 1) →
+      (∀ (i j : V), i ≠ j → ¬(sees i j ∧ sees j i) → ∫ (ω : Ω), s i ω * s j ω ∂P = 0) →
+        ∀ (k : ℕ) (A : Finset V),
+          (∀ C ⊆ A, R3.H3.MutualClique sees C → C.card ≤ k) →
+            ∫ (ω : Ω), (∑ i ∈ A, s i ω) ^ 2 ∂P ≤ 4 * ↑A.card ^ (2 - 2 / 2 ^ k)
+info: HatPaper.lean:271:0: 'R3.H3.sq_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:274:0: @R3.H3L.Theta.theta_sq_le_gramMax : ∀ {V : Type u_1} (sees : V → V → Prop) (A : Finset V),
+  R3.H3L.Theta.theta sees A ^ 2 ≤ R3.H3.gramMax sees A
+info: HatPaper.lean:275:0: 'R3.H3L.Theta.theta_sq_le_gramMax' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:276:0: @R3.H3L.Theta.gramMax_le_card_mul_theta : ∀ {V : Type u_1} (sees : V → V → Prop) (A : Finset V),
+  R3.H3.gramMax sees A ≤ ↑A.card * R3.H3L.Theta.theta sees A
+info: HatPaper.lean:277:0: 'R3.H3L.Theta.gramMax_le_card_mul_theta' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:280:0: @R3.H3L.Finite.chain_win_pattern : ∀ {n : ℕ} (B : R3.H3L.Finite.ChainBox n) (w : R3.H3L.Finite.Cfg n),
+  (∑ x, ∑ a, if ∀ (k : Fin n), decide (a k = x k) = w k then B.q x a else 0) / 2 ^ n = (1 / 2) ^ n
+info: HatPaper.lean:281:0: 'R3.H3L.Finite.chain_win_pattern' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:282:0: @R3.H3L.Finite.parity_wins_iff : ∀ {n : ℕ} (c : ZMod 2) (x : Fin n → ZMod 2) (j : Fin n),
+  R3.H3L.Finite.parity c x j = x j ↔ ∑ k, x k = c
+info: HatPaper.lean:283:0: 'R3.H3L.Finite.parity_wins_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:284:0: @R3.H3L.Finite.parity_half : ∀ {n : ℕ}, 0 < n → ∀ (c : ZMod 2), 2 * {x | ∑ k, x k = c}.card = 2 ^ n
+info: HatPaper.lean:285:0: 'R3.H3L.Finite.parity_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:288:0: @R6.H6L.AllWin.quarter_iff_colorable : ∀ {V : Type u_1} [Fintype V] {G : SimpleGraph V} [Nonempty V],
+  (∃ κ,
+      ProbabilityTheory.IsMarkovKernel κ ∧
+        R3.H3.NoSig (R6.H6L.AllWin.seesW G) κ ∧
+          (R3.H3.winLaw κ).real {w | ∀ (p : R6.H6L.AllWin.Pl V), w p = true} = 1 / 4) ↔
+    G.Colorable 3
+info: HatPaper.lean:289:0: 'R6.H6L.AllWin.quarter_iff_colorable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:292:0: R6.H6.Star.no_mutual_formula : ¬∃ Φ,
+    ∀ (sees : Fin 5 → Fin 5 → Prop),
+      (∀ (i : Fin 5), ¬sees i i) → R3.H3.modelMax sees Finset.univ = Φ fun i j => sees i j ∧ sees j i
+info: HatPaper.lean:293:0: 'R6.H6.Star.no_mutual_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:296:0: @R6.H6L.LinSym.same_winLaws_iff : ∀ {V : Type u_1} (s t : V → V → Prop),
+  (∀ (μ : MeasureTheory.Measure (V → Bool)),
+      MeasureTheory.IsProbabilityMeasure μ → (R6.H6L.LinSym.IsWinLaw s μ ↔ R6.H6L.LinSym.IsWinLaw t μ)) ↔
+    ∀ (S : Finset V), R6.H6L.LinSym.SelfSeen s S ↔ R6.H6L.LinSym.SelfSeen t S
+info: HatPaper.lean:297:0: 'R6.H6L.LinSym.same_winLaws_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:300:0: @R8.H8D.Count.exists_kernel_without_box : ∀ {V : Type u_1} {sees : V → V → Prop},
+  R8.H8D.Count.ObsA sees ∨ R8.H8D.Count.ObsB sees →
+    ∃ κ,
+      ProbabilityTheory.IsMarkovKernel κ ∧
+        R8.H8D.Count.NoSig sees ⇑κ ∧
+          ∀ (P : (V → V → Bool) → MeasureTheory.Measure (V → Bool)), ¬R8.H8D.Count.Extends sees P ⇑κ
+info: HatPaper.lean:301:0: 'R8.H8D.Count.exists_kernel_without_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:304:0: @R8.H8D.Family.family_extendable_iff : ∀ {V : Type u_1} [Countable V] (sees : V → V → Prop),
+  (∀ (κ : (V → Bool) → MeasureTheory.Measure (V → Bool)),
+      (∀ (x : V → Bool), MeasureTheory.IsProbabilityMeasure (κ x)) →
+        R8.H8D.Count.NoSig sees κ → ∃ P, R8.H8D.Count.Extends sees P κ) ↔
+    ¬R8.H8D.Count.ObsA sees ∧ ¬R8.H8D.Count.ObsB sees
+info: HatPaper.lean:305:0: 'R8.H8D.Family.family_extendable_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:308:0: @R8.H8F.Cored.kernel_extendable_iff : ∀ {V : Type u_1} [Countable V] (sees : V → V → Prop),
+  (∀ (κ : ProbabilityTheory.Kernel (V → Bool) (V → Bool)),
+      ProbabilityTheory.IsMarkovKernel κ →
+        R8.H8D.Count.NoSig sees ⇑κ → ∃ β, ProbabilityTheory.IsMarkovKernel β ∧ R8.H8D.Count.Extends sees ⇑β ⇑κ) ↔
+    ¬R8.H8D.Count.ObsA sees ∧ ¬R8.H8D.Count.ObsB sees
+info: HatPaper.lean:309:0: 'R8.H8F.Cored.kernel_extendable_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:312:0: R8.H8F.Cored.chain_kernel_extends : ∀ (κ : ProbabilityTheory.Kernel (ℕ → Bool) (ℕ → Bool))
+  [ProbabilityTheory.IsMarkovKernel κ],
+  R8.H8D.Count.NoSig (fun j i => j < i) ⇑κ →
+    ∃ β, ProbabilityTheory.IsMarkovKernel β ∧ R8.H8D.Count.Extends (fun j i => j < i) ⇑β ⇑κ
+info: HatPaper.lean:313:0: 'R8.H8F.Cored.chain_kernel_extends' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:314:0: @R8.H8F.Cored.kernel_extends_of_nested : ∀ {V : Type u_1} [Countable V] {sees : V → V → Prop},
+  (∀ (k l : V), (∀ (i : V), sees k i → sees l i) ∨ ∀ (i : V), sees l i → sees k i) →
+    ∀ (κ : ProbabilityTheory.Kernel (V → Bool) (V → Bool)) [ProbabilityTheory.IsMarkovKernel κ],
+      R8.H8D.Count.NoSig sees ⇑κ → ∃ β, ProbabilityTheory.IsMarkovKernel β ∧ R8.H8D.Count.Extends sees ⇑β ⇑κ
+info: HatPaper.lean:315:0: 'R8.H8F.Cored.kernel_extends_of_nested' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:318:0: R8.H8G.Box.exists_box : ∀ (V : Type u_1) [Countable V] [Nonempty V],
+  ∃ β,
+    ProbabilityTheory.IsMarkovKernel β ∧
+      R5.H5.Box.BoxNoSig (fun j i => j ≠ i) β ∧
+        (R3.H3.winLaw (R5.H5.Box.onColours β)) {fun x => true} = 2⁻¹ ∧
+          (R3.H3.winLaw (R5.H5.Box.onColours β)) {fun x => false} = 2⁻¹
+info: HatPaper.lean:319:0: 'R8.H8G.Box.exists_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:320:0: @R8.H8G.Box.box_winLaw : ∀ {V : Type u_1} [inst : Countable V] [Nonempty V],
+  R3.H3.winLaw (R5.H5.Box.onColours (R8.H8G.Box.box V)) =
+    (2⁻¹ • MeasureTheory.Measure.dirac fun x => true) + 2⁻¹ • MeasureTheory.Measure.dirac fun x => false
+info: HatPaper.lean:321:0: 'R8.H8G.Box.box_winLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:322:0: @R8.H8G.Box.box_noSig_set : ∀ {V : Type u_1} [inst : Countable V] (U : Set V) (y y' : V → V → Bool),
+  (∀ j ∈ U, ∀ (i : V), j ≠ i → y j i = y' j i) →
+    MeasureTheory.Measure.map U.domRestrict ((R8.H8G.Box.box V) y) =
+      MeasureTheory.Measure.map U.domRestrict ((R8.H8G.Box.box V) y')
+info: HatPaper.lean:323:0: 'R8.H8G.Box.box_noSig_set' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:326:0: @R8.H8A.Bridge.kernel_extends_iff_no_obstruction : ∀ {V : Type u_1} [Fintype V] (sees : V → V → Prop),
+  R8.H8A.Bridge.KernelExtends sees ↔ ¬R6.H6L.Extend.ObsA sees ∧ ¬R6.H6L.Extend.ObsB sees
+info: HatPaper.lean:327:0: 'R8.H8A.Bridge.kernel_extends_iff_no_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:330:0: @R8.H8C.Gap.modelMax_le_sub_three : ∀ {V : Type u_1} {G : SimpleGraph V} [inst : Fintype V],
+  ¬G.Colorable 3 → R3.H3.modelMax (R6.H6.Colour.seesC G) Finset.univ ≤ 3 * ↑(Fintype.card V) ^ 2 - 3
+info: HatPaper.lean:331:0: 'R8.H8C.Gap.modelMax_le_sub_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:332:0: @R8.H8C.Gap.strategy_attains_iff_colourable : ∀ {V : Type u_1} [inst : Fintype V] (G : SimpleGraph V),
+  (∃ f,
+      R3.H3.IsStrategy (R6.H6.Colour.seesC G) f ∧
+        ∫ (x : V × Fin 3 → Bool), (∑ p, R3.H3.sgn p (R3.H3.wins (x, f x))) ^ 2 ∂R3.H3.hats (V × Fin 3) =
+          3 * ↑(Fintype.card V) ^ 2) ↔
+    G.Colorable 3
+info: HatPaper.lean:333:0: 'R8.H8C.Gap.strategy_attains_iff_colourable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:336:0: @R8.H8C.Gap.approx_decides : ∀ {V : Type u_1} {G : SimpleGraph V} [inst : Fintype V] (r : ℝ),
+  |r - R3.H3.modelMax (R6.H6.Colour.seesC G) Finset.univ| < 3 / 2 →
+    (3 * ↑(Fintype.card V) ^ 2 - 3 / 2 < r ↔ G.Colorable 3)
+info: HatPaper.lean:337:0: 'R8.H8C.Gap.approx_decides' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:340:0: @R8.H8G.Classical.cofinite_win_null : ∀ {V : Type u_1} {Λ : Type u_2} [inst : MeasurableSpace Λ]
+  (ρ : MeasureTheory.Measure Λ) [Infinite V] {sees : V → V → Prop},
+  (∀ (i : V), ¬sees i i) →
+    ∀ {f : Λ → (V → Bool) → V → Bool},
+      (Measurable fun p => f p.1 p.2) →
+        (∀ (l : Λ) (j : V) (x y : V → Bool), (∀ (i : V), sees j i → x i = y i) → f l x j = f l y j) →
+          (ρ.prod (R3.H3.hats V)) {p | {j | f p.1 p.2 j ≠ p.2 j}.Finite} = 0
+info: HatPaper.lean:341:0: 'R8.H8G.Classical.cofinite_win_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:344:0: @R8.H8G.Classical.box_not_mixture : ∀ {V : Type u_1} {Λ : Type u_2} [inst : MeasurableSpace Λ]
+  (ρ : MeasureTheory.Measure Λ) [MeasureTheory.IsProbabilityMeasure ρ] [inst_2 : Countable V] [Infinite V]
+  {sees : V → V → Prop},
+  (∀ (i : V), ¬sees i i) →
+    ∀ {f : Λ → (V → Bool) → V → Bool},
+      (Measurable fun p => f p.1 p.2) →
+        (∀ (l : Λ) (j : V) (x y : V → Bool), (∀ (i : V), sees j i → x i = y i) → f l x j = f l y j) →
+          ¬∀ᵐ (x : V → Bool) ∂R3.H3.hats V,
+              (R5.H5.Box.onColours (R8.H8G.Box.box V)) x = MeasureTheory.Measure.map (fun l => f l x) ρ
+info: HatPaper.lean:345:0: 'R8.H8G.Classical.box_not_mixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:348:0: @R8.H8G.Classical.pair_not_classical : ∀ {V : Type u_1} {Λ : Type u_2} [inst : MeasurableSpace Λ]
+  (ρ : MeasureTheory.Measure Λ) [MeasureTheory.IsProbabilityMeasure ρ] [inst_2 : Countable V] [Infinite V] {a b : V},
+  a ≠ b →
+    ∀ {g h : Λ × (V → Bool) → Bool},
+      Measurable g →
+        Measurable h →
+          ¬∀ (u v : V → Bool),
+              MeasureTheory.Measure.map (fun w => (w a, w b)) ((R8.H8G.Box.box V) (R8.H8G.Classical.told b u v)) =
+                MeasureTheory.Measure.map (fun l => (g (l, u), h (l, v))) ρ
+info: HatPaper.lean:349:0: 'R8.H8G.Classical.pair_not_classical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:352:0: @R8.H8G.Classical.finite_classical : ∀ {V : Type u_1} [inst : Countable V] [Nonempty V] (F : Finset V),
+  ∃ f,
+    R3.H3.IsStrategy (fun j i => j ≠ i) f ∧
+      (R3.H3.IsStrategy (fun j i => j ≠ i) fun x => R8.H8G.Box.opp (f x)) ∧
+        ∀ (x : V → Bool),
+          MeasureTheory.Measure.map F.restrict ((R5.H5.Box.onColours (R8.H8G.Box.box V)) x) =
+            MeasureTheory.Measure.map F.restrict
+              (2⁻¹ • MeasureTheory.Measure.dirac (f x) + 2⁻¹ • MeasureTheory.Measure.dirac (R8.H8G.Box.opp (f x)))
+info: HatPaper.lean:353:0: 'R8.H8G.Classical.finite_classical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:356:0: @R8.H8G.Classical.choice_mixture : ∀ {V : Type u_1} [inst : Countable V] [Infinite V],
+  ∃ f,
+    (∀ (j : V) (x y : V → Bool), (∀ (i : V), j ≠ i → x i = y i) → f x j = f y j) ∧
+      (∀ (x : V → Bool), f x = x ∨ f x = R8.H8G.Box.opp x) ∧
+        (∀ (x : V → Bool),
+            (R5.H5.Box.onColours (R8.H8G.Box.box V)) x =
+              2⁻¹ • MeasureTheory.Measure.dirac (f x) + 2⁻¹ • MeasureTheory.Measure.dirac (R8.H8G.Box.opp (f x))) ∧
+          ¬Measurable f
+info: HatPaper.lean:357:0: 'R8.H8G.Classical.choice_mixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:360:0: R8.H8E.UnitInterval.pair_share_half : ∀ (κ : ProbabilityTheory.Kernel (ℕ → ↑unitInterval) (ℕ → Bool))
+  [ProbabilityTheory.IsMarkovKernel κ],
+  R8.H8E.UnitInterval.PairNS ⇑κ →
+    ∀ᵐ (p :
+      ↑unitInterval ×
+        (ℕ →
+          Bool)) ∂MeasureTheory.volume.compProd (κ.comap R8.H8E.UnitInterval.told R8.H8E.UnitInterval.measurable_told),
+      Filter.Tendsto (R8.H8E.UnitInterval.share p.1 p.2) Filter.atTop (nhds (1 / 2))
+info: HatPaper.lean:361:0: 'R8.H8E.UnitInterval.pair_share_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:362:0: R8.H8E.UnitInterval.multi_share_half : ∀ (κ : ProbabilityTheory.Kernel (ℕ → ↑unitInterval) (ℕ → Bool))
+  [ProbabilityTheory.IsMarkovKernel κ],
+  R8.H8E.UnitInterval.MultiPartyNS ⇑κ →
+    ∀ᵐ (p :
+      ↑unitInterval ×
+        (ℕ →
+          Bool)) ∂MeasureTheory.volume.compProd (κ.comap R8.H8E.UnitInterval.told R8.H8E.UnitInterval.measurable_told),
+      Filter.Tendsto (R8.H8E.UnitInterval.share p.1 p.2) Filter.atTop (nhds (1 / 2))
+info: HatPaper.lean:363:0: 'R8.H8E.UnitInterval.multi_share_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:366:0: R8.H8E.UnitInterval.oneParty_not_enough : ∃ κ,
+  ProbabilityTheory.IsMarkovKernel κ ∧
+    R8.H8E.UnitInterval.OnePartyNS ⇑κ ∧
+      (∀ (y : ℕ → ↑unitInterval) (k : ℕ) (b : Bool), (κ y) {a | a k = b} = 1 / 2) ∧
+        (∀ (x0 : ↑unitInterval),
+            (κ (R8.H8E.UnitInterval.told x0))
+                {a | Filter.Tendsto (R8.H8E.UnitInterval.share x0 a) Filter.atTop (nhds (1 / 2))} =
+              0) ∧
+          ¬∀ᵐ (p :
+              ↑unitInterval ×
+                (ℕ →
+                  Bool)) ∂MeasureTheory.volume.compProd
+                (κ.comap R8.H8E.UnitInterval.told R8.H8E.UnitInterval.measurable_told),
+              Filter.Tendsto (R8.H8E.UnitInterval.share p.1 p.2) Filter.atTop (nhds (1 / 2))
+info: HatPaper.lean:367:0: 'R8.H8E.UnitInterval.oneParty_not_enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:370:0: R8.H8E.UnitInterval.family_fails : ∃ e,
+  (∀ (y : ℕ → ↑unitInterval), MeasureTheory.IsProbabilityMeasure (e y)) ∧
+    R8.H8E.UnitInterval.MultiPartyNS e ∧
+      (∀ (x0 : ↑unitInterval),
+          ∀ᵐ (a : ℕ → Bool) ∂e (R8.H8E.UnitInterval.told x0), {j | ¬R8.H8E.UnitInterval.Correct x0 a j}.Finite) ∧
+        (∀ (x0 : ↑unitInterval),
+            (e (R8.H8E.UnitInterval.told x0))
+                {a | Filter.Tendsto (R8.H8E.UnitInterval.share x0 a) Filter.atTop (nhds (1 / 2))} =
+              0) ∧
+          ¬Measurable e
+info: HatPaper.lean:371:0: 'R8.H8E.UnitInterval.family_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:374:0: R8.H8E.UnitInterval.single_output_measurability_not_enough : ∃ e,
+  (∀ (y : ℕ → ↑unitInterval), MeasureTheory.IsProbabilityMeasure (e y)) ∧
+    R8.H8E.UnitInterval.MultiPartyNS e ∧
+      (∀ (y : ℕ → ↑unitInterval) (k : ℕ) (b : Bool), (e y) {a | a k = b} = 1 / 2) ∧
+        ∀ (x0 : ↑unitInterval),
+          (e (R8.H8E.UnitInterval.told x0))
+              {a | Filter.Tendsto (R8.H8E.UnitInterval.share x0 a) Filter.atTop (nhds (1 / 2))} =
+            0
+info: HatPaper.lean:375:0: 'R8.H8E.UnitInterval.single_output_measurability_not_enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:378:0: R8.H8H.Bits.registered_clauses : ∀ (κ : ProbabilityTheory.Kernel (ℕ → R8.H8H.Bits.Seq) R8.H8H.Bits.Seq)
+  [ProbabilityTheory.IsMarkovKernel κ],
+  R8.H8H.Bits.NoSignalling κ →
+    ((∀ (j : ℕ), (R8.H8H.Bits.law κ) {p | R8.H8H.Core.R R8.H8H.Bits.Win j p = 1} = 1 / 2) ∧
+        ∀ (n : ℕ),
+          ∫ (p : R8.H8H.Bits.Seq × R8.H8H.Bits.Seq),
+              ∑ j ∈ Finset.range n, R8.H8H.Core.R R8.H8H.Bits.Win j p ∂R8.H8H.Bits.law κ =
+            ↑n / 2) ∧
+      (MeasureTheory.Martingale (R8.H8H.Core.S R8.H8H.Bits.Win)
+            (R8.H8H.Core.G R8.H8H.Bits.Win R8.H8H.Bits.measurableSet_win) (R8.H8H.Bits.law κ) ∧
+          ∀ (n : ℕ) (p : R8.H8H.Bits.Seq × R8.H8H.Bits.Seq),
+            |R8.H8H.Core.S R8.H8H.Bits.Win (n + 1) p - R8.H8H.Core.S R8.H8H.Bits.Win n p| = 1) ∧
+        (∀ (n : ℕ) (u : ℝ),
+            1 ≤ n →
+              0 < u →
+                (R8.H8H.Bits.law κ).real {p | u ≤ R8.H8H.Core.S R8.H8H.Bits.Win n p} ≤
+                  2 * Real.exp (-u ^ 2 / (2 * ↑n))) ∧
+          ∀ᵐ (p : R8.H8H.Bits.Seq × R8.H8H.Bits.Seq) ∂R8.H8H.Bits.law κ,
+            Filter.Tendsto (fun n => (∑ j ∈ Finset.range n, R8.H8H.Core.R R8.H8H.Bits.Win j p) / ↑n) Filter.atTop
+              (nhds (1 / 2))
+info: HatPaper.lean:379:0: 'R8.H8H.Bits.registered_clauses' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:382:0: R8.H8H.Bits.pattern_law : ∀ (κ : ProbabilityTheory.Kernel (ℕ → R8.H8H.Bits.Seq) R8.H8H.Bits.Seq)
+  [ProbabilityTheory.IsMarkovKernel κ],
+  R8.H8H.Bits.NoSignalling κ →
+    ∀ (F : Finset ℕ) (ε : ℕ → Bool), (R8.H8H.Bits.law κ) {p | ∀ j ∈ F, R8.H8H.Bits.Win j p ↔ ε j = true} = 2⁻¹ ^ F.card
+info: HatPaper.lean:383:0: 'R8.H8H.Bits.pattern_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:386:0: R8.H8H.Interval.registered_game : ∀ (κ : ProbabilityTheory.Kernel (ℕ+ → ↑unitInterval) (ℕ+ → Bool))
+  [ProbabilityTheory.IsMarkovKernel κ],
+  R8.H8H.Interval.NoSignalling κ →
+    ((∀ (j : ℕ), (R8.H8H.Interval.gameLaw κ) {p | R8.H8H.Core.R R8.H8H.Interval.WinAt j p = 1} = 1 / 2) ∧
+        ∀ (n : ℕ),
+          ∫ (p : ↑unitInterval × (ℕ+ → Bool)),
+              ∑ j ∈ Finset.range n, R8.H8H.Core.R R8.H8H.Interval.WinAt j p ∂R8.H8H.Interval.gameLaw κ =
+            ↑n / 2) ∧
+      (MeasureTheory.Martingale (R8.H8H.Core.S R8.H8H.Interval.WinAt)
+            (R8.H8H.Core.G R8.H8H.Interval.WinAt R8.H8H.Interval.measurableSet_winAt) (R8.H8H.Interval.gameLaw κ) ∧
+          ∀ (n : ℕ) (p : ↑unitInterval × (ℕ+ → Bool)),
+            |R8.H8H.Core.S R8.H8H.Interval.WinAt (n + 1) p - R8.H8H.Core.S R8.H8H.Interval.WinAt n p| = 1) ∧
+        (∀ (n : ℕ) (u : ℝ),
+            1 ≤ n →
+              0 < u →
+                (R8.H8H.Interval.gameLaw κ).real {p | u ≤ R8.H8H.Core.S R8.H8H.Interval.WinAt n p} ≤
+                  2 * Real.exp (-u ^ 2 / (2 * ↑n))) ∧
+          ∀ᵐ (p : ↑unitInterval × (ℕ+ → Bool)) ∂R8.H8H.Interval.gameLaw κ,
+            Filter.Tendsto (fun n => (∑ j ∈ Finset.range n, R8.H8H.Core.R R8.H8H.Interval.WinAt j p) / ↑n) Filter.atTop
+              (nhds (1 / 2))
+info: HatPaper.lean:387:0: 'R8.H8H.Interval.registered_game' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:390:0: R8.H8H.Interval.pattern_game : ∀ (κ : ProbabilityTheory.Kernel (ℕ+ → ↑unitInterval) (ℕ+ → Bool))
+  [ProbabilityTheory.IsMarkovKernel κ],
+  R8.H8H.Interval.NoSignalling κ →
+    ∀ (F : Finset ℕ) (ε : ℕ → Bool),
+      (R8.H8H.Interval.gameLaw κ) {p | ∀ j ∈ F, R8.H8H.Interval.WinAt j p ↔ ε j = true} = 2⁻¹ ^ F.card
+info: HatPaper.lean:391:0: 'R8.H8H.Interval.pattern_game' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:394:0: R8.H8H.Interval.games_agree : ∀ (t : ↑unitInterval) (a : ℕ+ → Bool) (j : ℕ),
+  R8.H8E.UnitInterval.told t j = R8.H8H.Interval.received t j.succPNat ∧
+    (R8.H8E.UnitInterval.Correct t (fun i => a i.succPNat) j ↔ R8.H8H.Interval.Wins j.succPNat (t, a))
+info: HatPaper.lean:395:0: 'R8.H8H.Interval.games_agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:396:0: R8.H8H.Interval.volume_uniform : MeasureTheory.Measure.map (fun t => ↑t) MeasureTheory.volume =
+  MeasureTheory.volume.restrict {t | 0 ≤ t ∧ t ≤ 1}
+info: HatPaper.lean:397:0: 'R8.H8H.Interval.volume_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:400:0: R8.COORD.Forward.forward_game : ∀ (κ : ProbabilityTheory.Kernel (ℕ+ → ↑unitInterval) (ℕ+ → Bool))
+  [ProbabilityTheory.IsMarkovKernel κ],
+  MeasureTheory.Measure.map (fun p => (R8.H8E.UnitInterval.real p.1, fun k => p.2 k.natPred))
+        (R8.H8H.Bits.law (R8.H8H.Interval.onBits (R8.H8H.Interval.renumber κ))) =
+      R8.H8H.Interval.gameLaw κ ∧
+    ∀ᵐ (p : R8.H8H.Bits.Seq × R8.H8H.Bits.Seq) ∂R8.H8H.Bits.law (R8.H8H.Interval.onBits (R8.H8H.Interval.renumber κ)),
+      ∀ (j : ℕ),
+        R8.H8E.UnitInterval.real (R8.H8H.Bits.told p.1 j) =
+            R8.H8H.Interval.received (R8.H8E.UnitInterval.real p.1) j.succPNat ∧
+          (R8.H8H.Bits.Win j p ↔ R8.H8H.Interval.WinAt j (R8.H8E.UnitInterval.real p.1, fun k => p.2 k.natPred))
+info: HatPaper.lean:401:0: 'R8.COORD.Forward.forward_game' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:402:0: R8.COORD.Forward.pullback_noSignalling : ∀ (κ : ProbabilityTheory.Kernel (ℕ+ → ↑unitInterval) (ℕ+ → Bool)),
+  R8.H8H.Interval.NoSignalling κ → R8.H8H.Bits.NoSignalling (R8.H8H.Interval.onBits (R8.H8H.Interval.renumber κ))
+info: HatPaper.lean:403:0: 'R8.COORD.Forward.pullback_noSignalling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:406:0: R8.COORD.Forward.real_expansion : ∀ᵐ (x : ℕ → Bool) ∂R8.H8H.Bits.hats,
+  HasSum (fun j => (if x j = true then 1 else 0) / 2 ^ (j + 1)) ↑(R8.H8E.UnitInterval.real x)
+info: HatPaper.lean:407:0: 'R8.COORD.Forward.real_expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:408:0: R8.COORD.Forward.real_shift : ∀ᵐ (x : ℕ → Bool) ∂R8.H8H.Bits.hats,
+  ∀ (k : ℕ), R8.H8E.UnitInterval.orbit (R8.H8E.UnitInterval.real x) k = R8.H8E.UnitInterval.real fun i => x (k + i)
+info: HatPaper.lean:409:0: 'R8.COORD.Forward.real_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:410:0: R8.COORD.Forward.real_uniform : MeasureTheory.Measure.map R8.H8E.UnitInterval.real R8.H8H.Bits.hats =
+  MeasureTheory.volume
+info: HatPaper.lean:411:0: 'R8.COORD.Forward.real_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:414:0: R8.COORD.Concord.density_bits : ∀ (κ : ProbabilityTheory.Kernel (ℕ → R8.H8H.Bits.Seq) R8.H8H.Bits.Seq)
+  [ProbabilityTheory.IsMarkovKernel κ],
+  R8.H8H.Bits.NoSignalling κ →
+    ∀ (n : ℕ),
+      1 ≤ n →
+        ∀ (δ : ℝ),
+          0 ≤ δ →
+            (R8.H8H.Bits.law κ).real
+                {p | δ ≤ |(∑ j ∈ Finset.range n, R8.H8H.Core.R R8.H8H.Bits.Win j p) / ↑n - 1 / 2|} ≤
+              2 * Real.exp (-2 * ↑n * δ ^ 2)
+info: HatPaper.lean:415:0: 'R8.COORD.Concord.density_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:416:0: R8.COORD.Concord.density_game : ∀ (κ : ProbabilityTheory.Kernel (ℕ+ → ↑unitInterval) (ℕ+ → Bool))
+  [ProbabilityTheory.IsMarkovKernel κ],
+  R8.H8H.Interval.NoSignalling κ →
+    ∀ (n : ℕ),
+      1 ≤ n →
+        ∀ (δ : ℝ),
+          0 ≤ δ →
+            (R8.H8H.Interval.gameLaw κ).real
+                {p | δ ≤ |(∑ j ∈ Finset.range n, R8.H8H.Core.R R8.H8H.Interval.WinAt j p) / ↑n - 1 / 2|} ≤
+              2 * Real.exp (-2 * ↑n * δ ^ 2)
+info: HatPaper.lean:417:0: 'R8.COORD.Concord.density_game' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:420:0: R8.COORD.Concord.orbit_uniform : ∀ (n : ℕ),
+  MeasureTheory.Measure.map (fun t => R8.H8E.UnitInterval.orbit t n) MeasureTheory.volume = MeasureTheory.volume
+info: HatPaper.lean:421:0: 'R8.COORD.Concord.orbit_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:422:0: R8.COORD.Concord.received_uniform : ∀ (k : ℕ+),
+  MeasureTheory.Measure.map (fun t => R8.H8H.Interval.received t k) MeasureTheory.volume = MeasureTheory.volume
+info: HatPaper.lean:423:0: 'R8.COORD.Concord.received_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:426:0: R8.COORD.Series.integrable_S_bits : ∀ (κ : ProbabilityTheory.Kernel (ℕ → R8.H8H.Bits.Seq) R8.H8H.Bits.Seq)
+  [ProbabilityTheory.IsMarkovKernel κ],
+  R8.H8H.Bits.NoSignalling κ → ∀ (n : ℕ), MeasureTheory.Integrable (R8.H8H.Core.S R8.H8H.Bits.Win n) (R8.H8H.Bits.law κ)
+info: HatPaper.lean:427:0: 'R8.COORD.Series.integrable_S_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:428:0: R8.COORD.Series.integrable_S_game : ∀ (κ : ProbabilityTheory.Kernel (ℕ+ → ↑unitInterval) (ℕ+ → Bool))
+  [ProbabilityTheory.IsMarkovKernel κ],
+  R8.H8H.Interval.NoSignalling κ →
+    ∀ (n : ℕ), MeasureTheory.Integrable (R8.H8H.Core.S R8.H8H.Interval.WinAt n) (R8.H8H.Interval.gameLaw κ)
+info: HatPaper.lean:429:0: 'R8.COORD.Series.integrable_S_game' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:432:0: R8.COORD.Series.ser_hasSum : ∀ (x : ℕ → Bool),
+  HasSum (fun j => (if x j = true then 1 else 0) / 2 ^ (j + 1)) ↑(R8.COORD.Series.ser x)
+info: HatPaper.lean:433:0: 'R8.COORD.Series.ser_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:434:0: R8.COORD.Series.forward_series : ∀ (κ : ProbabilityTheory.Kernel (ℕ+ → ↑unitInterval) (ℕ+ → Bool))
+  [ProbabilityTheory.IsMarkovKernel κ],
+  MeasureTheory.Measure.map (fun p => (R8.COORD.Series.ser p.1, fun k => p.2 k.natPred))
+        (R8.H8H.Bits.law (R8.COORD.Series.onSer (R8.H8H.Interval.renumber κ))) =
+      R8.H8H.Interval.gameLaw κ ∧
+    ∀ᵐ (p : R8.H8H.Bits.Seq × R8.H8H.Bits.Seq) ∂R8.H8H.Bits.law (R8.COORD.Series.onSer (R8.H8H.Interval.renumber κ)),
+      ∀ (j : ℕ),
+        R8.COORD.Series.ser (R8.H8H.Bits.told p.1 j) = R8.H8H.Interval.received (R8.COORD.Series.ser p.1) j.succPNat ∧
+          (R8.H8H.Bits.Win j p ↔ R8.H8H.Interval.WinAt j (R8.COORD.Series.ser p.1, fun k => p.2 k.natPred))
+info: HatPaper.lean:435:0: 'R8.COORD.Series.forward_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:436:0: R8.COORD.Series.series_noSignalling : ∀ (κ : ProbabilityTheory.Kernel (ℕ+ → ↑unitInterval) (ℕ+ → Bool)),
+  R8.H8H.Interval.NoSignalling κ → R8.H8H.Bits.NoSignalling (R8.COORD.Series.onSer (R8.H8H.Interval.renumber κ))
+info: HatPaper.lean:437:0: 'R8.COORD.Series.series_noSignalling' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:438:0: R8.COORD.Series.registered_series : ∀ (κ : ProbabilityTheory.Kernel (ℕ+ → ↑unitInterval) (ℕ+ → Bool))
+  [ProbabilityTheory.IsMarkovKernel κ],
+  R8.H8H.Interval.NoSignalling κ →
+    R8.H8H.Bits.NoSignalling (R8.COORD.Series.onSer (R8.H8H.Interval.renumber κ)) ∧
+      MeasureTheory.Measure.map (fun p => (R8.COORD.Series.ser p.1, fun k => p.2 k.natPred))
+            (R8.H8H.Bits.law (R8.COORD.Series.onSer (R8.H8H.Interval.renumber κ))) =
+          R8.H8H.Interval.gameLaw κ ∧
+        ∀ᵐ (p :
+          R8.H8H.Bits.Seq × R8.H8H.Bits.Seq) ∂R8.H8H.Bits.law (R8.COORD.Series.onSer (R8.H8H.Interval.renumber κ)),
+          ∀ (j : ℕ),
+            R8.COORD.Series.ser (R8.H8H.Bits.told p.1 j) =
+                R8.H8H.Interval.received (R8.COORD.Series.ser p.1) j.succPNat ∧
+              (R8.H8H.Bits.Win j p ↔ R8.H8H.Interval.WinAt j (R8.COORD.Series.ser p.1, fun k => p.2 k.natPred))
+info: HatPaper.lean:439:0: 'R8.COORD.Series.registered_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:442:0: @R8.COORD.Match.noSig_match : ∀ {V : Type u_1} (sees : V → V → Prop)
+  (κ : ProbabilityTheory.Kernel (V → Bool) (V → Bool)), R3.H3.NoSig sees κ ↔ R8.H8D.Count.NoSig sees fun x => κ x
+info: HatPaper.lean:443:0: 'R8.COORD.Match.noSig_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:444:0: @R8.COORD.Match.boxNoSig_match : ∀ {V : Type u_1} (sees : V → V → Prop)
+  (β : ProbabilityTheory.Kernel (V → V → Bool) (V → Bool)),
+  R5.H5.Box.BoxNoSig sees β ↔ R8.H8D.Count.BoxNoSig sees fun y => β y
+info: HatPaper.lean:445:0: 'R8.COORD.Match.boxNoSig_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:446:0: @R8.COORD.Match.extends_match : ∀ {V : Type u_1} (sees : V → V → Prop)
+  (β : ProbabilityTheory.Kernel (V → V → Bool) (V → Bool)) (κ : ProbabilityTheory.Kernel (V → Bool) (V → Bool)),
+  (R8.H8D.Count.Extends sees (fun y => β y) fun x => κ x) ↔
+    ProbabilityTheory.IsMarkovKernel β ∧ R5.H5.Box.BoxNoSig sees β ∧ R5.H5.Box.onColours β = κ
+info: HatPaper.lean:447:0: 'R8.COORD.Match.extends_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:450:0: @R9.I9.Code.colorable_iff_linear_iff_code : ∀ {V : Type u_1} [inst : Fintype V] [Nonempty V] {G : SimpleGraph V},
+  (G.Colorable 3 ↔ R9.I9.Code.LinIndexCode2 (R6.H6L.AllWin.seesW G)) ∧
+    (R9.I9.Code.LinIndexCode2 (R6.H6L.AllWin.seesW G) ↔ R9.I9.Code.IndexCode2 (R6.H6L.AllWin.seesW G))
+info: HatPaper.lean:451:0: 'R9.I9.Code.colorable_iff_linear_iff_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:452:0: @R9.I9.Code.colorable_of_code : ∀ {V : Type u_1} [Fintype V] [Nonempty V] {G : SimpleGraph V},
+  R9.I9.Code.IndexCode2 (R6.H6L.AllWin.seesW G) → G.Colorable 3
+info: HatPaper.lean:453:0: 'R9.I9.Code.colorable_of_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:454:0: @R9.I9.Code.linear_of_colorable : ∀ {V : Type u_1} [inst : Fintype V] {G : SimpleGraph V},
+  G.Colorable 3 → R9.I9.Code.LinIndexCode2 (R6.H6L.AllWin.seesW G)
+info: HatPaper.lean:455:0: 'R9.I9.Code.linear_of_colorable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:456:0: @R9.I9.Code.code_of_linear : ∀ {V : Type u_1} [inst : Fintype V] {sees : V → V → Prop},
+  R9.I9.Code.LinIndexCode2 sees → R9.I9.Code.IndexCode2 sees
+info: HatPaper.lean:457:0: 'R9.I9.Code.code_of_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:460:0: @R9.I9.Code.strategy_of_code : ∀ {V : Type u_1} [Finite V] {sees : V → V → Prop},
+  R9.I9.Code.IndexCode2 sees → ∃ f, R3.H3.IsStrategy sees f ∧ 1 / 4 ≤ (R3.H3.hats V).real {x | ∀ (p : V), f x p = x p}
+info: HatPaper.lean:461:0: 'R9.I9.Code.strategy_of_code' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:464:0: R8.H8H.Bits.tail_bound : ∀ (κ : ProbabilityTheory.Kernel (ℕ → R8.H8H.Bits.Seq) R8.H8H.Bits.Seq)
+  [ProbabilityTheory.IsMarkovKernel κ],
+  R8.H8H.Bits.NoSignalling κ →
+    ∀ (n : ℕ) (u : ℝ),
+      0 ≤ u → (R8.H8H.Bits.law κ).real {p | u ≤ R8.H8H.Core.S R8.H8H.Bits.Win n p} ≤ Real.exp (-u ^ 2 / (2 * ↑n))
+info: HatPaper.lean:465:0: 'R8.H8H.Bits.tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:466:0: R8.H8H.Interval.tail_bound : ∀ (κ : ProbabilityTheory.Kernel (ℕ → ↑unitInterval) (ℕ → Bool))
+  [ProbabilityTheory.IsMarkovKernel κ],
+  R8.H8E.UnitInterval.MultiPartyNS ⇑κ →
+    ∀ (n : ℕ) (u : ℝ),
+      0 ≤ u →
+        (R8.H8H.Interval.law κ).real {p | u ≤ R8.H8H.Core.S R8.H8H.Interval.Win n p} ≤ Real.exp (-u ^ 2 / (2 * ↑n))
+info: HatPaper.lean:467:0: 'R8.H8H.Interval.tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:468:0: @R6.H6L.AllWin.all_win_le_quarter : ∀ {V : Type u_1} [Fintype V] {G : SimpleGraph V} [Nonempty V]
+  (κ : ProbabilityTheory.Kernel (R6.H6L.AllWin.Pl V → Bool) (R6.H6L.AllWin.Pl V → Bool))
+  [ProbabilityTheory.IsMarkovKernel κ],
+  R3.H3.NoSig (R6.H6L.AllWin.seesW G) κ → (R3.H3.winLaw κ).real {w | ∀ (p : R6.H6L.AllWin.Pl V), w p = true} ≤ 1 / 4
+info: HatPaper.lean:469:0: 'R6.H6L.AllWin.all_win_le_quarter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:470:0: @R6.H6L.AllWin.strategy_quarter_iff_colorable : ∀ {V : Type u_1} [Fintype V] {G : SimpleGraph V} [Nonempty V],
+  (∃ f,
+      R3.H3.IsStrategy (R6.H6L.AllWin.seesW G) f ∧
+        (R3.H3.hats (R6.H6L.AllWin.Pl V)).real {x | ∀ (p : R6.H6L.AllWin.Pl V), f x p = x p} = 1 / 4) ↔
+    G.Colorable 3
+info: HatPaper.lean:471:0: 'R6.H6L.AllWin.strategy_quarter_iff_colorable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:472:0: @R8.H8G.Box.box_hidden_variable : ∀ {V : Type u_1} [inst : Countable V],
+  ∃ μ,
+    MeasureTheory.IsProbabilityMeasure μ ∧
+      (∀ (u v : V → Bool), R8.H8G.Box.Near u v → ∀ᵐ (p : (V → Bool) → Bool) ∂μ, p v = (p u ^^ R8.H8G.Box.odd u v)) ∧
+        ∀ (y : V → V → Bool), (R8.H8G.Box.box V) y = MeasureTheory.Measure.map (fun p j => p (R8.H8G.Box.own y j)) μ
+info: HatPaper.lean:473:0: 'R8.H8G.Box.box_hidden_variable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:474:0: R8.H8H.Bits.registered_clauses_tail : ∀ (e : HatGame.Model) (hM : e.MeasurableAlong),
+  e.TailNoSignalling →
+    ((∀ (j : ℕ), (e.game hM) {p | R8.H8H.Core.R R8.H8H.Bits.Win j p = 1} = 1 / 2) ∧
+        ∀ (n : ℕ),
+          ∫ (p : HatGame.Seq × HatGame.Seq), ∑ j ∈ Finset.range n, R8.H8H.Core.R R8.H8H.Bits.Win j p ∂e.game hM =
+            ↑n / 2) ∧
+      (MeasureTheory.Martingale (R8.H8H.Core.S R8.H8H.Bits.Win)
+            (R8.H8H.Core.G R8.H8H.Bits.Win R8.H8H.Bits.measurableSet_win) (e.game hM) ∧
+          ∀ (n : ℕ) (p : R8.H8H.Bits.Seq × R8.H8H.Bits.Seq),
+            |R8.H8H.Core.S R8.H8H.Bits.Win (n + 1) p - R8.H8H.Core.S R8.H8H.Bits.Win n p| = 1) ∧
+        (∀ (n : ℕ) (u : ℝ),
+            1 ≤ n →
+              0 < u → (e.game hM).real {p | u ≤ R8.H8H.Core.S R8.H8H.Bits.Win n p} ≤ 2 * Real.exp (-u ^ 2 / (2 * ↑n))) ∧
+          ∀ᵐ (p : R8.H8H.Bits.Seq × R8.H8H.Bits.Seq) ∂e.game hM,
+            Filter.Tendsto (fun n => (∑ j ∈ Finset.range n, R8.H8H.Core.R R8.H8H.Bits.Win j p) / ↑n) Filter.atTop
+              (nhds (1 / 2))
+info: HatPaper.lean:475:0: 'R8.H8H.Bits.registered_clauses_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: HatPaper.lean:476:0: R4.CARD.Qwee.chain_comment_conjecture : ∀ (e : HatGame.Model),
+  e.NoSignalling →
+    ∀ (hmeas : Measurable e.law),
+      have P := e.game ⋯;
+      ProbabilityTheory.iIndepFun (fun j p => HatGame.winners p j) P ∧
+        (∀ (j : ℕ), P {p | p.2 j = p.1 j} = 1 / 2) ∧
+          ∀ᵐ (p : HatGame.Seq × HatGame.Seq) ∂P,
+            Filter.Tendsto (fun n => ↑(HatGame.numWinners n p) / ↑n) Filter.atTop (nhds (1 / 2))
+info: HatPaper.lean:477:0: 'R4.CARD.Qwee.chain_comment_conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3457/3458] Built LongTable.P_myastl9w_1lngf9 (1.7s)
+info: LongTable/P_myastl9w_1lngf9.lean:94:0: 'R8.COORD.Witness.exists_kernel_without_box_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myastl9w_1lngf9.lean:95:0: 'R8.COORD.Witness.extendable_iff_nonvacuous' depends on axioms: [Quot.sound]
+info: LongTable/P_myastl9w_1lngf9.lean:96:0: 'R8.COORD.Witness.family_extendable_iff_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myastl9w_1lngf9.lean:97:0: 'R8.COORD.Witness.kernel_extends_of_nested_nonvacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myastl9w_1lngf9.lean:98:0: 'R8.COORD.Witness.kernel_extends_of_nested_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myastl9w_1lngf9.lean:99:0: 'R8.COORD.Witness.box_nonvacuous' depends on axioms: [Quot.sound]
+info: LongTable/P_myastl9w_1lngf9.lean:100:0: 'R8.COORD.Witness.box_noSig_set_nonvacuous' depends on axioms: [Quot.sound]
+info: LongTable/P_myastl9w_1lngf9.lean:101:0: 'R8.COORD.Witness.box_winLaw_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LongTable/P_myastl9w_1lngf9.lean:102:0: 'R8.COORD.Witness.box_noSig_set_instance' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (3458 jobs).
+LAKE_EXIT 0
+end 03:33:35 UTC
